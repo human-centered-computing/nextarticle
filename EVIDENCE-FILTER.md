@@ -2,7 +2,7 @@
 
 [English](EVIDENCE-FILTER.md) · [Türkçe](EVIDENCE-FILTER.tr.md) · [Workflow](WORKFLOW.md)
 
-**Design standard, not an automated verifier.** NextArticle rechecks incoming claims, citations, data, tables and figures. **NextHome** supplies the human–AI collaboration method, and **NextAI** supplies optional technical capabilities. AI may flag a concern; authorized people verify and decide.
+**Design standard, not an automated verifier.** NextArticle rechecks incoming claims, citations, data, tables and figures. **NextHome** supplies the human–AI collaboration method, and **NextHumanAI** optionally supports evidence review on **NextAI** technical infrastructure. [Independent human reviewers](PEER-REVIEW.md) apply the filter; ethics reviewers use NextEthics. AI may flag a concern; authorized people verify and decide.
 
 ![NextArticle evidence and contribution filter](assets/evidence-filter.svg)
 
