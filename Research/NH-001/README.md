@@ -12,4 +12,5 @@
 First author step: confirm article type and scope, then check and expand related work and agree the method before any study.
 
 - [Article.tex · English manuscript v0.1](Article.tex)
-- [PDF build](PDF-BUILD.md)
+
+NextArticle stores the editable LaTeX source only. The repository does not compile or publish a PDF on save, push, or demand.

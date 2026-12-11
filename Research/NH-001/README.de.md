@@ -12,4 +12,5 @@
 Erster Autorenschritt: Artikeltyp und Umfang festlegen, Literatur prüfen und erweitern und die Methode vor einem Versuch abstimmen.
 
 - [Article.tex · englischer Entwurf v0.1](Article.tex)
-- [PDF-Erstellung](PDF-BUILD.de.md)
+
+NextArticle speichert nur den bearbeitbaren LaTeX-Quelltext. Beim Speichern, Pushen oder manuellen Auslösen wird kein PDF erstellt.

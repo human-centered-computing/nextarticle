@@ -12,4 +12,5 @@
 Yazarın ilk işi: makale türünü ve kapsamı netleştir, ilgili çalışmaları kontrol edip genişlet ve gerçek sınamadan önce yöntemi kesinleştir.
 
 - [Article.tex · İngilizce makale v0.1](Article.tex)
-- [PDF derleme](PDF-BUILD.tr.md)
+
+NextArticle yalnızca düzenlenebilir LaTeX kaynağını tutar. Depoda kaydetme, gönderme veya elle tetikleme ile PDF üretilmez.
