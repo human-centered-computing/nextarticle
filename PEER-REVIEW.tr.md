@@ -18,3 +18,7 @@
 3. Hakem [NextArticle filtresini](EVIDENCE-FILTER.tr.md) uygular: kaynak var mı, bu iddiayı destekliyor mu, veri izlenebilir mi, insan/AI/ortak katkısı doğru etiketlenmiş mi? Ayrıca araştırma sorusunu, yöntemi, karşı kanıtı, bulguların kapsamını ve sınırlılıkları inceler. Doğrulanmamış veri, sahte olduğu doğrulanmış veriyle aynı şey değildir.
 4. Hakem taslak sürümüyle birlikte **uygun**, **düzeltme gerekli**, **beklet/yeniden incele** veya **ilerletme** önerisi ve gerekçesi bırakır. Yazar her bulguyu cevaplar. Önemli iddia, kaynak, izin veya veri değişirse ilgili kontrol yeniden açılır. Gerekirse ikinci bağımsız hakeme başvurulur.
 5. Yetkili insan nihai iç değerlendirmeyi yapar; NextApproval karar ve gerekçeyi kaydeder. NextArticle makaleyi dışa aktarmaya hazır olarak işaretleyebilir. Dergi seçimi, gönderim ve yayın otomatik değildir.
+
+## Atıf ön denetimi
+
+Taslak kaydedildikten sonra ilk denetimde kaynak kimliğini, atıf–iddia uyumunu ve kaynakça anahtarlarını kontrol et. Yazarın incelemesine belirli sürüme bağlı bir rapor sun. Bu ön denetim bağımsız hakemliğin yerine geçmez.

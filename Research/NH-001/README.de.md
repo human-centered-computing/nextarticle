@@ -14,3 +14,5 @@ Erster Autorenschritt: Artikeltyp und Umfang festlegen, Literatur prüfen und er
 - [Article.tex · englischer Entwurf v0.1](Article.tex)
 
 NextArticle speichert nur den bearbeitbaren LaTeX-Quelltext. Beim Speichern, Pushen oder manuellen Auslösen wird kein PDF erstellt.
+
+- [Zitatvorprüfung · v0.1](Review/Citation-Precheck.de.md)
