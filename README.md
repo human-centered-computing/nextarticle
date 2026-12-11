@@ -1,11 +1,19 @@
 # NextArticle
 
-NextLife workspace for drafting and reviewing evidence-based academic manuscripts. NextRoadmap remains the source of living research analysis; NextArticle will maintain manuscript drafts and their review history.
+[English](README.md) · [Türkçe](README.tr.md)
 
-**Status:** repository initialized; application not implemented.
+**Status:** Design and documentation. No implemented application or live data integrations.
 
+NextArticle is the NextLife workspace for human-led academic writing, evidence links and manuscript review history. NextAgora prepares the initial research; NextCouncil provides human oversight, and an accountable researcher runs the study and writes the manuscript. NextRoadmap remains the living research analysis.
+
+![Research from NextAgora via NextCouncil oversight to a human-led NextArticle manuscript](assets/research-process.svg)
+
+![Potential individual, group, project and other evidence sources for a manuscript](assets/evidence-sources.svg)
+
+- [Detailed workflow and evidence sources](WORKFLOW.md)
 - [Module analysis in NextRoadmap](https://github.com/human-centered-computing/nextroadmap/blob/main/NextArticle/ANALYSIS.md)
 - [Product and pilot analysis](https://github.com/human-centered-computing/nextroadmap/blob/main/NextArticle/PRODUCT-ANALYSIS.md)
 - [Research-to-paper workflow](https://github.com/human-centered-computing/nextroadmap/blob/main/NextRoadmap/RESEARCH-TO-PAPER.md)
+- [Existing research materials in NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextArticle/README.md)
 
-Do not commit participant records, private evidence, credentials or other sensitive material.
+Do not commit participant records, private evidence, credentials, or other sensitive material. Submission and publication remain explicit human decisions.
