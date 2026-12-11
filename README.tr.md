@@ -1,0 +1,19 @@
+# NextArticle
+
+[English](README.md) · [Türkçe](README.tr.md)
+
+**Durum:** Tasarım ve dokümantasyon. Uygulama veya canlı veri akışı yok.
+
+NextArticle, insan araştırmacıların kanıta dayalı makaleleri taslak, kaynak ve inceleme geçmişiyle birlikte hazırladığı NextLife çalışma alanıdır. NextAgora araştırma hazırlığını başlatır; NextCouncil insan gözetimini, sorumlu araştırmacı da yöntem, analiz ve yazımı üstlenir. NextRoadmap yaşayan analiz kaydı olarak kalır.
+
+![NextAgora’dan NextCouncil gözetimine ve insanın yürüttüğü NextArticle makalesine uzanan süreç](assets/research-process.tr.svg)
+
+![Makaleyi besleyebilecek bireysel, toplu, proje ve diğer kanıt kaynakları](assets/evidence-sources.tr.svg)
+
+- [Ayrıntılı süreç ve kaynak analizi](WORKFLOW.tr.md)
+- [NextRoadmap modül analizi](https://github.com/human-centered-computing/nextroadmap/blob/main/NextArticle/ANALYSIS.md)
+- [Ürün ve pilot analizi](https://github.com/human-centered-computing/nextroadmap/blob/main/NextArticle/PRODUCT-ANALYSIS.md)
+- [Analizden makaleye akış](https://github.com/human-centered-computing/nextroadmap/blob/main/NextRoadmap/RESEARCH-TO-PAPER.md)
+- [NextAgora’daki mevcut araştırma dosyaları](https://github.com/human-centered-computing/nextagora/blob/main/NextArticle/README.tr.md)
+
+Katılımcı kayıtlarını, özel kanıtları, kimlik bilgilerini veya erişim anahtarlarını depoya ekleme. Makaleyi yayımlama veya gönderme insan kararıdır.
