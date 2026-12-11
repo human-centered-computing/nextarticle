@@ -10,3 +10,6 @@
 - [002 · Method and measurement outline](https://github.com/human-centered-computing/nextagora/blob/0658d118342ee700a82e2b885604099a65495a53/NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/002/README.de.md) · [Synthetic calibration](https://github.com/human-centered-computing/nextagora/blob/0658d118342ee700a82e2b885604099a65495a53/NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/002/Evidence/README.de.md)
 
 Erster Autorenschritt: Artikeltyp und Umfang festlegen, Literatur prüfen und erweitern und die Methode vor einem Versuch abstimmen.
+
+- [Article.tex · englischer Entwurf v0.1](Article.tex)
+- [PDF-Erstellung](PDF-BUILD.de.md)

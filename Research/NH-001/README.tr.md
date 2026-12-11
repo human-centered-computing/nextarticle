@@ -10,3 +10,6 @@
 - [002 · Yöntem ve ölçüm planı](https://github.com/human-centered-computing/nextagora/blob/0658d118342ee700a82e2b885604099a65495a53/NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/002/README.tr.md) · [Sentetik prova](https://github.com/human-centered-computing/nextagora/blob/0658d118342ee700a82e2b885604099a65495a53/NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/002/Evidence/README.tr.md)
 
 Yazarın ilk işi: makale türünü ve kapsamı netleştir, ilgili çalışmaları kontrol edip genişlet ve gerçek sınamadan önce yöntemi kesinleştir.
+
+- [Article.tex · İngilizce makale v0.1](Article.tex)
+- [PDF derleme](PDF-BUILD.tr.md)
