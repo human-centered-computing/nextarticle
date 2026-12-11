@@ -76,16 +76,30 @@ async function main() {
     for (const [path, bytes] of staged) hash.update(path + "\0" + bytes.length + "\0").update(bytes);
     sourceRevision = hash.digest("hex");
   }
-  for (const id of chosen) {
+  const prepared = chosen.map((id) => {
+    const profile = catalog[id];
+    const bundle = profile.kind === "official-journal" ? join(templates, "JournalProfiles", id) : join(templates, "Common");
+    if (profile.kind === "official-journal") {
+      if (!profile.templateSource?.startsWith("https://") || !profile.license || !profile.version) {
+        throw new Error("Official journal profile requires source, version and redistribution terms: " + id);
+      }
+      const required = ["Article.tex", "Metadata.tex", "References.bib", "Sections", "Figures", ".latexmkrc", ".gitignore", "README.md"];
+      for (const entry of required) if (!existsSync(join(bundle, entry))) throw new Error("Incomplete journal profile: " + id + " / " + entry);
+      for (const path of staged.keys()) {
+        if (!path.startsWith("Figures/") && !existsSync(join(bundle, path))) throw new Error("Profile does not accept source input: " + path);
+      }
+    }
+    return { id, profile, bundle };
+  });
+  for (const { id, profile, bundle } of prepared) {
     const dest = resolve(formats, id);
     mkdirSync(dest); // exclusive; never modify an existing package
-    for (const entry of readdirSync(join(templates, "Common"))) {
-      cpSync(join(templates, "Common", entry), join(dest, entry), { recursive: true, force: false, errorOnExist: true });
+    for (const entry of readdirSync(bundle)) {
+      cpSync(join(bundle, entry), join(dest, entry), { recursive: true, force: false, errorOnExist: true });
     }
     for (const [path, bytes] of staged) writeFileSync(join(dest, path), bytes);
-    const profile = catalog[id];
-    writeFileSync(join(dest, "Layout.tex"), "\\documentclass[" + profile.classOptions + "]{article}\n", { flag: "wx" });
-    const record = { articleId: article, formatId: id, templateVersion: profile.version, kind: profile.kind, source: sourceRequested ? "operator-selected-source" : "blank-starter", sourceSha256: sourceRevision, submission: false };
+    if (profile.kind !== "official-journal") writeFileSync(join(dest, "Layout.tex"), "\\documentclass[" + profile.classOptions + "]{article}\n", { flag: "wx" });
+    const record = { articleId: article, formatId: id, templateVersion: profile.version, kind: profile.kind, source: sourceRequested ? "operator-selected-source" : "blank-starter", sourceSha256: sourceRevision, templateSource: profile.templateSource ?? null, license: profile.license ?? null, submission: false };
     writeFileSync(join(dest, "Format.json"), JSON.stringify(record, null, 2) + "\n", { flag: "wx" });
     console.log("Created Research/" + article + "/Formats/" + id);
   }
