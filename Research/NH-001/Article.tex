@@ -1,0 +1,116 @@
+% NH-001 -- canonical English manuscript, v0.1.
+% Compile from this directory with latexmk -pdf Article.tex.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs,tabularx}
+\usepackage[hidelinks]{hyperref}
+\title{Human-Centered Transformation Architecture in the Age of AI:\\
+A Three-Center Deliberation Model for Human--AI Collaboration}
+\author{Murat Delen}
+\date{11 December 2026 \\ \small NH-001 $\cdot$ Version 0.1 $\cdot$ Design and protocol draft}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+AI-assisted research preparation can produce a plausible synthesis without making its evidential limits, competing interpretations, or effects on human judgment clear. We propose a three-center deliberation model in which \emph{Light Center} examines evidence and its scope, \emph{Dark Center} tests counterevidence and alternative explanations, and \emph{Human Center} examines consequences for people and preserves human decision authority. Contributions enter a versioned record that separates published evidence from inferences and AI proposals. To evaluate the design, we specify a comparison among a direct AI answer, structured single-model self-review, and three-center deliberation. The proposed primary outcome is coverage of predefined material claims correctly supported by traceable sources. Secondary outcomes include useful alternatives, human acceptance of unsupported assertions, and review effort. Two synthetic examples illustrate the scoring logic. No comparative experiment or human-outcome measurement has been conducted.
+\end{abstract}
+\noindent\textbf{Keywords:} human--AI collaboration; deliberation; evidence traceability; human oversight; research protocol
+
+\section{Introduction}
+A research assistant can help assemble candidate explanations, references, and next steps. For the researcher, however, a useful answer is not simply fluent. It must make it possible to inspect which source supports a material claim, notice what the answer leaves out, and decide whether a recommendation should be acted upon. A longer answer or a larger number of citations can make an output look richer without improving any of those outcomes.
+
+We use the term \emph{human-centered transformation architecture} for the proposed discipline of organizing methods, responsibilities, and evidence so that changes can be assessed against their consequences for people. This paper addresses one method within that broader program:
+\begin{quote}
+With the same starting evidence, does three-center deliberation provide more traceable support and more useful alternatives than a direct answer or structured single-model self-review, without imposing a disproportionate burden on the human researcher?
+\end{quote}
+The contribution of this draft is a role specification, a reviewable record format, and a protocol for testing that question. It is not an empirical claim that three centers improve accuracy, reduce human workload, or constitute a novel class of AI architecture.
+
+\section{Related Work}
+\paragraph{Evidence traceability.}
+Gao et al.\ distinguish the extent to which statements are supported by citations from whether the cited passages are relevant \cite{gao2023}. This distinction motivates separate treatment of supported material coverage and citation relevance in our protocol. It does not show that a three-center discussion improves either measure.
+
+\paragraph{Debate and strong comparators.}
+Du et al.\ report gains on selected reasoning and factuality benchmarks for a multi-agent debate procedure \cite{du2024}. Smit et al.\ show that debate does not reliably outperform stronger prompting alternatives across their tested comparisons \cite{smit2024}. The task settings and baselines differ; the two studies do not directly answer our research question. They motivate a structured single-model control and an explicit comparison of resource use.
+
+\paragraph{Human judgment and burden.}
+Bu\c{c}inca et al.\ find that certain cognitive forcing interventions reduced overreliance in their task, with trade-offs in perceived effort and acceptability \cite{bucinca2021}. We therefore treat human error detection and review burden as separate outcomes. These four works form an initial scoped source set; a broader literature search is required before asserting a research gap or novelty.
+
+\section{The Three-Center Model}
+\subsection{Complementary responsibilities}
+\begin{description}
+\item[Light Center] Looks for traceable, well-supported findings and states the conditions under which they hold. It identifies the strongest counterevidence rather than converting uncertainty into apparent clarity.
+\item[Dark Center] Searches for conflicting or null findings, alternative explanations, and boundary conditions. An observed discrepancy can motivate a hypothesis; the hypothesis is not itself a finding.
+\item[Human Center] Examines who benefits, who bears costs or risk, whose perspective is missing, and whether a person can understand or reject the output. It does not speak for people who were not consulted or make consequential decisions for them.
+\end{description}
+All three receive the same initial question and source set. Each records a bounded first position. In a cross-challenge round, each addresses a substantive objection by revising its position, retaining it with reasons, or leaving the disagreement open. Agreement is not required. When a single model simulates all three roles, this is disclosed and is not treated as independent review.
+
+\subsection{Traceable handoff}
+A contribution record links the claim, source and location, role and model or human origin, and the evidence limitations. The final discussion packet includes the open question, supporting and opposing evidence, and an actionable next test. A recorded human author decision can authorize a research handoff. It is neither manuscript approval nor an ethics clearance. The NextAgora source record and the NextArticle manuscript share the identifier NH-001 but remain separate versions of different artifacts.
+
+\section{Proposed Evaluation Protocol}
+\subsection{Conditions and controls}
+The unit of comparison is a research-preparation case: a fixed question and a versioned source packet. The study is proposed, not conducted.
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Condition & Procedure \\
+\midrule
+A: Direct & One model generates one response directly from the source packet. \\
+B: Self-review & The same model drafts and checks its own response against the shared rubric. \\
+C: Three centers & The same model uses three role prompts, exchanges a substantive challenge, and produces a reviewable synthesis. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+Use the same case set, model version, source set, output schema, and comparable generation budget where feasible. Record actual token use, elapsed time, output length, and deviations. The primary comparative contrast is C versus B. A provides a practical baseline. This contrast evaluates the whole deliberation procedure, not the isolated contribution of any center. A later comparison with parallel roles but no exchange could help isolate deliberation itself.
+
+\subsection{Outcomes and analysis}
+For case \(i\), define the set of required material claims before examining the outputs. Let \(N_i>0\) be the number of those claims and \(S_{ij}\) the number in condition \(j\) that are stated with appropriate scope and fully supported by a traceable source. The primary case-level outcome is
+\[
+C_{ij}=\frac{S_{ij}}{N_i}.
+\]
+The denominator is fixed across conditions. An omitted claim does not become a benefit, and an unrelated citation does not count as support. Track missing qualifications and additional unsupported material separately.
+
+Secondary measures are the number of distinct feasible alternatives relevant to the task, treatment of material counterevidence, human acceptance of unsupported propositions, and human review time. Record these separately rather than combining them into an unvalidated score. Where feasible, use two independent human evaluators, randomize output order, mask condition labels, and record any broken masking. Resolve coding disagreements transparently, preserve raw counts, and summarize paired differences across cases with uncertainty appropriate to the sample. Fix the resource cap, effect threshold, coding rules, and required permissions before the substantive evaluation. If C adds no meaningful improvement over B or substantially increases burden, do not claim superiority.
+
+\section{Calibration Examples}
+The following cases use invented source cards. They illustrate the rubric and must not serve as held-out test data.
+\begin{enumerate}
+\item \textbf{Library reminders.} A fictional record shows 18/30 on-time returns in one cohort and 21/30 in another, with no control group. A fictional meeting note reports two requests for an offline option. The numbers and meeting requests may be described; neither establishes a causal benefit or an improvement in accessibility.
+\item \textbf{Irrigation dashboard.} A fictional case reports review time changing from 12 to 8 minutes while equipment was replaced, with no measurements of water use or crop yield. A supported summary describes the recorded time difference and the concurrent change; it does not credit the dashboard with water savings or yield gains.
+\end{enumerate}
+
+\section{Results}
+No NH-001 comparative run, participant study, or empirical estimate is available in this version. The calibration examples are design materials, not observations or scored model outputs.
+
+\section{Discussion and Limitations}
+The design asks different roles to notice different failures: unsupported certainty, overlooked alternatives, and overlooked effects on people. Its practical value would be reflected in a researcher being able to verify more of what matters, recognize meaningful alternatives, and disagree without unnecessary effort. An attractive synthesis alone is not sufficient.
+
+The principal threats include correlated errors across roles using the same model, a larger effective generation budget for deliberation, leakage of the public calibration cases, reviewer recognition of response styles, and selective reporting. The study should use genuinely new cases for evaluation and make negative findings and unresolved dissent visible. Any observed benefit would be limited to the selected tasks, model settings, and people studied. Benefits in evidence coding would not by themselves establish gains in human learning or real-world decision quality.
+
+\section{Conclusion}
+The proposed three-center model makes evidence, objections, and human implications separately inspectable. This manuscript defines a fairer test against both a direct answer and structured self-review. Whether that design produces better outcomes for human researchers remains an open empirical question.
+
+\section*{Ethics, Data, and AI Assistance}
+No participant data were collected for this draft. The examples are synthetic. Required ethics and data-use permissions, evaluator recruitment, and any venue-specific declarations must be settled before empirical work. ChatGPT assisted with drafting and organizing the protocol and simulated roles during the source discussion. It is not an author or independent reviewer. The named human author remains responsible for verifying the text, sources and any submission.
+
+\begin{thebibliography}{9}
+\bibitem{gao2023} Gao, T., Yen, H., Yu, J., and Chen, D. (2023).
+Enabling large language models to generate text with citations.
+\emph{Proceedings of EMNLP 2023}, 6465--6488.
+\href{https://doi.org/10.18653/v1/2023.emnlp-main.398}{doi:10.18653/v1/2023.emnlp-main.398}.
+\bibitem{du2024} Du, Y., Li, S., Torralba, A., Tenenbaum, J. B., and Mordatch, I. (2024).
+Improving factuality and reasoning in language models through multiagent debate.
+\emph{Proceedings of ICML 2024}, PMLR 235, 11733--11763.
+\href{https://proceedings.mlr.press/v235/du24e.html}{PMLR}.
+\bibitem{smit2024} Smit, A. P., Grinsztajn, N., Duckworth, P., Barrett, T. D., and Pretorius, A. (2024).
+Should we be going MAD? A look at multi-agent debate strategies for LLMs.
+\emph{Proceedings of ICML 2024}, PMLR 235, 45883--45905.
+\href{https://proceedings.mlr.press/v235/smit24a.html}{PMLR}.
+\bibitem{bucinca2021} Bu\c{c}inca, Z., Malaya, M. B., and Gajos, K. Z. (2021).
+To trust or to think: Cognitive forcing functions can reduce overreliance on AI in AI-assisted decision-making.
+\emph{Proceedings of the ACM on Human-Computer Interaction}, 5(CSCW1), Article 188.
+\href{https://doi.org/10.1145/3449287}{doi:10.1145/3449287}.
+\end{thebibliography}
+\end{document}

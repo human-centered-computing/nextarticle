@@ -10,3 +10,6 @@
 - [002 · Method and measurement outline](https://github.com/human-centered-computing/nextagora/blob/0658d118342ee700a82e2b885604099a65495a53/NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/002/README.md) · [Synthetic calibration](https://github.com/human-centered-computing/nextagora/blob/0658d118342ee700a82e2b885604099a65495a53/NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/002/Evidence/README.md)
 
 First author step: confirm article type and scope, then check and expand related work and agree the method before any study.
+
+- [Article.tex · English manuscript v0.1](Article.tex)
+- [PDF build](PDF-BUILD.md)
