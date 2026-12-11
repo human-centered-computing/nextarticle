@@ -16,3 +16,5 @@ Yazarın ilk işi: makale türünü ve kapsamı netleştir, ilgili çalışmalar
 NextArticle yalnızca düzenlenebilir LaTeX kaynağını tutar. Depoda kaydetme, gönderme veya elle tetikleme ile PDF üretilmez.
 
 - [Atıf ön denetimi · v0.1](Review/Citation-Precheck.tr.md)
+
+- [NextAgora’ya geri döndü · dönüş raporu](Review/RETURN-01.tr.md)

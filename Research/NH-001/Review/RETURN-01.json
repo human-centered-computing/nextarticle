@@ -1,0 +1,17 @@
+{
+  "status": "author_requested_research_revision",
+  "topicId": "NH-001",
+  "manuscriptVersion": "v0.1",
+  "priorResearchPacket": "NH-001/003/v1",
+  "route": "return_to_nextagora",
+  "actor": {
+    "name": "Murat Delen",
+    "login": "muratdelen",
+    "capacity": "author"
+  },
+  "returnId": "NH-001/RETURN-01",
+  "targetRound": 4,
+  "publicPayload": "sanitized gap summary only",
+  "manuscriptUnchanged": true,
+  "publicationAuthorized": false
+}

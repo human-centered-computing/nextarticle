@@ -21,3 +21,5 @@ NextArticle, insan araştırmacıların kanıta dayalı makaleleri taslak, kayna
 Katılımcı kayıtlarını, özel kanıtları, kimlik bilgilerini veya erişim anahtarlarını depoya ekleme. Makaleyi yayımlama veya gönderme insan kararıdır.
 
 - [NH-001 · Onaylı araştırma devri ve makale iskeleti](Research/NH-001/README.tr.md)
+
+- [Üç inceleme ve dönüş yolu](ReviewRouting/README.tr.md)
