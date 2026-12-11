@@ -11,6 +11,7 @@ NextArticle is the NextLife workspace for human-led academic writing, evidence l
 ![Potential individual, group, project and other evidence sources for a manuscript](assets/evidence-sources.svg)
 
 - [Detailed workflow and evidence sources](WORKFLOW.md)
+- [NextCouncil human working group and NextArticle peer review](PEER-REVIEW.md)
 - [NextArticle evidence and contribution filter](EVIDENCE-FILTER.md)
 - [Module analysis in NextRoadmap](https://github.com/human-centered-computing/nextroadmap/blob/main/NextArticle/ANALYSIS.md)
 - [Product and pilot analysis](https://github.com/human-centered-computing/nextroadmap/blob/main/NextArticle/PRODUCT-ANALYSIS.md)
