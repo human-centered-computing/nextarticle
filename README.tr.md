@@ -23,3 +23,5 @@ Katılımcı kayıtlarını, özel kanıtları, kimlik bilgilerini veya erişim 
 - [NH-001 · Onaylı araştırma devri ve makale iskeleti](Research/NH-001/README.tr.md)
 
 - [Üç inceleme ve dönüş yolu](ReviewRouting/README.tr.md)
+
+- [Yerel LaTeX ve ortak yazım](LOCAL-LATEX.tr.md)

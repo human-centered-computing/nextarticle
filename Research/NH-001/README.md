@@ -18,3 +18,5 @@ NextArticle stores the editable LaTeX source only. The repository does not compi
 - [Citation precheck · v0.1](Review/Citation-Precheck.md)
 
 - [Returned to NextAgora · return report](Review/RETURN-01.md)
+
+- [Build a PDF locally and collaborate](../../LOCAL-LATEX.md)
