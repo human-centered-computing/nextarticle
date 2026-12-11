@@ -1,6 +1,6 @@
-# NextArticle
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[English](README.md) · [Türkçe](README.tr.md)
+# NextArticle
 
 **Durum:** Tasarım ve dokümantasyon. Uygulama veya canlı veri akışı yok.
 
