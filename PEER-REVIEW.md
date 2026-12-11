@@ -17,3 +17,7 @@ The **NextLife Human Council** may convene a **NextArticle Research and Peer Rev
 3. Apply the [NextArticle filter](EVIDENCE-FILTER.md) to citation identity and fit, data traceability, and human/AI/joint contribution provenance. Also examine method, counterevidence, findings and limitations. Unverified is not proven fabricated.
 4. Record one reasoned recommendation against the reviewed version: **suitable**, **revise**, **hold/re-review**, or **do not proceed**. Authors respond to each material finding. Reopen affected checks when substantive claims, evidence or permissions change and seek another independent review where needed.
 5. An authorized human makes the final internal decision and NextApproval records it. NextArticle can mark the result ready for export. Venue selection, journal submission and publication are separate human decisions.
+
+## Citation-first precheck
+
+After a draft is registered, run citation identity, citation-to-claim fit, and bibliography-key checks first. Attach a version-pinned report for the human author. This precheck does not replace independent review.
