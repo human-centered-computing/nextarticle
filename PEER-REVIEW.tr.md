@@ -22,3 +22,5 @@
 ## Atıf ön denetimi
 
 Taslak kaydedildikten sonra ilk denetimde kaynak kimliğini, atıf–iddia uyumunu ve kaynakça anahtarlarını kontrol et. Yazarın incelemesine belirli sürüme bağlı bir rapor sun. Bu ön denetim bağımsız hakemliğin yerine geçmez.
+
+- [Üç inceleme ve dönüş yolu](ReviewRouting/README.tr.md)

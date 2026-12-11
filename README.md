@@ -21,3 +21,5 @@ NextArticle is the NextLife workspace for human-led academic writing, evidence l
 Do not commit participant records, private evidence, credentials, or other sensitive material. Submission and publication remain explicit human decisions.
 
 - [NH-001 · Approved research handoff and manuscript outline](Research/NH-001/README.md)
+
+- [Review routing and three choices](ReviewRouting/README.md)

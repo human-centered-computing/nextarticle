@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NextHumanAI review proposal",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "topicId",
+    "manuscriptRevision",
+    "researchRevision",
+    "provider",
+    "model",
+    "proposedRoute",
+    "findings"
+  ],
+  "properties": {
+    "topicId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "manuscriptRevision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "researchRevision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provider": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1
+    },
+    "proposedRoute": {
+      "enum": [
+        "return_to_nextagora",
+        "return_to_author",
+        "prepare_publication"
+      ]
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "finding",
+          "evidenceLocation",
+          "requiredAction",
+          "confidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "research_gap",
+              "editorial_issue",
+              "ethics_or_rights",
+              "evidence_limit",
+              "confirmed_support"
+            ]
+          },
+          "finding": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidenceLocation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "requiredAction": {
+            "type": "string",
+            "minLength": 1
+          },
+          "confidence": {
+            "enum": [
+              "verified",
+              "inference",
+              "hypothesis",
+              "unknown"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

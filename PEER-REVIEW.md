@@ -21,3 +21,5 @@ The **NextLife Human Council** may convene a **NextArticle Research and Peer Rev
 ## Citation-first precheck
 
 After a draft is registered, run citation identity, citation-to-claim fit, and bibliography-key checks first. Attach a version-pinned report for the human author. This precheck does not replace independent review.
+
+- [Review routing and three choices](ReviewRouting/README.md)
