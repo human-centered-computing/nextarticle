@@ -19,3 +19,5 @@ NextArticle, insan araştırmacıların kanıta dayalı makaleleri taslak, kayna
 - [NextAgora’daki mevcut araştırma dosyaları](https://github.com/human-centered-computing/nextagora/blob/main/NextArticle/README.tr.md)
 
 Katılımcı kayıtlarını, özel kanıtları, kimlik bilgilerini veya erişim anahtarlarını depoya ekleme. Makaleyi yayımlama veya gönderme insan kararıdır.
+
+- [NH-001 · Onaylı araştırma devri ve makale iskeleti](Research/NH-001/README.tr.md)
