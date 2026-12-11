@@ -10,7 +10,7 @@ NextHome’daki bir konuyu Light Center, Dark Center ve Human Center ilk turda t
 ## 2. NextCouncil gözetimi başlar, araştırmayı insan yürütür
 NextCouncil, yetkili insanlardan oluşan kuruldur. Araştırma dosyasını ilerletme, düzeltme isteme, erteleme veya durdurma kararı verir; yetki kapsamını ve sorumlu insan araştırmacıyı netleştirir. Gerekirse bağımsız yöntem veya etik incelemesine yönlendirir. NextApproval yetkili insanın kararını ilgili sürümle kaydeder. NextCouncil üniversitenin zorunlu etik incelemesinin veya dergi hakemliğinin yerine geçmez.
  
-Araştırmacı soruyu ve yöntemi seçer, literatürü doğrular, gerekiyorsa deney protokolünü belirler, bulguları yorumlar ve makaleyi yönetir. Article-AI (NextAI üzerinden, isteğe bağlı) atıf boşluklarını işaretleyebilir veya taslağa destek verebilir. Karar, araştırma sorumluluğu ve yazarlık insanda kalır.
+Araştırmacı soruyu ve yöntemi seçer, literatürü doğrular, gerekiyorsa deney protokolünü belirler, bulguları yorumlar ve makaleyi yönetir. [NextHome](https://github.com/human-centered-computing/nextagora/blob/main/NextHome/README.tr.md) insan–yapay zekâ ortak çalışma biçimini belirler. NextAI isteğe bağlı teknik altyapıyı sağlar; Article-AI bunun üzerinden atıf boşluklarını işaretleyebilir veya taslağa destek verebilir. Karar, araştırma sorumluluğu ve yazarlık insanda kalır.
 
 ## 3. Makale türüne göre kanıt al
 Bir kavramsal makale deney gerektirmeyebilir; literatür ve kuramsal karşılaştırmaya dayanır. Bir pilot, deney veya etki makalesinde veri toplamadan önce soru, uygun karşılaştırma, örneklem, ölçütler, analiz ve veri kullanım koşulları belirlenir. Modüller **veri/kanıt kaynağıdır**; deneyin yöntemi değildir.
@@ -28,6 +28,8 @@ Bir kavramsal makale deney gerektirmeyebilir; literatür ve kuramsal karşılaş
 ## 4. NextArticle incelemeye hazır makaleyi oluşturur
 NextRoadmap yaşayan analizdir. Makale, konu ve analiz sürümü ile kullanılmasına izin verilen kanıtların belirli bir sürümüne bağlanır. Her önemli iddianın yanında dayanak, karşı kanıt, doğrulayan kişi ve sınırlılık görünür. Kısıtlı ham veriyi makaleye ya da GitHub’a kopyalama; yetkili referans, anonimleştirilmiş özet veya uygun toplulaştırma kullan. Veri izni değişirse etkilenen iddiayı ve dışa aktarımı yeniden incele.
  
+Atıf, veri ve katkılar, inceleme ve dışa aktarmadan önce [NextArticle filtresinden](EVIDENCE-FILTER.tr.md) geçer.
+
 **Akış:** Taslak → insan incelemesi → düzeltme → insanın dışa aktarmaya hazır kararı. Giriş ve literatür → yöntem → varsa bulgular → tartışma ve sınırlılıklar → sonuç. Olumsuz ve sonuçsuz bulgular korunur. Yazarlık katkıya dayanır; dergiye gönderim ayrı insan kararıdır.
 
 **İlk deneme önerisi:** NH-001’de önce sentetik bir örnekle aynı kaynak paketinden tek model yanıtı ve üç merkezli tartışmayı karşılaştır. Bir insan inceleyici iki taslaktaki kaynak–iddia bağlarını, karşı örnekleri ve inceleme yükünü kontrol edebilmeli. Gerçek katılımcı veya üretim verisi bu belgeyle yetkilendirilmez.
