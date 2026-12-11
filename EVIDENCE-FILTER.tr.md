@@ -2,7 +2,7 @@
 
 [English](EVIDENCE-FILTER.md) · [Türkçe](EVIDENCE-FILTER.tr.md) · [Süreç](WORKFLOW.tr.md)
 
-**Durum: tasarım standardı, otomatik denetleyici değil.** NextArticle makaleye gelen iddia, atıf, veri, tablo ve görselleri yeniden inceler. **NextHome** insan ve yapay zekânın birlikte çalışma biçimini tanımlar. **NextAI** isteğe bağlı teknik işlevler sağlar. Yapay zekâ tutarsızlığı işaretleyebilir, ancak doğrulama ve karar yetkili insanda kalır.
+**Durum: tasarım standardı, otomatik denetleyici değil.** NextArticle makaleye gelen iddia, atıf, veri, tablo ve görselleri yeniden inceler. **NextHome** insan ve yapay zekânın birlikte çalışma biçimini tanımlar. **NextHumanAI** isteğe bağlı kanıt inceleme desteği verir; **NextAI** teknik altyapıdır. [Bağımsız insan hakem](PEER-REVIEW.tr.md) filtreyi uygular; etik incelemede NextEthics kullanılır. Yapay zekâ tutarsızlığı işaretleyebilir, ancak doğrulama ve karar yetkili insanda kalır.
 
 ![NextArticle kanıt ve katkı filtresi](assets/evidence-filter.tr.svg)
 
