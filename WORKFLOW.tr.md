@@ -8,9 +8,9 @@
 NextHome’daki bir konuyu Light Center, Dark Center ve Human Center ilk turda tartışır. İnsanlar isterse katılır. NextAgora açık soruyu, doğrulanabilir literatürü, kaynakların neyi desteklediğini, karşı kanıtı, AI önerilerini, belirsizlikleri ve ilk yöntem seçeneklerini hazırlar. Sınanabilir bir soru oluşması yeterlidir; üç merkezin uzlaşması gerekmez. Aktarım paketi konu kimliğini, sürümünü ve açık anlaşmazlıkları korur. [NH-001 hazırlık kaydı](https://github.com/human-centered-computing/nextagora/blob/main/NextHome/Topics/NH-001/README.tr.md).
 
 ## 2. NextCouncil gözetimi başlar, araştırmayı insan yürütür
-NextCouncil, yetkili insanlardan oluşan kuruldur. Araştırma dosyasını ilerletme, düzeltme isteme, erteleme veya durdurma kararı verir; yetki kapsamını ve sorumlu insan araştırmacıyı netleştirir. Gerekirse bağımsız yöntem veya etik incelemesine yönlendirir. NextApproval yetkili insanın kararını ilgili sürümle kaydeder. NextCouncil üniversitenin zorunlu etik incelemesinin veya dergi hakemliğinin yerine geçmez.
+NextLife İnsan Konseyi yetkili insanlardan oluşur; NextCouncil, kurulun görevlendirme ve kararlarını kaydeden modüldür. Araştırma dosyasını ilerletme, düzeltme isteme, erteleme veya durdurma kararı verir; yetki kapsamını ve sorumlu insan araştırmacıyı netleştirir. Gerekirse bağımsız yöntem veya etik incelemesine yönlendirir. NextApproval yetkili insanın kararını ilgili sürümle kaydeder. NextCouncil üniversitenin zorunlu etik incelemesinin veya dergi hakemliğinin yerine geçmez.
  
-Araştırmacı soruyu ve yöntemi seçer, literatürü doğrular, gerekiyorsa deney protokolünü belirler, bulguları yorumlar ve makaleyi yönetir. [NextHome](https://github.com/human-centered-computing/nextagora/blob/main/NextHome/README.tr.md) insan–yapay zekâ ortak çalışma biçimini belirler. NextAI isteğe bağlı teknik altyapıyı sağlar; Article-AI bunun üzerinden atıf boşluklarını işaretleyebilir veya taslağa destek verebilir. Karar, araştırma sorumluluğu ve yazarlık insanda kalır.
+Araştırmacı soruyu ve yöntemi seçer, literatürü doğrular, gerekiyorsa deney protokolünü belirler, bulguları yorumlar ve makaleyi yönetir. [NextHome](https://github.com/human-centered-computing/nextagora/blob/main/NextHome/README.tr.md) insan–yapay zekâ ortak çalışma biçimini belirler. NextHumanAI, NextAI teknik altyapısı üzerinden isteğe bağlı kanıt inceleme desteği verir. Karar, araştırma sorumluluğu ve yazarlık insanda kalır.
 
 ## 3. Makale türüne göre kanıt al
 Bir kavramsal makale deney gerektirmeyebilir; literatür ve kuramsal karşılaştırmaya dayanır. Bir pilot, deney veya etki makalesinde veri toplamadan önce soru, uygun karşılaştırma, örneklem, ölçütler, analiz ve veri kullanım koşulları belirlenir. Modüller **veri/kanıt kaynağıdır**; deneyin yöntemi değildir.
@@ -30,6 +30,8 @@ NextRoadmap yaşayan analizdir. Makale, konu ve analiz sürümü ile kullanılma
  
 Atıf, veri ve katkılar, inceleme ve dışa aktarmadan önce [NextArticle filtresinden](EVIDENCE-FILTER.tr.md) geçer.
 
-**Akış:** Taslak → insan incelemesi → düzeltme → insanın dışa aktarmaya hazır kararı. Giriş ve literatür → yöntem → varsa bulgular → tartışma ve sınırlılıklar → sonuç. Olumsuz ve sonuçsuz bulgular korunur. Yazarlık katkıya dayanır; dergiye gönderim ayrı insan kararıdır.
+[NextArticle Araştırma ve Hakemlik Çalışma Grubu](PEER-REVIEW.tr.md), NextCouncil çatısında yazar, bağımsız hakem ve etik inceleyici görevlerini ayırır; etik kontrolde NextEthics kullanılır.
+
+**Akış:** Taslak → bağımsız insan hakemliği → düzeltme → insanın dışa aktarmaya hazır kararı. Giriş ve literatür → yöntem → varsa bulgular → tartışma ve sınırlılıklar → sonuç. Olumsuz ve sonuçsuz bulgular korunur. Yazarlık katkıya dayanır; dergiye gönderim ayrı insan kararıdır.
 
 **İlk deneme önerisi:** NH-001’de önce sentetik bir örnekle aynı kaynak paketinden tek model yanıtı ve üç merkezli tartışmayı karşılaştır. Bir insan inceleyici iki taslaktaki kaynak–iddia bağlarını, karşı örnekleri ve inceleme yükünü kontrol edebilmeli. Gerçek katılımcı veya üretim verisi bu belgeyle yetkilendirilmez.
