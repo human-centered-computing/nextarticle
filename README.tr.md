@@ -11,6 +11,7 @@ NextArticle, insan araştırmacıların kanıta dayalı makaleleri taslak, kayna
 ![Makaleyi besleyebilecek bireysel, toplu, proje ve diğer kanıt kaynakları](assets/evidence-sources.tr.svg)
 
 - [Ayrıntılı süreç ve kaynak analizi](WORKFLOW.tr.md)
+- [NextArticle kanıt ve katkı filtresi](EVIDENCE-FILTER.tr.md)
 - [NextRoadmap modül analizi](https://github.com/human-centered-computing/nextroadmap/blob/main/NextArticle/ANALYSIS.md)
 - [Ürün ve pilot analizi](https://github.com/human-centered-computing/nextroadmap/blob/main/NextArticle/PRODUCT-ANALYSIS.md)
 - [Analizden makaleye akış](https://github.com/human-centered-computing/nextroadmap/blob/main/NextRoadmap/RESEARCH-TO-PAPER.md)
