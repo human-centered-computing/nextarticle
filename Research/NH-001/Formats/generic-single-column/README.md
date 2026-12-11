@@ -1,0 +1,1 @@
+Baseline single-column snapshot. Run `latexmk -pdf Article.tex` here. Open `build/Article.pdf` locally. The canonical manuscript stays at [Article.tex](../../Article.tex); update from a recorded revision, not by independently rewriting this snapshot. No journal or submission selected.

@@ -25,3 +25,5 @@ Do not commit participant records, private evidence, credentials, or other sensi
 - [Review routing and three choices](ReviewRouting/README.md)
 
 - [Local LaTeX and collaborative writing](LOCAL-LATEX.md)
+
+- [Choose LaTeX article formats and generate local packages](Templates/LaTeX/README.md)

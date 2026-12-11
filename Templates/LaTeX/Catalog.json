@@ -1,0 +1,14 @@
+{
+  "generic-single-column": {
+    "label": "Generic single column",
+    "version": 1,
+    "classOptions": "11pt,a4paper",
+    "kind": "working-layout"
+  },
+  "generic-two-column": {
+    "label": "Generic two columns",
+    "version": 1,
+    "classOptions": "10pt,a4paper,twocolumn",
+    "kind": "working-layout"
+  }
+}

@@ -20,3 +20,5 @@ NextArticle stores the editable LaTeX source only. The repository does not compi
 - [Returned to NextAgora · return report](Review/RETURN-01.md)
 
 - [Build a PDF locally and collaborate](../../LOCAL-LATEX.md)
+
+- [Local single-column manuscript package](Formats/generic-single-column/README.md) · [Select additional formats](../../Templates/LaTeX/README.md)

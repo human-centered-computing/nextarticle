@@ -13,3 +13,7 @@
 The adapter only accepts a structured proposal from the model; a trusted application separately verifies human identity and permissions, persists the decision, and executes approved transitions. The CLI is a dry run: no repo edits, publication, or live integration.
 
 `node ReviewRouting/route.mjs --test`
+
+## New research handoff: format selection
+
+After the author approves the exact research handoff, ask the author to select one or more [article formats](../Templates/LaTeX/README.md). Without a selection, keep format preparation pending. Record selections with the approved revision. Preparing a local package does not approve publication or change access.

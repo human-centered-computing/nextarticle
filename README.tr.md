@@ -25,3 +25,5 @@ Katılımcı kayıtlarını, özel kanıtları, kimlik bilgilerini veya erişim 
 - [Üç inceleme ve dönüş yolu](ReviewRouting/README.tr.md)
 
 - [Yerel LaTeX ve ortak yazım](LOCAL-LATEX.tr.md)
+
+- [Makale biçimi seç ve yerel LaTeX paketi oluştur](Templates/LaTeX/README.tr.md)

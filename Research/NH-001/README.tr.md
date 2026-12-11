@@ -18,3 +18,5 @@ NextArticle yalnızca düzenlenebilir LaTeX kaynağını tutar. Depoda kaydetme,
 - [Atıf ön denetimi · v0.1](Review/Citation-Precheck.tr.md)
 
 - [NextAgora’ya geri döndü · dönüş raporu](Review/RETURN-01.tr.md)
+
+- [Yerelde derlenebilir tek sütunlu makale paketi](Formats/generic-single-column/README.md) · [Ek biçim seçimi](../../Templates/LaTeX/README.tr.md)

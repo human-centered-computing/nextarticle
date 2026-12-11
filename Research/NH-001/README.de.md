@@ -18,3 +18,5 @@ NextArticle speichert nur den bearbeitbaren LaTeX-Quelltext. Beim Speichern, Pus
 - [Zitatvorprüfung · v0.1](Review/Citation-Precheck.de.md)
 
 - [Returned to NextAgora · return report](Review/RETURN-01.de.md)
+
+- [Lokales einspaltiges Artikelpaket](Formats/generic-single-column/README.md) · [Weitere Formate wählen](../../Templates/LaTeX/README.de.md)
