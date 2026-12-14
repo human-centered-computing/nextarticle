@@ -32,5 +32,22 @@
     "institutional server",
     "human explanation assessment",
     "fine-tuning"
-  ]
+  ],
+  "product": "NextHumanAI",
+  "follow_up": {
+    "cases": 8,
+    "paired": true,
+    "full": {
+      "parseable": 0,
+      "joint_pass": 0,
+      "semantic_accuracy": null
+    },
+    "task_current_filtered": {
+      "parseable": 4,
+      "joint_pass": 2,
+      "both_successes": "no current evidence"
+    },
+    "protocol_sha256": "9537268baa958458f74a58d004fd1c4cf4e7fc1c3cb4c0b275f98bde770431a6",
+    "public_evidence": "https://github.com/human-centered-computing/nextagora/blob/5487dafabfab183f83af22f95b2af1d74b5e7307/NextDiscussion/human-centered-transformation-architecture/local-ai-evidence-handoff/EVIDENCE.md"
+  }
 }
