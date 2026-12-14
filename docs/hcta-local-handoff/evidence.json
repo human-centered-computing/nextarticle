@@ -49,5 +49,22 @@
     },
     "protocol_sha256": "9537268baa958458f74a58d004fd1c4cf4e7fc1c3cb4c0b275f98bde770431a6",
     "public_evidence": "https://github.com/human-centered-computing/nextagora/blob/5487dafabfab183f83af22f95b2af1d74b5e7307/NextDiscussion/human-centered-transformation-architecture/local-ai-evidence-handoff/EVIDENCE.md"
+  },
+  "preflight_pilot": {
+    "id": "NHA-E003",
+    "n": 6,
+    "raw_joint": 1,
+    "gated_joint": 5,
+    "gated_inference_calls": 3,
+    "gated_inference_joint": 2,
+    "deterministic_deferrals": 3,
+    "protocol_sha256": "25691db0410edb0c10b85038010c869b7889a86c28f8844257fd9e6a521df63a",
+    "public_code_proposal": "https://github.com/human-centered-computing/nexthumanai/pull/36",
+    "not_tested": [
+      "real evidence metadata",
+      "actual NextLife work product",
+      "native Mac GPU",
+      "server"
+    ]
   }
 }
