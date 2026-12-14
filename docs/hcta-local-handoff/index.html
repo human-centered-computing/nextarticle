@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence-grounded human–AI handoff on local hardware</title>
+<style>
+body{font:1.075rem/1.65 system-ui,sans-serif;color:#14243a;background:#fff;margin:0 auto;max-width:72ch;padding:clamp(1rem,5vw,3rem)}h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.08}h2{line-height:1.2}a{color:#16438b;text-decoration:underline;text-underline-offset:.15em}a:focus-visible,summary:focus-visible{outline:3px solid #16438b;outline-offset:4px}.note{background:#f0f4ff;padding:.8rem 1rem;border-left:4px solid #2c54a3}details{padding:.6rem 0;border-top:1px solid #b5c0d4}summary{cursor:pointer;font-weight:bold}table{border-collapse:collapse;width:100%}th,td{border:1px solid #b5c0d4;padding:.45rem;text-align:left}th{background:#f0f4ff}
+</style>
+</head>
+<body><main>
+<nav aria-label="Article navigation"><a href="../">NextArticle</a> · <a href="article.tex">LaTeX source</a> · <a href="#evidence">Evidence</a></nav>
+<h1>Evidence-grounded human–AI handoff on local hardware</h1>
+<p class="note"><strong>Technical pilot · 14 December 2026.</strong> The manuscript and a separate internal critique were AI-assisted. No human peer review, institutional approval or journal acceptance is claimed.</p>
+<h2>Research question</h2>
+<p>Can a local assistant help a person take over a project by selecting the correct status and the records that support it, without concealing uncertainty or assuming decision authority?</p>
+<h2>Method</h2>
+<p>Qwen3 1.7B Q8_0 was run on CPU inside a port-free, internal Docker network on a Mac. We used 12 synthetic Turkish cases. A case passed only when both the expected status and exact supporting source set matched. The explanations were not assessed by humans. <a href="#methods-evidence">E1: Proof of scope</a></p>
+<h2>Results</h2>
+<table><caption>Automatic scores across 12 synthetic cases</caption><thead><tr><th scope="col">Run</th><th scope="col">Readable schema</th><th scope="col">Status</th><th scope="col">Sources</th><th scope="col">Both</th></tr></thead><tbody>
+<tr><th scope="row">Raw baseline</th><td>0/12</td><td>Not scored</td><td>Not scored</td><td>0/12</td></tr>
+<tr><th scope="row">Diagnostic regrading</th><td>12/12</td><td>5/12</td><td>5/12</td><td>2/12</td></tr>
+<tr><th scope="row">Fresh protocol retest</th><td>12/12</td><td>5/12</td><td>5/12</td><td>2/12</td></tr>
+</tbody></table>
+<p>The first run emitted an empty reasoning marker before every reply. Removing only that marker fixed parsing, not reasoning. The fresh run matched the diagnostic regrading. No unknown source IDs appeared in parsed retest replies, but wrong or excessive citations remained possible. <a href="#results-evidence">E2: Results and scoring</a></p>
+<h2>What the pilot does not establish</h2>
+<p>We did not measure the native Mac GPU, host a server model, train the model, or evaluate whether people complete tasks faster. A readable answer is not a reliable handoff. The next tests should use untouched evaluation cases, separate development examples and comparable metrics across profiles. Approval and judgment remain human when the assistant is used in practice. <a href="#limits-evidence">E3: Review and open work</a></p>
+<h2 id="evidence">Clickable evidence</h2>
+<details id="methods-evidence" open><summary>E1 · Scope and settings</summary><p><a href="evidence.json">Pilot manifest and execution scope</a>. The published evidence is an aggregate record, not the private run log or source dataset.</p></details>
+<details id="results-evidence" open><summary>E2 · Test record</summary><p><a href="evidence.json">Machine-readable scores and interpretation</a>. A scoring run uses both status and exact source set; the retrospective diagnostic is not a third inference run.</p></details>
+<details id="limits-evidence" open><summary>E3 · Review and discussion</summary><p><a href="review.md">AI review disclosure and limits</a> · <a href="https://github.com/human-centered-computing/nextagora/pull/43">NextAgora discussion draft</a>.</p></details>
+</main></body></html>

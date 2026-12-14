@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\usepackage[hidelinks]{hyperref}
+\title{Evidence-grounded human--AI handoff on local hardware}
+\author{Human-Centered Computing technical pilot}
+\date{14 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We tested whether a local assistant could select the correct status and evidence for 12 synthetic Turkish handoff cases. A CPU-only Docker pilot initially produced no parseable answers because of a runtime marker. After a protocol-only correction, the fresh test produced 12 parseable answers, five correct statuses, five exact source sets, and two correct on both. Native Mac GPU and institution-hosted server profiles were not benchmarked.
+\end{abstract}
+\section{Method}
+Qwen3 1.7B Q8\_0 ran without host ports in an internal Docker network on a Mac. A case passed only if both the expected status and exact supporting source set matched. Explanations did not receive human assessment. See the \href{evidence.json}{pilot manifest and aggregate scores}.
+\section{Results}
+\begin{tabular}{lrrrr}
+Run & Schema & Status & Sources & Both\\
+Raw baseline & 0/12 & -- & -- & 0/12\\
+Diagnostic regrading & 12/12 & 5/12 & 5/12 & 2/12\\
+Fresh protocol retest & 12/12 & 5/12 & 5/12 & 2/12
+\end{tabular}
+\par The diagnostic row is not a new inference run. The protocol fix made answers readable but did not improve the decision or source score compared with the diagnostic. The absence of unknown document identifiers in the retest does not establish that cited documents were relevant.
+\section{Interpretation and limitations}
+One model and a small synthetic set do not establish operational readiness. Future work must separate development and evaluation examples, compare the three profiles, and independently assess the usefulness and accuracy of each handoff. This technical pilot includes AI-assisted writing and internal AI critique, not human peer review or journal acceptance.
+\end{document}

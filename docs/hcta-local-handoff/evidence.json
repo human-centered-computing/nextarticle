@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "model": "Qwen3 1.7B Q8_0",
+  "runtime": "Docker CPU; internal port-free network",
+  "data": "12 synthetic Turkish handoff cases; no personal or institutional records",
+  "threshold": "status and exact sources are both required",
+  "results": {
+    "diagnostic_regrading": {
+      "n": 12,
+      "format": 12,
+      "status": 5,
+      "citations": 5,
+      "pass": 2
+    },
+    "baseline": {
+      "n": 12,
+      "format": 0,
+      "status": null,
+      "citations": null,
+      "pass": 0
+    },
+    "protocol_retest": {
+      "n": 12,
+      "format": 12,
+      "status": 5,
+      "citations": 5,
+      "pass": 2
+    }
+  },
+  "untested": [
+    "native Mac GPU",
+    "institutional server",
+    "human explanation assessment",
+    "fine-tuning"
+  ]
+}
