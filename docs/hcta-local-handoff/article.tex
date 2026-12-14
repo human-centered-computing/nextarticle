@@ -1,6 +1,6 @@
 \documentclass[11pt]{article}
 \usepackage[hidelinks]{hyperref}
-\title{Evidence-grounded human--AI handoff on local hardware}
+\title{NextHumanAI: Evidence-grounded task handoff on local hardware}
 \author{Murat Delen\\AI contribution: ChatGPT (Human AI)}
 \date{14 December 2026}
 \begin{document}
@@ -18,6 +18,8 @@ Diagnostic regrading & 12/12 & 5/12 & 5/12 & 2/12\\
 Fresh protocol retest & 12/12 & 5/12 & 5/12 & 2/12
 \end{tabular}
 \par The diagnostic row is not a new inference run. The protocol fix made answers readable but did not improve the decision or source score compared with the diagnostic. The absence of unknown document identifiers in the retest does not establish that cited documents were relevant.
+\section{Follow-up: task-current evidence}
+In a separate comparison on eight new synthetic Turkish cases, the full context gave 0/8 parseable answers; the task-current filtered context gave 4/8 parseable answers and 2/8 jointly correct decisions and source sets. The full-context semantic accuracy is not estimable under strict parsing. Both filtered successes were cases with no current evidence. This small comparison does not establish reliable retrieval or readiness. See the \href{evidence.json}{machine-readable follow-up results}.
 \section{Interpretation and limitations}
 One model and a small synthetic set do not establish operational readiness. Future work must separate development and evaluation examples, compare the three profiles, and independently assess the usefulness and accuracy of each handoff. This technical pilot includes AI-assisted writing and internal AI critique, not human peer review or journal acceptance.
 \end{document}
