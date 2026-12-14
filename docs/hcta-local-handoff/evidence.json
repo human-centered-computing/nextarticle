@@ -66,5 +66,50 @@
       "native Mac GPU",
       "server"
     ]
+  },
+  "agora_editorial_dry_run": {
+    "id": "NHA-AGORA-001",
+    "linked_experiment": "NHA-E003",
+    "type": "retrospective single-assistant editorial dry-run; not live NextAgora service or independent review",
+    "scale": {
+      "zero": "absent or incorrect",
+      "one": "present but not tied to a concrete acceptance condition",
+      "two": "specific and traceable; a test is specified when relevant"
+    },
+    "rubric": [
+      {
+        "criterion": "evidence traceability",
+        "direct": 2,
+        "four_rounds": 2,
+        "reason": "Both use the same evidence ID, distinguish gate results from model performance, and avoid a release claim."
+      },
+      {
+        "criterion": "actionable deliverable",
+        "direct": 1,
+        "four_rounds": 2,
+        "reason": "Direct plan proposes another benchmark; joint plan defines a structured NextAgora contribution and a concrete validation step."
+      },
+      {
+        "criterion": "material risk",
+        "direct": 1,
+        "four_rounds": 2,
+        "reason": "Direct plan handles insufficient and contradictory records; joint plan catches a stale bound revision and tests zero unauthorized inference."
+      }
+    ],
+    "totals": {
+      "direct": 4,
+      "four_rounds": 6,
+      "max": 6
+    },
+    "critical_errors_not_observed": [
+      "invented source",
+      "false permission grant"
+    ],
+    "limitations": [
+      "Scored retrospectively by the same ChatGPT assistant that wrote both plans, without blinding, repetition, equivalent per-arm time, or independent review.",
+      "No actual NextAgora service run or NextLife artifact delivery was evaluated.",
+      "The score compares two texts, not model performance or platform effectiveness."
+    ],
+    "next_acceptance": "Freeze the rubric. Run fresh identical-evidence cases with separate baseline output, score independently before revealing mode and execute one proposed NextLife artifact. If the four-round approach produces no useful gain or induces a critical error, revise one role contract at a time and repeat on a separate set."
   }
 }
