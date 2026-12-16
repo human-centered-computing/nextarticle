@@ -1,6 +1,7 @@
 {
   "id": "fixture-not-research",
   "version": "2",
+  "language": "en",
   "title": "SYNTHETIC TEST FIXTURE — Not Research",
   "authors": [{"name":"Example Person (Fictional)","affiliation":"Example Institution (Fictional)"}],
   "abstract":"Synthetic sample for article catalog testing. Nothing here is a study, review outcome, or publication.",

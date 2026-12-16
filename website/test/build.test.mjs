@@ -126,3 +126,28 @@ test('published data is removed from output when no revisions are designated; re
   await assert.rejects(stat(join(dst,'articles')),{code:'ENOENT'});
   assert.match(await index(dst),/No articles published yet/);
 });
+
+test('Turkish and Arabic editions declare reading language and direction; reject unsupported language', async t => {
+  const {src,dst}=await dirs(t);
+  const tr=await record(src,{...approved,id:'fixture-turkish'},{...fixture,id:'fixture-turkish',language:'tr',title:'Yapay test — Makale değildir'});
+  const ar=await record(src,{...approved,id:'fixture-arabic'},{...fixture,id:'fixture-arabic',language:'ar',title:'مثال اختباري — ليس بحثًا'});
+  await writeFile(join(src,'releases.json'),JSON.stringify({releases:[tr,ar]}));
+  assert.equal(await generate(src,dst),2);
+  const home=await index(dst);
+  assert.match(home, /<html lang="en" dir="ltr">/);
+  assert.match(home, /<h3 lang="tr" dir="ltr">/);
+  assert.match(home, /<h3 lang="ar" dir="rtl">/);
+  const turkish=await index(join(dst,'articles','fixture-turkish','2'));
+  assert.match(turkish, /<html lang="tr" dir="ltr">/);
+  const arabic=await index(join(dst,'articles','fixture-arabic','2'));
+  assert.match(arabic, /<html lang="ar" dir="rtl">/);
+  assert.match(arabic, /<nav class="frame" lang="en" dir="ltr"/);
+  assert.match(arabic, /<h2 id="abstract" lang="en">/);
+  const invalid=await record(src,approved,{...fixture,language:'unsupported'});
+  await writeFile(join(src,'releases.json'),JSON.stringify({releases:[invalid]}));
+  await assert.rejects(generate(src,dst), /Unsupported or missing article language/);
+  const {language,...missingLanguage}=fixture;
+  const absent=await record(src,approved,missingLanguage);
+  await writeFile(join(src,'releases.json'),JSON.stringify({releases:[absent]}));
+  await assert.rejects(generate(src,dst),/Invalid fields: article/);
+});

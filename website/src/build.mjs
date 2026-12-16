@@ -7,6 +7,8 @@ const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const version = /^[1-9]\d*(?:\.\d+){0,2}$/;
 const digest = /^[a-f0-9]{64}$/;
+const languages = new Set(['en','tr','de','ar','ku','es','ja','zh-CN','fr','ru']);
+const direction = lang => lang === 'ar' ? 'rtl' : 'ltr';
 const esc = str => str.replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[c]);
 const ok = (condition, message) => { if (!condition) throw Error(message); };
 const shape = (x, keys, label) => ok(x && typeof x === 'object' && !Array.isArray(x)
@@ -32,8 +34,9 @@ async function file(path, dir, limit) {
   return readFile(path);
 }
 function article(data, release) {
-  shape(data, ['id','version','title','authors','abstract','sections','references'], 'article');
+  shape(data, ['id','version','language','title','authors','abstract','sections','references'], 'article');
   ok(data.id === release.id && data.version === release.version, 'Article identity/version mismatch');
+  ok(languages.has(data.language), 'Unsupported or missing article language');
   str(data.title, 240, 'title');
   str(data.abstract, 5000, 'abstract');
   list(data.authors, 50, 'authors', 1);
@@ -85,24 +88,24 @@ async function load(src) {
   return records.sort((a,b) => b.releasedOn.localeCompare(a.releasedOn) || b.version.localeCompare(a.version,'en',{numeric:true}) || a.id.localeCompare(b.id));
 }
 const href = (a, prefix = '') => `${prefix}articles/${a.id}/${a.version}/`;
-const page = (title, prefix, body) => `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'"><title>${esc(title)} | NextArticle</title><link rel="stylesheet" href="${prefix}assets/site.css"></head>
-<body><a class="skip" href="#content">Skip to content</a><header><nav class="frame" aria-label="Primary"><a class="brand" href="${prefix || './'}">Next<span>Article</span></a><span class="nav-meta">Public research library</span></nav></header><main class="frame" id="content">${body}</main><footer class="frame">NextArticle <span>Human-led research · Public editions only</span></footer></body></html>\n`;
-const chip = '<span class="badge">Published on NextArticle</span>';
+const page = (title, prefix, body, lang = 'en') => `<!doctype html>
+<html lang="${lang}" dir="${direction(lang)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'"><title>${esc(title)} | NextArticle</title><link rel="stylesheet" href="${prefix}assets/site.css"></head>
+<body><a class="skip" href="#content" lang="en" dir="ltr">Skip to content</a><header><nav class="frame" lang="en" dir="ltr" aria-label="Primary"><a class="brand" href="${prefix || './'}">Next<span>Article</span></a><span class="nav-meta">Public research library</span></nav></header><main class="frame" id="content">${body}</main><footer class="frame" lang="en" dir="ltr">NextArticle <span>Human-led research · Public editions only</span></footer></body></html>\n`;
+const chip = '<span class="badge" lang="en" dir="ltr">Published on NextArticle</span>';
 const nameList = (a) => esc(a.authors.map(x => x.name).join(', '));
 const link = (url, name) => `<a href="${esc(url)}">${esc(name)}</a>`;
 const listing = (all) => {
   const latest = [...new Map([...all].reverse().map(a => [a.id,a])).values()].sort((a,b) => b.releasedOn.localeCompare(a.releasedOn) || a.id.localeCompare(b.id));
   return page('Published articles','',`<section class="hero"><p class="eyebrow">OPEN RESEARCH</p><h1>Published articles</h1><p>Read human-authorized editions, trace their sources, and see what changed between versions.</p></section><section aria-labelledby="browse"><div class="section-head"><h2 id="browse">Article catalog</h2><span>${latest.length} ${latest.length === 1 ? 'article' : 'articles'}</span></div>${latest.length
-    ? `<ol class="catalog">${latest.map(a => `<li><article>${chip}<h3><a href="${href(a)}">${esc(a.title)}</a></h3><p class="meta">${nameList(a)} · <time datetime="${a.releasedOn}">${a.releasedOn}</time> · Version ${a.version}</p><p class="summary">${esc(a.abstract.length > 520 ? a.abstract.slice(0,520).trim() + '…' : a.abstract)}</p></article></li>`).join('')}</ol>`
+    ? `<ol class="catalog">${latest.map(a => `<li><article>${chip}<h3 lang="${a.language}" dir="${direction(a.language)}"><a href="${href(a)}">${esc(a.title)}</a></h3><p class="meta"><bdi lang="${a.language}">${nameList(a)}</bdi> · <time datetime="${a.releasedOn}">${a.releasedOn}</time> · Version ${a.version}</p><p class="summary" lang="${a.language}" dir="${direction(a.language)}">${esc(a.abstract.length > 520 ? a.abstract.slice(0,520).trim() + '…' : a.abstract)}</p></article></li>`).join('')}</ol>`
     : '<div class="empty"><h3>No articles published yet</h3><p>Only explicitly authorized public editions will appear here. Manuscripts and review materials are not shown.</p></div>'}</section>`);
 };
 function detail(a, records) {
   const prefix = '../../../';
   const citation = `${a.authors.map(x => x.name).join('; ')} (${a.releasedOn.slice(0,4)}). ${a.title}. NextArticle, v${a.version}.`;
-  return page(a.title,prefix,`<p class="breadcrumb"><a href="${prefix}">← All published articles</a></p><article class="paper"><div class="paper-head">${chip}<h1>${esc(a.title)}</h1><p class="meta"><time datetime="${a.releasedOn}">${a.releasedOn}</time> · Version ${a.version}</p><ul class="authors">${a.authors.map(x => `<li>${esc(x.name)}${x.affiliation ? ` <span>${esc(x.affiliation)}</span>` : ''}</li>`).join('')}</ul></div>
-<div class="columns"><div class="reading"><section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2><p>${esc(a.abstract)}</p></section>${a.sections.map(s => `<section><h2>${esc(s.title)}</h2>${s.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}</section>`).join('')}<section aria-labelledby="references"><h2 id="references">References</h2>${a.references.length ? `<ol class="references">${a.references.map(r=>`<li>${link(r.url,r.citation)}</li>`).join('')}</ol>`: '<p>No references are listed for this edition.</p>'}</section></div>
-<aside><section><h2>Cite this edition</h2><p>${esc(citation)}</p><p><a href="./">Permanent version link</a></p></section><section><h2>Public versions</h2><ul>${records.filter(b=>b.id===a.id).map(b=>`<li>${a.version===b.version ? `<span aria-current="page">Version ${b.version}</span>` : `<a href="${href(b,prefix)}">Version ${b.version}</a>`} <span class="version-date">· ${b.releasedOn}</span></li>`).join('')}</ul></section><section><h2>Release records</h2><ul><li>${link(a.approval.review,'Independent review record')}</li><li>${link(a.approval.publication,'Human publication authorization')}</li></ul><small>NextArticle publication is not a claim of journal acceptance.</small></section></aside></div></article>`);
+  return page(a.title,prefix,`<p class="breadcrumb" lang="en" dir="ltr"><a href="${prefix}">← All published articles</a></p><article class="paper"><div class="paper-head">${chip}<h1>${esc(a.title)}</h1><p class="meta"><time datetime="${a.releasedOn}">${a.releasedOn}</time> · <span lang="en">Version</span> ${a.version}</p><ul class="authors">${a.authors.map(x => `<li>${esc(x.name)}${x.affiliation ? ` <span>${esc(x.affiliation)}</span>` : ''}</li>`).join('')}</ul></div>
+<div class="columns"><div class="reading"><section aria-labelledby="abstract"><h2 id="abstract" lang="en">Abstract</h2><p>${esc(a.abstract)}</p></section>${a.sections.map(s => `<section><h2>${esc(s.title)}</h2>${s.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}</section>`).join('')}<section aria-labelledby="references"><h2 id="references" lang="en">References</h2>${a.references.length ? `<ol class="references">${a.references.map(r=>`<li>${link(r.url,r.citation)}</li>`).join('')}</ol>`: '<p lang="en">No references are listed for this edition.</p>'}</section></div>
+<aside lang="en" dir="ltr"><section><h2>Cite this edition</h2><p lang="${a.language}" dir="${direction(a.language)}">${esc(citation)}</p><p><a href="./">Permanent version link</a></p></section><section><h2>Public versions</h2><ul>${records.filter(b=>b.id===a.id).map(b=>`<li>${a.version===b.version ? `<span aria-current="page">Version ${b.version}</span>` : `<a href="${href(b,prefix)}">Version ${b.version}</a>`} <span class="version-date">· ${b.releasedOn}</span></li>`).join('')}</ul></section><section><h2>Release records</h2><ul><li>${link(a.approval.review,'Independent review record')}</li><li>${link(a.approval.publication,'Human publication authorization')}</li></ul><small>NextArticle publication is not a claim of journal acceptance.</small></section></aside></div></article>`,a.language);
 }
 export async function generate(src, output) {
   const records = await load(src);
