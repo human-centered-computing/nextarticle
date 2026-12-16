@@ -34,4 +34,10 @@ Atıf, veri ve katkılar, inceleme ve dışa aktarmadan önce [NextArticle filtr
 
 **Akış:** Taslak → bağımsız insan hakemliği → düzeltme → insanın dışa aktarmaya hazır kararı. Giriş ve literatür → yöntem → varsa bulgular → tartışma ve sınırlılıklar → sonuç. Olumsuz ve sonuçsuz bulgular korunur. Yazarlık katkıya dayanır; dergiye gönderim ayrı insan kararıdır.
 
+## SCIE hedefli çalışmalar için gönderim eşiği
+
+Genel hakemlik akışından önce [NextEthics hazırlık kuralı](https://github.com/human-centered-computing/nextethics/blob/main/docs/governance/SCIE-RESEARCH-AND-RELEASE-GATE.tr.md) uygulanır. Hazırlık belgelenene kadar taslak özeldir: yazar göndermez, hakem görevlendirilmez, ön baskı veya yayın yapılmaz ve NextAgora’daki ilgili tartışma duraklatılır. Özel yazım ve kaynak doğrulama sürebilir; otomatik kontroller insan hakemliği değildir. Hazırlık tamamlandığında hedef dergiye tam sürümü gönderme kararı ve işlemi yetkili insan yazara aittir; otomatik gönderim yapılmaz. Dergi hakemliği gönderimden sonra gelir. NextArticle yayını ve ön baskı için ayrıca insan kararı ve dergi politikasına uygunluk gerekir.
+
+Yetkili, açık tartışmalarda **en çok 1.000 tur** yapılabilir. Tur, bir soru veya itiraz ve ilgili değerlendirmeler kümesidir. Bu sınır bir hedef veya duraklatılmış bir tartışmayı yeniden açma yetkisi değildir.
+
 **İlk deneme önerisi:** NH-001’de önce sentetik bir örnekle aynı kaynak paketinden tek model yanıtı ve üç merkezli tartışmayı karşılaştır. Bir insan inceleyici iki taslaktaki kaynak–iddia bağlarını, karşı örnekleri ve inceleme yükünü kontrol edebilmeli. Gerçek katılımcı veya üretim verisi bu belgeyle yetkilendirilmez.
