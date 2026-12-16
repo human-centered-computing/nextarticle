@@ -2,7 +2,7 @@
 
 # NextArticle
 
-**Status:** Design and documentation. No implemented application or live data integrations.
+**Status:** Research workspace design and documentation; an optional static [public article catalog prototype](website/README.md) is available for local preview. No site deployment or live data integration is enabled here.
 
 NextArticle is the NextLife workspace for human-led academic writing, evidence links and manuscript review history. NextAgora prepares the initial research; NextCouncil provides human oversight, and an accountable researcher runs the study and writes the manuscript. NextRoadmap remains the living research analysis.
 

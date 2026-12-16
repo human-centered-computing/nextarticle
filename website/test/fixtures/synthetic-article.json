@@ -1,0 +1,9 @@
+{
+  "id": "fixture-not-research",
+  "version": "2",
+  "title": "SYNTHETIC TEST FIXTURE — Not Research",
+  "authors": [{"name":"Example Person (Fictional)","affiliation":"Example Institution (Fictional)"}],
+  "abstract":"Synthetic sample for article catalog testing. Nothing here is a study, review outcome, or publication.",
+  "sections": [{"title":"Rendering example","paragraphs":["This obviously fictional example tests that a public extension can display article text and references without exposing private material."]}],
+  "references": [{"citation":"Example reference for layout only","url":"https://example.org/reference"}]
+}
