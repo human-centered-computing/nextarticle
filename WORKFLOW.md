@@ -20,4 +20,12 @@
 
 4. **Produce a reviewable NextArticle draft.** NextRoadmap remains the living analysis. Pin the topic, analysis and cleared evidence revisions. Link material claims to supporting and refuting evidence, a human verifier and limitations. Keep restricted raw data in its source; use approved references or safe summaries. Re-review if data scope changes. Preserve adverse and inconclusive results. Apply the [NextArticle evidence filter](EVIDENCE-FILTER.md) to citations, data and contributions before review and export. The [NextArticle working group](PEER-REVIEW.md) separates authors, independent reviewers and NextEthics-based review. Draft → independent human peer review → revision → ready for human export. A human approves authorship and any separate submission.
 
+## Submission gate for SCIE-targeted research
+
+Before applying the general review workflow, follow the [NextEthics readiness rule](https://github.com/human-centered-computing/nextethics/blob/main/docs/governance/SCIE-RESEARCH-AND-RELEASE-GATE.md). Until readiness is documented, the draft stays private: the author does not submit it, reviewers are not assigned, no preprint or release is posted, and the associated NextAgora discussion pauses. Private drafting and source checks may continue; automated checks are not human peer review. Once ready, an authorized human author decides and submits the exact revision to the chosen journal; there is no automatic submission. Journal peer review follows submission. A NextArticle release or preprint requires a separate human decision and must respect the target journal’s policy.
+
+**Reference check order:** First verify that each reference exists and establish its provenance: authors, year, DOI or other stable identifier, cited version, and corrections or retractions. Then check subject relevance and how well the evidence supports the specific claim. The author checks first; an authorized independent reviewer assigned after readiness follows the same order. This rule does not authorize assigning a reviewer before readiness.
+
+Authorized open discussions have an upper limit of **1,000 rounds**. A round is one question or objection and its set of assessments. This is not a target or permission to restart a paused discussion.
+
 **First proposed exercise:** use a synthetic case for NH-001 to compare a single response against three-center deliberation with the same source pack. A human reviewer should be able to check traceability, counterexamples and review effort. This design does not authorize real participant or production data.
