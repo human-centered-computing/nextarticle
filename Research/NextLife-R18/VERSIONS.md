@@ -16,4 +16,4 @@ Her bağlantı değişmez bir Git commit’ine gider. Türkçe ve İngilizce sü
 
 Yayın eşiği: Dört gerçek değerlendirme de aynı son metni hazır bulmalı; eski sürüm kararları yeniden kullanılmaz.
 
-[Hakem yanıtları ve gönderim kaydı](ReviewHistory/README.md).
+[Hakem yanıtları ve gönderim kaydı](PeerReview/README.md).

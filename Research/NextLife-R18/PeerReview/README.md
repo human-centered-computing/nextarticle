@@ -1,8 +1,8 @@
-# AI-assisted pre-submission reviews / Yapay zekâ yayın öncesi değerlendirmeleri
+# PeerReview: AI-assisted pre-submission assessments
 
 Reviewed versions are exact, immutable Git commits. These are genuine model responses or clearly marked editorial summaries, not actual journal peer review. A missing response is never an approval. Private provider-session addresses and operational details are omitted.
 
-| Sürüm | Hakem | Karar | Kayıt |
+| Version | Reviewer | Verdict | Record |
 |---|---|---|---|
 | R18.2 (`d4ee97a`) | ChatGPT | MAJOR REVISION REQUIRED | [Editorial summary, not complete transcript](d4ee97a/ChatGPT.md) |
 | R18.2 (`d4ee97a`) | Gemini | MAJOR REVISION REQUIRED | [Editorial summary, not complete transcript](d4ee97a/Gemini.md) |
