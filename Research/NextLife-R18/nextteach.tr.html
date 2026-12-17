@@ -1,22 +1,100 @@
 <!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>NextTeach · İnsan merkezli dönüşüm</title>
-<style>
-:root{color-scheme:light;--ink:#132d32;--muted:#425961;--accent:#075f55;--paper:#fffefa;--edge:#bdd2c9;--wash:#eaf5ef}
-*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:1.07rem/1.65 system-ui,sans-serif}
-main{max-width:73rem;margin:auto;padding:clamp(1rem,5vw,4rem)} article>section{max-width:83ch;margin-block:2.4rem}
-header>p{max-width:76ch}h1,h2,h3{line-height:1.18}h1{font-size:clamp(2rem,4.6vw,3.45rem);max-width:26ch;margin:.3em 0}h2{font-size:1.65rem}h3{font-size:1.2rem}
-a{color:var(--accent);text-underline-offset:.15em;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible{outline:3px solid #995003;outline-offset:3px}
-nav ul{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;list-style:none;padding:0}nav,.case{border:1px solid var(--edge);border-radius:.6rem;padding:.65rem 1rem;background:var(--wash)}
-.tag{font-size:.9rem;font-weight:700;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}.muted{color:var(--muted)}
-section:target{scroll-margin-top:1rem}ul li+li,ol li+li{margin-top:.3rem}details{border:1px solid var(--edge);padding:.7rem 1rem;border-radius:.45rem}summary{cursor:pointer}
-table{width:100%;border-collapse:collapse;font-size:.95rem}caption{text-align:left;font-weight:650;margin:.5em 0}td,th{padding:.55em;border:1px solid var(--edge);text-align:start;vertical-align:top;overflow-wrap:anywhere}thead th{background:var(--wash)}
-@media(max-width:46rem){table{font-size:.83rem}td,th{padding:.4em}} @media print{nav{display:none}main{padding:0}article>section{break-inside:auto}a{color:inherit}}
-</style></head><body><main><article>
-<header><h1>NextTeach · İnsan merkezli dönüşüm</h1><p><a href="index.tr.html">Makaleye dön</a> · <a href="nextteach.en.html" hreflang="en">English</a></p></header><section id="lesson"><h2>Ders eki · NextTeach için taslak</h2>
-<p><strong>Öğrenme hedefi:</strong> İşleyişte görülen olası bir iyileşmede, bir göstergeyi insanın elde ettiği sonuçtan ayırmak ve uygun bir doğrulama adımı önermek.</p>
-<h3>1. Bildiğin bir sorunla bağlantı kur</h3><p>Kuyruk kısaldı. Öğrenci kayıt olabildi mi? Bu ifadenin hangi kısmı kanıtla destekleniyor, hangi kısmı hâlâ bilinmiyor?</p>
-<h3>2. Bir tasarım kararını incele</h3><p><a href="https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/r18-workspaces/index.html">ChatGPT iyileştirmesini</a> aç ve kurgusal NextVoice örneğini çalıştır. Ardından sonuç sorusunu <a href="https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/index.html">insanın önerdiği başlangıç tasarımıyla</a> karşılaştır. Aynı bilgiyi kâğıt üzerindeki bir kontrol listesinde nasıl sunabileceğini düşün. Amaçlanan faydayı <a href="index.tr.html#e6">E6</a> tarayıcı kontrolüyle karşılaştır.</p>
-<h3>3. Anladığını sınamak için bir soru</h3><p>Bir öğrenci, “Tarayıcı kontrolleri geçtiğine göre tasarım kayıt işlemini daha adil hâle getirdi” diyor. Kanıta dayanarak aslında hangi sonuca varabiliriz?</p>
-<details><summary>Açıklamayı göster</summary><p>Kontroller, belirli arayüz davranışlarının sentetik verilerle çalıştığını gösterir. Adaletle ilgili bir iddia için hangi grupların hangi ölçütle karşılaştırıldığının gerekçelendirilmesi ve gerçek kayıt erişimi ile hatalara ilişkin kanıt gerekir. Şu an söylenebilecek olan, tasarımın bu soruyu incelemeye elverişli hâle getirdiğidir.</p></details>
-<h3>4. Bir karşı örnek düşün</h3><p>Bir kontrol listesi ve bir yazılım ekranı kayıt hakkında aynı doğru yanıtı veriyor, ama kontrol listesi daha az çaba gerektiriyor. Yazılım eklemeyi ne gerekçelendirebilir?</p><details><summary>Yanıtını karşılaştır</summary><p>Örneğin daha fazla hataya yol açmadan insan desteğine ve itiraza daha kolay erişim gibi, kanıtla desteklenen ayrı bir fayda gerekçe olabilir. Yazılımın varlığı tek başına bir fayda değildir ve iki ders örneği de ölçülmüş kanıt sayılmaz.</p></details></section></article></main></body></html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>NextTeach · Sorundan insan sonucuna</title><style>
+:root{color-scheme:light;--ink:#153138;--muted:#455f66;--accent:#075f55;--paper:#fffefa;--edge:#b5cbc2;--wash:#eaf5ef;--focus:#8c4500}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f7f3;color:var(--ink);font:1.03rem/1.64 system-ui,sans-serif}
+main{max-width:72rem;margin:auto;padding:clamp(.9rem,4vw,3rem)}
+header,section{border:1px solid var(--edge);background:var(--paper);border-radius:1rem;padding:clamp(1rem,3.7vw,2rem);margin-block:1rem}
+h1,h2,h3{line-height:1.2}h1{font-size:clamp(2rem,5vw,3.7rem);max-width:28ch;margin:.24em 0}h2{font-size:clamp(1.45rem,3vw,2rem);margin:.15em 0 .4em}h3{font-size:1.15rem}
+p,li{max-width:78ch}a{color:var(--accent);text-underline-offset:.15em;overflow-wrap:anywhere}
+nav,.controls{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+nav a,button{padding:.6rem .8rem;border:1px solid var(--edge);border-radius:.5rem;line-height:1.25}
+button{min-height:44px;background:#fff;color:var(--ink);font:inherit;font-weight:650;cursor:pointer}
+button[aria-pressed=true],button[type=submit]{background:var(--accent);color:#fff;border-color:var(--accent)}
+button:disabled{cursor:default;border-style:dashed;color:var(--muted);background:#f3f4f2}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.muted{color:var(--muted)}.tag,.step{font-weight:750;color:var(--accent);margin:.1em 0}
+.case,.panel,.feedback{border:1px solid var(--edge);border-radius:.65rem;background:var(--wash);padding:.75rem 1rem;margin-block:1rem}
+.feedback:empty{border:0;padding:0;margin:0}fieldset{margin:1rem 0;border:1px solid var(--edge);border-radius:.65rem;padding:.7rem 1rem}legend{font-weight:700}label{display:flex;gap:.6rem;align-items:center;min-height:44px}
+input{accent-color:var(--accent);width:1.15rem;height:1.15rem;flex-shrink:0} details{margin:.65rem 0;border:1px solid var(--edge);border-radius:.55rem;padding:.55rem .85rem}summary{cursor:pointer;min-height:44px;display:list-item;padding:.45rem .05rem;font-weight:700}
+[hidden]{display:none!important}section:target{scroll-margin-block-start:1rem}.progress{color:var(--muted);font-weight:700}
+@media(max-width:33rem){.controls>button{flex:auto;max-width:100%;white-space:normal}nav a{overflow-wrap:normal}}
+@media print{nav,.controls,form{display:none}main{padding:0}body{background:#fff}}
+</style></head><body><main>
+<header><p class="tag">NextTeach · İnsan merkezli dönüşüm</p><h1>Sorundan insan sonucuna</h1><p>Kuyruk kısalınca, öğrencinin işi gerçekten çözülmüş olur mu? Bu derste bir göstergeyi, bir arayüz testini ve bir insan sonucunu birbirinden ayıracağız.</p><p><a href="index.tr.html">Makaleye dön</a> · <a href="nextteach.en.html" lang="en" hreflang="en">English</a></p><nav aria-label="NextTeach"><a href="#curiosity">1. Merak</a><a href="#explanation">2. Açıklama</a><a href="#defense">3. Savunma</a></nav><p class="muted">Tüm vakalar kurgusaldır. Seçimler kaydedilmez veya gönderilmez.</p><noscript><p>Etkileşim için JavaScript gerekir. Aşağıdaki açıklamalar ve jüri yanıtları JavaScript olmadan da okunabilir.</p></noscript></header>
+<section id="curiosity" aria-labelledby="curiosity-title"><p class="step">1. Merak</p><h2 id="curiosity-title">Kuyruk kısaldı. Peki öğrenci kayıt oldu mu?</h2><p>HumanAI ile: Önce tahminini bir cümleyle söyle. Seni hangi kanıtın ikna ettiğini de belirt, sonra kontrol et.</p>
+<div id="scenario-controls" class="controls" role="group" aria-label="Kurgusal kanıtı seç" hidden><button type="button" data-scenario="scenario-0" aria-controls="scenario-0" aria-pressed="false" data-result="unknown">Kısa kuyruk</button><button type="button" data-scenario="scenario-1" aria-controls="scenario-1" aria-pressed="false" data-result="yes">Kayıt onayı</button><button type="button" data-scenario="scenario-2" aria-controls="scenario-2" aria-pressed="false" data-result="no">İşlem sonuçlanmadı</button></div>
+<div id="scenario-0" class="case" data-scenario-panel data-feedback="Bekleme süresi azalmış, ancak öğrencinin kaydının tamamlandığı bilinmiyor."><h3>Kısa kuyruk</h3><p>Bekleme 35 dakikadan 12 dakikaya düştü. Öğrencinin kayıt işleminin son durumunu gösteren bir kayıt yok.</p><noscript><p>Bekleme süresi azalmış, ancak öğrencinin kaydının tamamlandığı bilinmiyor.</p></noscript></div>
+<div id="scenario-1" class="case" data-scenario-panel data-feedback="Yetkili kayıt kaynağı bu öğrenci için zamanında tamamlanmayı doğruluyor. Bu, tasarımın iyileşmeye neden olduğunu tek başına göstermez."><h3>Kayıt onayı</h3><p>Öğrencinin uygunluğu doğrulandı. Yetkili kayıt sistemi, öğrencinin kaydının süresi içinde tamamlandığını onayladı.</p><noscript><p>Yetkili kayıt kaynağı bu öğrenci için zamanında tamamlanmayı doğruluyor. Bu, tasarımın iyileşmeye neden olduğunu tek başına göstermez.</p></noscript></div>
+<div id="scenario-2" class="case" data-scenario-panel data-feedback="Kayıt sonucu olumsuzdur. Güvenilir biçimde bilinmeyen şey, sorunun nedeni ve başka öğrencilerin aynı durumda olup olmadığıdır."><h3>İşlem sonuçlanmadı</h3><p>Yetkili kayıt sistemi, öğrencinin süre sonuna kadar kaydını tamamlayamadığını doğruladı.</p><noscript><p>Kayıt sonucu olumsuzdur. Güvenilir biçimde bilinmeyen şey, sorunun nedeni ve başka öğrencilerin aynı durumda olup olmadığıdır.</p></noscript></div>
+<form id="case-form" data-expected="unknown" data-correct="Doğru." data-reconsider="Kanıta bir daha bakalım." hidden><fieldset><legend>Bu kanıta göre öğrencinin kayıt durumu nedir?</legend><label><input type="radio" name="outcome" value="yes" required>Kayıt tamamlandı</label><label><input type="radio" name="outcome" value="no" required>Kayıt tamamlanmadı</label><label><input type="radio" name="outcome" value="unknown" required>Henüz bilinmiyor</label></fieldset><button type="submit">Yanıtı kontrol et</button></form><p id="case-feedback" class="feedback" role="status" aria-live="polite" aria-atomic="true"></p></section>
+<section id="explanation" aria-labelledby="explanation-title"><p class="step">2. Açıklama</p><h2 id="explanation-title">Bir ihtiyaç nasıl sınanabilir bir tasarıma dönüşür?</h2><p>Dört durağı sırayla incele. Bu bir öğrenme rotası; canlı modüllerin otomatik olarak bu sırayla çalıştığı anlamına gelmez.</p>
+<div id="flow-controls" class="controls" role="group" aria-label="İncelenecek tasarım durağı" hidden><button type="button" data-flow="flow-0" aria-controls="flow-0" aria-pressed="false" >1. NextAgora</button><button type="button" data-flow="flow-1" aria-controls="flow-1" aria-pressed="false" >2. NextRoadmap</button><button type="button" data-flow="flow-2" aria-controls="flow-2" aria-pressed="false" >3. NextDesign</button><button type="button" data-flow="flow-3" aria-controls="flow-3" aria-pressed="false" >4. Gerçek sonuç</button></div>
+<article class="panel" id="flow-0" data-flow-panel><h3>NextAgora</h3><p>İhtiyaç ve olası çözümler tartışılır. Öğrencinin sorunu kayıt olamamak; kuyruğun uzunluğu yalnızca olası bir etken. Yazılım gerektirmeyen seçeneği de masada tut.</p><p><strong>Kanıt sınırı:</strong> Tartışma kaydı, kararın izini gösterir; sorunun çözüldüğünü göstermez.</p><p><a href="index.tr.html#e1">Tartışma arşivi</a></p></article>
+<article class="panel" id="flow-1" data-flow-panel><h3>NextRoadmap</h3><p>Güncellenen analiz, her görünümün amacını, sınırını, işi nereye devredeceğini ve bir kabul ölçütünü kayda bağlar.</p><p><strong>Kanıt sınırı:</strong> 66 görünüm ve 266 tasarlanan devir, kurulu servis veya çalışan bağlantı sayısı değildir.</p><p><a href="index.tr.html#e2">Modül analizi</a></p></article>
+<article class="panel" id="flow-2" data-flow-panel><h3>NextDesign</h3><p>İnsan önerisindeki tasarımı koru ve iyileştirmeyi aynı örnek üzerinde dene. NextVoice ihtiyacı, NextSupport uygulama hatasını, NextProject proje önerisini ele alır.</p><p><strong>Kanıt sınırı:</strong> Belirli bir tarayıcı kontrolünün geçmesi, gerçek bir modülde erişimin ya da işlemin tamamlandığını kanıtlamaz.</p><p><a href="index.tr.html#e4">Etkileşimli temel tasarım</a></p></article>
+<article class="panel" id="flow-3" data-flow-panel><h3>Gerçek sonuç</h3><p>Öğrenci için asıl soru, uygun olduğu dönemde kayıt işlemini tamamlayıp tamamlamadığıdır. Doğrulanmış sonuç ile bilinmeyen durumları ayrı kaydet.</p><p><strong>Kanıt sınırı:</strong> Bu makalede gerçek kayıt sonucu ölçülmedi. Bir etki iddiası için izinli saha çalışması ve uygun karşılaştırma gerekir.</p><p><a href="index.tr.html#evaluation">Önerilen insan değerlendirmesi</a></p></article>
+<h3>Aynı tasarımı iyileştiren dört farklı katkı</h3>
+<div id="refinement-controls" class="controls" role="group" aria-label="İncelenecek katkı" hidden><button type="button" data-refinement="refinement-0" aria-controls="refinement-0" aria-pressed="false" >ChatGPT</button><button type="button" data-refinement="refinement-1" aria-controls="refinement-1" aria-pressed="false" >Gemini</button><button type="button" data-refinement="refinement-2" aria-controls="refinement-2" aria-pressed="false" >Claude</button><button type="button" data-refinement="refinement-3" aria-controls="refinement-3" aria-pressed="false" >Codex</button></div>
+<article class="panel" id="refinement-0" data-refinement-panel><h3>ChatGPT</h3><p>Üç giriş örneğine ayrı sonuç sorusu ekledi.</p><p><strong>Kanıt sınırı:</strong> Üç farklı örnek sonucu açıldı. Gerçek öğrencinin kayıt olduğu gösterilmedi.</p><p><a href="https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/r18-workspaces/index.html">İyileştirmeyi aç: ChatGPT</a> · <a href="index.tr.html#e6">Tarayıcı kontrol kaydı</a></p></article>
+<article class="panel" id="refinement-1" data-refinement-panel><h3>Gemini</h3><p>Bağlantı sonucunu duyurmak için ekranda sabit bir canlı bölge kullandı.</p><p><strong>Kanıt sınırı:</strong> Sonuç güncellendi ve düğme odağı kaldı. Ekran okuyucunun gerçekten sesli duyuru yaptığı test edilmedi.</p><p><a href="https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/gemini/improved/r18-workspaces/index.html">İyileştirmeyi aç: Gemini</a> · <a href="index.tr.html#e6">Tarayıcı kontrol kaydı</a></p></article>
+<article class="panel" id="refinement-2" data-refinement-panel><h3>Claude</h3><p>Modülün adı dışında amacı ve açıklamasıyla da aranmasını sağladı.</p><p><strong>Kanıt sınırı:</strong> Amaçla arama ve aramayı temizleyince listenin geri gelmesi sınandı. İnsanların daha hızlı bulduğu ölçülmedi.</p><p><a href="https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/index.html">İyileştirmeyi aç: Claude</a> · <a href="index.tr.html#e6">Tarayıcı kontrol kaydı</a></p></article>
+<article class="panel" id="refinement-3" data-refinement-panel><h3>Codex</h3><p>Modülün amacını Sade ve Ayrıntılı’da aynı tuttu; rotanın zorunlu olmadığını açıkladı.</p><p><strong>Kanıt sınırı:</strong> Amaç iki görünümde de aynıydı. Bu değişikliğin işi daha anlaşılır veya daha kolay kıldığı henüz ölçülmedi.</p><p><a href="https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/index.html">İyileştirmeyi aç: Codex</a> · <a href="index.tr.html#e6">Tarayıcı kontrol kaydı</a></p></article>
+</section><section id="defense" aria-labelledby="defense-title"><p class="step">3. Savunma</p><h2 id="defense-title">Jüri provası</h2><p>HumanAI ile: Soruya önce kendi sözlerinle yanıt ver. Hazır olduğunda karşılaştırmak için örnek yanıtı aç; sonra sıradaki soruya geç.</p><p id="jury-progress" class="progress" data-format="Soru {n} / {total}" aria-live="polite"></p>
+<article class="panel" data-jury><h3 tabindex="-1">1. Bir gösterge, sonuç yerine geçer mi?</h3><p>Kuyruk %60 kısaldı ama kaydın tamamlanıp tamamlanmadığı bilinmiyor. Bu çalışmada hangi iddiayı savunursun?</p><details><summary>Örnek yanıtı aç</summary><p>Yalnızca kuyruğun kısaldığını. Kayıt başarısı bilinmiyor. Gerekli sonraki kanıt, uygun öğrencinin belirlenen süre içinde işlemi gerçekten tamamladığını gösteren yetkili kayıttır.</p></details></article>
+<article class="panel" data-jury><h3 tabindex="-1">2. 24 kontrol neyi kanıtlar?</h3><p>Dört sürüm, iki genişlik ve üçer kontrol: 24 geçiş kaydı var. Ne söyleyebilirsin, neyi söyleyemezsin?</p><details><summary>Örnek yanıtı aç</summary><p>Bu koşullarda seçilen arayüz davranışları için 24 geçiş kaydı vardır; 24 katılımcı veya 24 bağımsız ölçüm değildir. Erişilebilirlik uyumu, gerçek kayıt erişimi ve model üstünlüğü çıkarılamaz.</p></details></article>
+<article class="panel" data-jury><h3 tabindex="-1">3. Yazılım eklememek ne zaman daha iyi?</h3><p>Aynı bilgiyi veren kâğıt kontrol listesi benzer doğruluk ve daha az iş yükü sağlıyor. Yazılım önerisini nasıl savunursun?</p><details><summary>Örnek yanıtı aç</summary><p>Yazılımı kendiliğinden tercih etmem. İnsan desteğine veya itiraza erişim gibi ayrı bir faydayı, aynı bilgiyi sunan karşılaştırıcıyla ve uygun ölçülerle göstermem gerekir.</p></details></article>
+<article class="panel" data-jury><h3 tabindex="-1">4. Dört katkıdan bir kazanan çıkar mı?</h3><p>Dört model aynı mevcut tasarımı farklı biçimde iyileştirdi. Neden birini en iyi ilan etmiyoruz?</p><details><summary>Örnek yanıtı aç</summary><p>Çıktılar farklı sorunları ele alıyor ve modellerin erişebildiği bağlam tam olarak eşit değildi. Yalnızca gözlenen tasarım mekanizmalarını karşılaştırabiliriz; model üstünlüğü ya da birleştirilmiş sürümün sonucu ölçülmedi.</p></details></article>
+<div class="controls" id="jury-controls" hidden><button id="jury-previous" type="button">Önceki soru</button><button id="jury-next" type="button">Sonraki soru</button></div></section></main><script>
+(()=>{'use strict';
+const run=(selector,panelSelector,key)=>{
+  const controls=document.querySelector(selector); if(!controls) return;
+  const buttons=Array.from(controls.querySelectorAll('button'));
+  const panels=Array.from(document.querySelectorAll(panelSelector));
+  const select=(id)=>{
+    for(const panel of panels){panel.hidden=panel.id!==id}
+    for(const button of buttons){button.setAttribute('aria-pressed',String(button.dataset[key]===id))}
+  };
+  controls.hidden=false;
+  for(const button of buttons){button.addEventListener('click',()=>select(button.dataset[key]))}
+  select(buttons[0].dataset[key]); return select;
+};
+const form=document.querySelector('#case-form');
+const feedback=document.querySelector('#case-feedback');
+run('#scenario-controls','[data-scenario-panel]','scenario');
+for(const button of document.querySelectorAll('[data-scenario]')){
+  button.addEventListener('click',()=>{
+    form.dataset.expected=button.dataset.result;
+    form.reset(); feedback.textContent='';
+  });
+}
+form.hidden=false;
+form.addEventListener('change',()=>{feedback.textContent=''});
+form.addEventListener('submit',(event)=>{
+  event.preventDefault();
+  const answer=new FormData(form).get('outcome');
+  const scenario=document.getElementById(document.querySelector('[data-scenario][aria-pressed=true]').dataset.scenario);
+  feedback.textContent=(answer===form.dataset.expected ? form.dataset.correct : form.dataset.reconsider)+' '+scenario.dataset.feedback;
+});
+run('#flow-controls','[data-flow-panel]','flow');
+run('#refinement-controls','[data-refinement-panel]','refinement');
+const items=Array.from(document.querySelectorAll('[data-jury]'));
+const previous=document.querySelector('#jury-previous');
+const next=document.querySelector('#jury-next');
+const progress=document.querySelector('#jury-progress');
+let position=0;
+function showJury(shouldFocus){
+  for(const [i,item] of items.entries()){
+    item.hidden=i!==position;
+    item.querySelector('details').open=false;
+  }
+  previous.disabled=position===0; next.disabled=position===items.length-1;
+  progress.textContent=progress.dataset.format.replace('{n}',String(position+1)).replace('{total}',String(items.length));
+  if(shouldFocus) items[position].querySelector('h3').focus();
+}
+previous.addEventListener('click',()=>{if(position>0){position--;showJury(true)}});
+next.addEventListener('click',()=>{if(position+1<items.length){position++;showJury(true)}});
+document.querySelector('#jury-controls').hidden=false;
+showJury(false);
+})();
+</script></body></html>
