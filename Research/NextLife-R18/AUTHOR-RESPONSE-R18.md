@@ -63,3 +63,7 @@ Candidate: `1f67c47e902a7acdd8e837bed8b384331e66f800`. The paper connects the hu
 ## R18.15 · Documentary basis and continuous human development
 
 Candidate: `4ca1bbb326b65a766c0dd6f0cf716b2eddd0a20e`. Added nine verified source passages with rival readings, a component-delta note, separate authorization labels, and a clean author-associated replay manifest. Clarified observed design deliverable versus the owner’s report of human benefit. Added immediate and delayed NextTeach assessment as a proposal, and framed publication as a step between design, learning and sustainable iteration, not a causal or longitudinal finding. Added Wieringa’s verified design-science source. Kept the approved title; independent human coding and prospective usability, accessibility-in-use and field outcomes remain unperformed.
+
+## R18.16 · Human benefit as the purpose of each output
+
+Candidate: `18727e2ef871f736aec7ef0d45ac29553e2edc6e`. The design owner’s principle that no work should be done merely to produce an output now appears explicitly in both languages. Capability, organizational knowledge creation, and double-loop learning are distinct conceptual anchors, not validation of this case. The proposed record makes who benefits, what changes, disconfirming evidence, and the subsequent decision or stopping point inspectable. No human-outcome measurement was added.
