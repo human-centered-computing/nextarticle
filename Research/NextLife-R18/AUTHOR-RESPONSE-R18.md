@@ -9,7 +9,7 @@ Candidate reviewed: `d4ee97a2776cdf5dd2ed429612ba8b8d8b72ce92`. The four tools r
 | Verification and reproducibility | Maps the existing assertion log to the UI mechanisms and states exactly what a rerun and outcome evaluation would require. | Archived counts are not recharacterized as a newly completed independent replication, screen reader test or field trial. |
 | Governance, ethics and generalization | Separates formative design-owner feedback, interface evidence, and future evaluation; keeps human review, appeals, and non-software alternatives explicit. | Ethics status, actual outcome metrics and second-site evidence are not invented. |
 | Title overstates transferability | Retains the human author's agreed title and adds an explicit exploratory NextLife case subtitle. | Submission venue and journal article type remain to be selected. |
- 
+
 No change has been represented as approved by any reviewer until a reviewer evaluates the revised candidate.
 
 
