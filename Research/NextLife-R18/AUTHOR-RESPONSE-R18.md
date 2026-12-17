@@ -75,3 +75,7 @@ Candidate: `0fa0c3d74ad67fdde3fc30ea7705fbc913cc75e7`. Adds a five-stage registe
 ## R18.18 · Symmetric checks, source disposition, and citation crosswalk
 
 Candidate: `8db5e5f4fec3fbeef33ab004fe165389f9315ccb`. Adds 30 identical synthetic UI assertions across baseline and variants plus the initial rejected selector run. Adds file-level accounting of full bytes, literal scan, documented anchor, and unknown full semantic reading for the source inventory. Adds an English literature crosswalk and removes duplicate caption prefixes and FEDS entries. The prospective external human assessment remains unperformed. Reviewer access is retained separately from author-side execution.
+
+## R18.19 · Distinct evidence and same-evidence comparator
+
+Candidate: `14b67661fdbdc801882f72a94524c720d165f266`. Adds E12, which pins 30 accepted synthetic checks, exact artifact hashes, the three predicate IDs, and the entirely superseded first harness run. Rechecked two source windows against frozen originals and recorded them as follow-up only. Compares the same four traces in two representations using established typed linkage as conceptual grounding, not a controlled tool comparison. Independent human trace validation remains genuinely unperformed and cannot be replaced by another AI review.
