@@ -11,3 +11,12 @@ Candidate reviewed: `d4ee97a2776cdf5dd2ed429612ba8b8d8b72ce92`. The four tools r
 | Title overstates transferability | Retains the human author's agreed title and adds an explicit exploratory NextLife case subtitle. | Submission venue and journal article type remain to be selected. |
  
 No change has been represented as approved by any reviewer until a reviewer evaluates the revised candidate.
+
+
+## Subsequent revision: inspectable artifacts and consequential discrepancies
+
+The revised candidate 4cacae8 still received major-revision requests in completed Codex and Claude assessments. Not every tool had returned a second-pass report at the time of this revision. We address the objections supported by direct artifact inspection rather than interpreting omissions as approvals.
+
+- The reproduction bundle contains the archived log, a new executable retrospective replay, 41 hash-verified frozen files, per-instance observations, and the browser/runtime environment. It does not reconstruct a missing historical harness.
+- The source audit records exact line references and leaves pre-patch origins unresolved where they cannot be recovered. The manuscript now demonstrates two consequential differences between a passing test and an approved requirement; it does not rewrite development chronology.
+- The paper expands the prospective evaluation across sites, preserves the fixed title with a scope-limiting subtitle, and does not claim new human data. References are checked against publisher records; the third author of Longo et al. is Steven Umbrello.

@@ -1,0 +1,24 @@
+chatgpt 390px / 66 entries OK
+chatgpt 390px / detailed opens analysis OK
+chatgpt 390px / three separate sample outcomes OK
+chatgpt 1440px / 66 entries OK
+chatgpt 1440px / detailed opens analysis OK
+chatgpt 1440px / three separate sample outcomes OK
+codex 390px / 66 entries OK
+codex 390px / detailed opens analysis OK
+codex 390px / summary in both modes OK
+codex 1440px / 66 entries OK
+codex 1440px / detailed opens analysis OK
+codex 1440px / summary in both modes OK
+gemini 390px / 66 entries OK
+gemini 390px / detailed opens analysis OK
+gemini 390px / mounted result and retained focus OK
+gemini 1440px / 66 entries OK
+gemini 1440px / detailed opens analysis OK
+gemini 1440px / mounted result and retained focus OK
+claude 390px / 66 entries OK
+claude 390px / detailed opens analysis OK
+claude 390px / search by purpose and reset OK
+claude 1440px / 66 entries OK
+claude 1440px / detailed opens analysis OK
+claude 1440px / search by purpose and reset OK
