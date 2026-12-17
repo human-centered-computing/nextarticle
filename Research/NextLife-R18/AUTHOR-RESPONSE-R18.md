@@ -87,3 +87,7 @@ Candidate: `92b6cd0fec959ddf5a2b15c26e7840580cfeb4c2`. Explicitly frames the exi
 ## R18.21 · Publishable workflow as a question, not a claim of accelerated publication
 
 Candidate: `928ebea4190a60a03555e39712d30fef64ad7c2b`. Adds a dedicated descriptive manuscript-process question and four documented revision episodes, including unresolved human verification and the exact limits of one Git timestamp interval. Adds verified studies of publication and peer-review burden, source hallucinations, AI feedback and task-context refinement. Separates adaptive outputs from retraining and from measured human learning. Preserves in-article NextTeach as a tested static teaching preview, while consolidating speculative designs in a marked companion section. No synchronous study of time savings, systemic learning, or journal acceptance.
+
+### R18.22
+
+The two recorded Git timestamps differ by 5,662 seconds (1 h 34 min 22 s), not 34 min 22 s. Both author and committer fields match at the endpoints; no work-effort, peer-review duration, or causal estimate is inferred. RQ4 now states its purposive inclusion rule and explicitly counts the unresolved fourth episode. The article distinguishes discussion-process evidence, implemented prototype checks, user benefit and eligibility for reuse. Both language editions use aligned section numbering, keywords, and one numbered reference-link style. A formal HTML check is not a test against selected journal requirements or assistive technology.
