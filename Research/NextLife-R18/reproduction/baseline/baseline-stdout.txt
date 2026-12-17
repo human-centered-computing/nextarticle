@@ -1,0 +1,9 @@
+human baseline / chatgpt 390px / three separate sample outcomes FAIL 
+human baseline / chatgpt 1440px / three separate sample outcomes FAIL 
+human baseline / codex 390px / summary in both modes FAIL 
+human baseline / codex 1440px / summary in both modes FAIL 
+human baseline / gemini 390px / mounted result and retained focus FAIL 
+human baseline / gemini 1440px / mounted result and retained focus FAIL 
+human baseline / claude 390px / search by purpose and reset FAIL 
+human baseline / claude 1440px / search by purpose and reset FAIL 
+{"pass":0,"fail":8,"notRun":0}
