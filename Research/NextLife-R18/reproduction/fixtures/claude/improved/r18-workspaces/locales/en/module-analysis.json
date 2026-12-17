@@ -1,0 +1,264 @@
+{
+  "acceptance": {
+    "NextLife": "List only authorized work areas when signed in under another institution. Show an alternate entry point during outages without losing the case.",
+    "NextDesign": "Keep the same case, revision, role, and appeal when changing Compact or Detailed view, language, or panel side. Restore keyboard focus.",
+    "NextView": "Changing the view must not alter the work record. Apply the saved preference for the same person and institution on a different device.",
+    "NextID": "After revoking a session or switching institutions, the old session must not be able to read protected records.",
+    "NextRole": "Reject submissions from a stale screen after permission is revoked. Keep the personal draft and explain the rejection.",
+    "NextOrg": "Do not hand off the case if no authorized unit is found. After correction, both parties must see the same handoff ID.",
+    "NextPerson": "Let people correct their profile without granting new roles or changing someone else's record.",
+    "NextConfig": "Roll back a bad settings revision in isolation. Settings for institution A must not affect institution B.",
+    "NextSetup": "Show installed, visible in menu, and healthy as separate states. Do not activate without user approval.",
+    "NextCatalog": "Distinguish files, cards, and installations. Do not count aliases twice, and show the source of each status.",
+    "NextStorage": "An authorized user must be able to download the same file with the same digest after restart. Block unauthorized access and quarantined files.",
+    "NextData": "Remove datasets with revoked consent from search and new exports. Keep the source version visible.",
+    "NextArchive": "Restore records according to retention and permission rules. Do not permit unauthorized deletion or reopening.",
+    "NextIntegration": "A repeated event must yield just one result. Show the recipient's rejection at the source.",
+    "NextCollect": "Import new records from an authorized API into NextData exactly once on the selected schedule. Stop importing if permission is revoked.",
+    "NextSearch": "Show the source of authorized results. Do not leak unauthorized documents through titles, snippets, or result counts.",
+    "NextKnowledge": "Do not present expired information as current. Let users open the source revision and report errors.",
+    "NextDocs": "Distinguish the document revision, file version, and approved copy. Prevent publication of an outdated revision.",
+    "NextAPI": "Verify that the contract, permissions, and error responses match. The sample test must not offer live writes.",
+    "NextForm": "Reject submissions from outdated forms, retain valid fields in the draft, and never turn sample data into a real submission.",
+    "NextMessage": "Deliver institutional messages only to authorized recipients. Prevent misdelivery and silent duplicates.",
+    "NextNotify": "Produce a single alert for repeated events. Do not reveal alert details after permission is lost.",
+    "NextVoice": "Preserve the person's original wording and correction history. Direct help must not require creating a project.",
+    "NextVoiceCenter": "Center staff can see only requests in their assigned scope. Acceptance or return must not change the original wording.",
+    "NextVoiceResponse": "Show the applicant the response and its revision in the same record. A response must not close off their right to appeal.",
+    "NextVote": "Distinguish an eligible unique vote from a retry. Do not reveal voters' identities through results.",
+    "NextSupport": "Send application failures to separate support tickets. Do not close institutional issues as if they were support tickets.",
+    "NextDeveloper": "Show an alternative without software for the same need. Do not reuse an old approval when new evidence appears.",
+    "NextRoadmap": "Distinguish proposals, accepted analyses, and current releases. Make the evidence behind each decision accessible.",
+    "NextAgora": "Attribute human and AI contributions accurately. Do not silently change past records when a round is locked.",
+    "NextProject": "Create a project only from the correct revision of an authorized decision. A retry must not create another project.",
+    "NextTask": "Link a task reassignment to the person who accepts it. Completing a task must not automatically close the human impact assessment.",
+    "NextCode": "Do not create a repository for a no-code path. When code is needed, show reviewable changes, tests, and authorized handoff separately.",
+    "NextFlow": "Use the correct case revision when retrying a workflow step. Do not mark a failed handoff complete.",
+    "NextDevOps": "Rehearse installation and rollback using the same pinned versions. Keep deployment and impact statuses separate.",
+    "NextOpenSource": "Verify the source, version, and license trail. Do not count upstream dependency tests as NextLife acceptance tests.",
+    "NextHumanCenteredTransformationArchitect": "People without software expertise must be able to describe the need and its human impact. Do not require a project or code.",
+    "NextLog": "Match the source event to its log ID. Keep sensitive text out of logs, and never close a case based on a log alone.",
+    "NextMonitor": "Distinguish an unavailable service from a working catalog card. Do not close open cases automatically when service resumes.",
+    "NextResult": "Record queue reduction and access verification separately. Return negative or uncertain results for review.",
+    "NextAudit": "Distinguish the event trail from the audit finding. Limit auditor access to authorized evidence and keep corrections open.",
+    "NextLedger": "Verify that the local reference returns the same digest. Do not write sensitive records to the ledger or assume write access.",
+    "NextContribution": "Let people confirm their own contributions. Enforce revocation of visibility or sharing, and do not bypass human approval.",
+    "NextReport": "Show the metric denominator, date range, and source. Exclude out-of-scope records.",
+    "NextArticle": "Make the LaTeX and source version reproducible. Never present internal checks as peer review or journal acceptance.",
+    "NextEvidence": "Check evidence provenance and revision. Do not expose previews or sharing links without permission.",
+    "NextLifeCoin": "Do not present contribution recognition as money, a transferable asset, or a benefit owed. Keep appeals and human approval available.",
+    "NextApproval": "Let authorized people approve only the complete revision. A new revision does not inherit earlier approval.",
+    "NextAI": "Select only active providers. Do not send protected data without filtering or treat recommendations as human decisions.",
+    "NextShield": "Block external transmission of protected content if filtering is unavailable. Separately verify the public-data path and the absence of persistent records.",
+    "NextHuman": "Tie human decisions to explicit records. Block access to others' assessments and prevent automatic approval.",
+    "NextCouncil": "Record conflicts of interest and recusals. A council decision must not close the individual appeal path, or vice versa.",
+    "NextEthics": "Show the policy version and reasons for exceptions. Institutional settings cannot weaken baseline protections.",
+    "NextSecurity": "Show scope boundaries and escalation status. Do not expose sensitive operational details in the findings view.",
+    "NextArchitecture": "List affected contracts and rollback plans when dependencies change, and link them to the task owner.",
+    "NextHumanAI": "Do not fetch workspace data automatically. List only active providers and do not act automatically on recommendations.",
+    "NextLawyer": "Identify the source and jurisdiction. Do not present drafts as professional advice or use them to initiate legal action automatically.",
+    "NextVision": "Distinguish measurements from model predictions using a synthetic image. Do not initiate action without permission and human verification.",
+    "NextTeach": "Let each person proceed according to their goal and pace. Do not report sample output as a learning outcome.",
+    "NextCity": "Keep sources and human review available for synthetic incidents or missing data. Do not open a real city record.",
+    "NextLife-Framework": "When a contract changes, show the affected module and rollback path separately.",
+    "NextAgro": "Keep raw measurements, recommendations, and human-verified results distinct.",
+    "NextEnergy": "Keep measurements and forecasts separate. Do not interpret missing meter data as zero.",
+    "NextGeo": "Show the source and coordinate system. Keep unauthorized layers hidden.",
+    "NextIoT": "Distinguish late, duplicate, and missing measurements. Do not issue commands.",
+    "NextWater": "Show irrigation recommendations, suspected leaks, and measurement errors separately."
+  },
+  "additional": [
+    {
+      "name": "NextLife-Framework",
+      "family": "workspace",
+      "functions": [
+        "Track module contracts",
+        "Compatibility review",
+        "Migration planning"
+      ],
+      "boundary": "Framework contracts, not a runnable product service.",
+      "handoff": "If versions are incompatible, first identify the owner and rollback path.",
+      "contacts": "NextLife, NextArchitecture, NextDeveloper",
+      "design": {
+        "title": "Contracts and compatibility",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Contract",
+            "value": "Module health response v2"
+          },
+          {
+            "label": "Change",
+            "value": "New status field"
+          },
+          {
+            "label": "Migration",
+            "value": "Read both v1 and v2"
+          }
+        ],
+        "action": "Preview compatibility"
+      },
+      "acceptance": "When a contract changes, show the affected module and rollback path separately."
+    },
+    {
+      "name": "NextAgro",
+      "family": "domain-applications",
+      "functions": [
+        "Capture field needs",
+        "Measurement-based options",
+        "Expert review"
+      ],
+      "boundary": "Agricultural work notes, not automatic field commands.",
+      "handoff": "Measurements go through NextData; recommendations go to a field specialist for review.",
+      "contacts": "NextWater, NextIoT, NextData, NextProject",
+      "design": {
+        "title": "Field review case",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Site",
+            "value": "Section 2 of the sample greenhouse"
+          },
+          {
+            "label": "Observation",
+            "value": "Uneven moisture distribution"
+          },
+          {
+            "label": "Next step",
+            "value": "Send measurements to the field specialist"
+          }
+        ],
+        "action": "Preview field record"
+      },
+      "acceptance": "Keep raw measurements, recommendations, and human-verified results distinct."
+    },
+    {
+      "name": "NextEnergy",
+      "family": "domain-applications",
+      "functions": [
+        "Compare generation and consumption",
+        "Check units",
+        "Forecast uncertainty"
+      ],
+      "boundary": "Energy analysis, not grid or device control.",
+      "handoff": "Show the meter and inverter sources with valid units. Leave the decision to a person.",
+      "contacts": "NextIoT, NextData, NextResult",
+      "design": {
+        "title": "Energy balance",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Measured generation",
+            "value": "18 kWh"
+          },
+          {
+            "label": "Measured consumption",
+            "value": "14 kWh"
+          },
+          {
+            "label": "Forecast",
+            "value": "Tomorrow: 13–20 kWh"
+          }
+        ],
+        "action": "Preview balance"
+      },
+      "acceptance": "Keep measurements and forecasts separate. Do not interpret missing meter data as zero."
+    },
+    {
+      "name": "NextGeo",
+      "family": "domain-applications",
+      "functions": [
+        "Select spatial layers",
+        "Coordinate provenance",
+        "Restricted-layer warning"
+      ],
+      "boundary": "Map context, not a deed or proof of ownership.",
+      "handoff": "Link an authorized equivalent with a known source to the project without sharing the restricted layer.",
+      "contacts": "NextData, NextRole, NextProject",
+      "design": {
+        "title": "Layers and sources",
+        "layout": "table",
+        "sample": [
+          {
+            "label": "Layer",
+            "value": "Synthetic irrigation area"
+          },
+          {
+            "label": "Coordinates",
+            "value": "Local test 12, 34"
+          },
+          {
+            "label": "Sharing",
+            "value": "Internal only"
+          }
+        ],
+        "action": "Preview layer"
+      },
+      "acceptance": "Show the source and coordinate system. Keep unauthorized layers hidden."
+    },
+    {
+      "name": "NextIoT",
+      "family": "domain-applications",
+      "functions": [
+        "Ingest device readings",
+        "Check calibration and units",
+        "Identify late data"
+      ],
+      "boundary": "Raw telemetry records, not automatic or unrestricted device commands.",
+      "handoff": "Pass timestamped measurements with units and revisions to the domain module through NextData.",
+      "contacts": "NextData, NextWater, NextEnergy, NextSecurity",
+      "design": {
+        "title": "Measurement stream",
+        "layout": "timeline",
+        "sample": [
+          {
+            "label": "Device",
+            "value": "TEST-NEM-07"
+          },
+          {
+            "label": "Reading",
+            "value": "62%, calibration r2"
+          },
+          {
+            "label": "Status",
+            "value": "Delayed packet recorded separately"
+          }
+        ],
+        "action": "Preview measurement trail"
+      },
+      "acceptance": "Distinguish late, duplicate, and missing measurements. Do not issue commands."
+    },
+    {
+      "name": "NextWater",
+      "family": "domain-applications",
+      "functions": [
+        "Water availability and balance",
+        "Irrigation options",
+        "Distinguish measurement errors"
+      ],
+      "boundary": "Water analysis, not approval for drinking or direct device commands.",
+      "handoff": "Authorized non-personal measurements can be added to any work step via NextData.",
+      "contacts": "NextIoT, NextData, NextAgro, NextResult",
+      "design": {
+        "title": "Water availability and irrigation balance",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Tank level",
+            "value": "62%"
+          },
+          {
+            "label": "Measurement source",
+            "value": "Sample pond, revision r2"
+          },
+          {
+            "label": "Uncertainty",
+            "value": "Possible leak, awaiting field confirmation"
+          }
+        ],
+        "action": "Preview water balance"
+      },
+      "acceptance": "Show irrigation recommendations, suspected leaks, and measurement errors separately."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>NextTeach · From problem to human outcome</title><style>
+:root{color-scheme:light;--ink:#153138;--muted:#455f66;--accent:#075f55;--paper:#fffefa;--edge:#b5cbc2;--wash:#eaf5ef;--focus:#8c4500}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f7f3;color:var(--ink);font:1.03rem/1.64 system-ui,sans-serif}
+main{max-width:72rem;margin:auto;padding:clamp(.9rem,4vw,3rem)}
+header,section{border:1px solid var(--edge);background:var(--paper);border-radius:1rem;padding:clamp(1rem,3.7vw,2rem);margin-block:1rem}
+h1,h2,h3{line-height:1.2}h1{font-size:clamp(2rem,5vw,3.7rem);max-width:28ch;margin:.24em 0}h2{font-size:clamp(1.45rem,3vw,2rem);margin:.15em 0 .4em}h3{font-size:1.15rem}
+p,li{max-width:78ch}a{color:var(--accent);text-underline-offset:.15em;overflow-wrap:anywhere}
+nav,.controls{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+nav a,button{padding:.6rem .8rem;border:1px solid var(--edge);border-radius:.5rem;line-height:1.25}
+button{min-height:44px;background:#fff;color:var(--ink);font:inherit;font-weight:650;cursor:pointer}
+button[aria-pressed=true],button[type=submit]{background:var(--accent);color:#fff;border-color:var(--accent)}
+button:disabled{cursor:default;border-style:dashed;color:var(--muted);background:#f3f4f2}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.muted{color:var(--muted)}.tag,.step{font-weight:750;color:var(--accent);margin:.1em 0}
+.case,.panel,.feedback{border:1px solid var(--edge);border-radius:.65rem;background:var(--wash);padding:.75rem 1rem;margin-block:1rem}
+.feedback:empty{border:0;padding:0;margin:0}fieldset{margin:1rem 0;border:1px solid var(--edge);border-radius:.65rem;padding:.7rem 1rem}legend{font-weight:700}label{display:flex;gap:.6rem;align-items:center;min-height:44px}
+input{accent-color:var(--accent);width:1.15rem;height:1.15rem;flex-shrink:0} details{margin:.65rem 0;border:1px solid var(--edge);border-radius:.55rem;padding:.55rem .85rem}summary{cursor:pointer;min-height:44px;display:list-item;padding:.45rem .05rem;font-weight:700}
+[hidden]{display:none!important}section:target{scroll-margin-block-start:1rem}.progress{color:var(--muted);font-weight:700}
+@media(max-width:33rem){.controls>button{flex:auto;max-width:100%;white-space:normal}nav a{overflow-wrap:normal}}
+@media print{nav,.controls,form{display:none}main{padding:0}body{background:#fff}}
+</style></head><body><main>
+<header><p class="tag">NextTeach · Human-centered transformation</p><h1>From problem to human outcome</h1><p>If the queue gets shorter, has the student’s problem been solved? This lesson separates a process indicator, a browser check, and a human outcome.</p><p><a href="index.en.html">Back to the article</a> · <a href="nextteach.tr.html" lang="tr" hreflang="tr">Türkçe</a></p><nav aria-label="NextTeach"><a href="#curiosity">1. Curiosity</a><a href="#explanation">2. Explanation</a><a href="#defense">3. Defense</a></nav><p class="muted">All cases are synthetic. Your selections are not stored or sent.</p><noscript><p>Interactive controls require JavaScript. You can still read the explanations and open the model answers below.</p></noscript></header>
+<section id="curiosity" aria-labelledby="curiosity-title"><p class="step">1. Curiosity</p><h2 id="curiosity-title">The queue got shorter. Did the student enroll?</h2><p>With HumanAI: Give your first judgment in one sentence. Say which evidence convinced you, then check it.</p>
+<div id="scenario-controls" class="controls" role="group" aria-label="Choose the synthetic evidence" hidden><button type="button" data-scenario="scenario-0" aria-controls="scenario-0" aria-pressed="false" data-result="unknown">Shorter queue</button><button type="button" data-scenario="scenario-1" aria-controls="scenario-1" aria-pressed="false" data-result="yes">Enrollment confirmed</button><button type="button" data-scenario="scenario-2" aria-controls="scenario-2" aria-pressed="false" data-result="no">Not completed</button></div>
+<div id="scenario-0" class="case" data-scenario-panel data-feedback="The wait was shorter, but completed enrollment is still unknown."><h3>Shorter queue</h3><p>Waiting fell from 35 minutes to 12. There is no record of the student’s enrollment status.</p><noscript><p>The wait was shorter, but completed enrollment is still unknown.</p></noscript></div>
+<div id="scenario-1" class="case" data-scenario-panel data-feedback="The authorized record supports timely completion for this student. It does not establish what caused the outcome."><h3>Enrollment confirmed</h3><p>The student’s eligibility was verified. The authorized system confirms the student enrolled before the deadline.</p><noscript><p>The authorized record supports timely completion for this student. It does not establish what caused the outcome.</p></noscript></div>
+<div id="scenario-2" class="case" data-scenario-panel data-feedback="The observed outcome was noncompletion. The cause and other students’ outcomes are still unknown."><h3>Not completed</h3><p>The authorized enrollment system confirms the student had not completed enrollment by the deadline.</p><noscript><p>The observed outcome was noncompletion. The cause and other students’ outcomes are still unknown.</p></noscript></div>
+<form id="case-form" data-expected="unknown" data-correct="Correct." data-reconsider="Look at the evidence once more." hidden><fieldset><legend>What does this evidence establish about enrollment?</legend><label><input type="radio" name="outcome" value="yes" required>Enrollment completed</label><label><input type="radio" name="outcome" value="no" required>Enrollment not completed</label><label><input type="radio" name="outcome" value="unknown" required>Not yet known</label></fieldset><button type="submit">Check answer</button></form><p id="case-feedback" class="feedback" role="status" aria-live="polite" aria-atomic="true"></p></section>
+<section id="explanation" aria-labelledby="explanation-title"><p class="step">2. Explanation</p><h2 id="explanation-title">How does a need become a design we can test?</h2><p>Inspect four stops in order. This is a learning route, not a claim that live modules execute in this sequence.</p>
+<div id="flow-controls" class="controls" role="group" aria-label="Choose the design stop" hidden><button type="button" data-flow="flow-0" aria-controls="flow-0" aria-pressed="false" >1. NextAgora</button><button type="button" data-flow="flow-1" aria-controls="flow-1" aria-pressed="false" >2. NextRoadmap</button><button type="button" data-flow="flow-2" aria-controls="flow-2" aria-pressed="false" >3. NextDesign</button><button type="button" data-flow="flow-3" aria-controls="flow-3" aria-pressed="false" >4. Real-world outcome</button></div>
+<article class="panel" id="flow-0" data-flow-panel><h3>NextAgora</h3><p>Discuss the need and possible responses. The student cannot enroll; a long queue is only one possible factor. Keep the option of a response that does not need software.</p><p><strong>Evidence boundary:</strong> The discussion records a decision trail, not a solved problem.</p><p><a href="index.en.html#e1">Discussion archive</a></p></article>
+<article class="panel" id="flow-1" data-flow-panel><h3>NextRoadmap</h3><p>The updated analysis records each view’s purpose, responsibility boundary, handoff, and an acceptance criterion.</p><p><strong>Evidence boundary:</strong> The 66 views and 266 modeled handoffs are not counts of installed services or working connections.</p><p><a href="index.en.html#e2">Module analysis</a></p></article>
+<article class="panel" id="flow-2" data-flow-panel><h3>NextDesign</h3><p>Preserve the human baseline and try refinements against the same case. NextVoice takes a need, NextSupport an application issue, and NextProject a proposal.</p><p><strong>Evidence boundary:</strong> A passing browser check does not establish that a live module was accessible or that the task was completed.</p><p><a href="index.en.html#e4">Interactive baseline</a></p></article>
+<article class="panel" id="flow-3" data-flow-panel><h3>Real-world outcome</h3><p>For the student, the question is whether they completed enrollment within the eligible period. Record verified outcomes and unknown outcomes separately.</p><p><strong>Evidence boundary:</strong> This article does not measure real enrollment. An effects claim needs an authorized field study and a suitable comparison.</p><p><a href="index.en.html#evaluation">Proposed human evaluation</a></p></article>
+<h3>Four distinct refinements of the same design</h3>
+<div id="refinement-controls" class="controls" role="group" aria-label="Choose a contribution" hidden><button type="button" data-refinement="refinement-0" aria-controls="refinement-0" aria-pressed="false" >ChatGPT</button><button type="button" data-refinement="refinement-1" aria-controls="refinement-1" aria-pressed="false" >Gemini</button><button type="button" data-refinement="refinement-2" aria-controls="refinement-2" aria-pressed="false" >Claude</button><button type="button" data-refinement="refinement-3" aria-controls="refinement-3" aria-pressed="false" >Codex</button></div>
+<article class="panel" id="refinement-0" data-refinement-panel><h3>ChatGPT</h3><p>Added a separate outcome question to each of the three starting examples.</p><p><strong>Evidence boundary:</strong> Three distinct sample results opened. No student’s actual enrollment was observed.</p><p><a href="https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/r18-workspaces/index.html">Open the refinement: ChatGPT</a> · <a href="index.en.html#e6">Browser check record</a></p></article>
+<article class="panel" id="refinement-1" data-refinement-panel><h3>Gemini</h3><p>Kept a live region mounted so connection feedback can be announced.</p><p><strong>Evidence boundary:</strong> The result updated and the button retained focus. Audible screen-reader output was not tested.</p><p><a href="https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/gemini/improved/r18-workspaces/index.html">Open the refinement: Gemini</a> · <a href="index.en.html#e6">Browser check record</a></p></article>
+<article class="panel" id="refinement-2" data-refinement-panel><h3>Claude</h3><p>Made modules searchable by purpose and description as well as name.</p><p><strong>Evidence boundary:</strong> Purpose search and clearing the filter were checked. Whether people find modules faster was not measured.</p><p><a href="https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/index.html">Open the refinement: Claude</a> · <a href="index.en.html#e6">Browser check record</a></p></article>
+<article class="panel" id="refinement-3" data-refinement-panel><h3>Codex</h3><p>Kept the module’s purpose in Simple and Detailed and made clear the route was not compulsory.</p><p><strong>Evidence boundary:</strong> Purpose matched in both views. Whether the change made the task easier or clearer has not been measured.</p><p><a href="https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/index.html">Open the refinement: Codex</a> · <a href="index.en.html#e6">Browser check record</a></p></article>
+</section><section id="defense" aria-labelledby="defense-title"><p class="step">3. Defense</p><h2 id="defense-title">Defense practice</h2><p>With HumanAI: Answer first in your own words. When you are ready, reveal the model answer to compare, then move to the next question.</p><p id="jury-progress" class="progress" data-format="Question {n} of {total}" aria-live="polite"></p>
+<article class="panel" data-jury><h3 tabindex="-1">1. Can an indicator stand in for an outcome?</h3><p>The queue fell by 60%, but enrollment status is unknown. What claim can the study defend?</p><details><summary>Reveal model answer</summary><p>Only that the queue became shorter. Enrollment is unknown. The next evidence is an authorized record showing whether the eligible student actually completed enrollment by the defined deadline.</p></details></article>
+<article class="panel" data-jury><h3 tabindex="-1">2. What do 24 checks establish?</h3><p>Four variants at two widths with three checks each yielded 24 recorded passes. What can you say, and what can you not say?</p><details><summary>Reveal model answer</summary><p>The selected interface behaviors produced 24 recorded passes under those conditions. That is not 24 people or 24 independent measures. It establishes neither accessibility conformance nor actual enrollment access nor comparative model superiority.</p></details></article>
+<article class="panel" data-jury><h3 tabindex="-1">3. When is not adding software the better choice?</h3><p>An information-equivalent paper checklist produces comparable accuracy with lower effort. How could you still justify the software?</p><details><summary>Reveal model answer</summary><p>I would not prefer software automatically. I would need evidence of a distinct benefit, such as better access to human help or appeal, tested against the information-equivalent comparator.</p></details></article>
+<article class="panel" data-jury><h3 tabindex="-1">4. Do four refinements give us a winning model?</h3><p>Four models improved the same baseline in different ways. Why not nominate the best one?</p><details><summary>Reveal model answer</summary><p>The outputs address different barriers and effective source access was uneven. We can compare the observed mechanisms, not rank models or infer the outcome of a combined variant.</p></details></article>
+<div class="controls" id="jury-controls" hidden><button id="jury-previous" type="button">Previous question</button><button id="jury-next" type="button">Next question</button></div></section></main><script>
+(()=>{'use strict';
+const run=(selector,panelSelector,key)=>{
+  const controls=document.querySelector(selector); if(!controls) return;
+  const buttons=Array.from(controls.querySelectorAll('button'));
+  const panels=Array.from(document.querySelectorAll(panelSelector));
+  const select=(id)=>{
+    for(const panel of panels){panel.hidden=panel.id!==id}
+    for(const button of buttons){button.setAttribute('aria-pressed',String(button.dataset[key]===id))}
+  };
+  controls.hidden=false;
+  for(const button of buttons){button.addEventListener('click',()=>select(button.dataset[key]))}
+  select(buttons[0].dataset[key]); return select;
+};
+const form=document.querySelector('#case-form');
+const feedback=document.querySelector('#case-feedback');
+run('#scenario-controls','[data-scenario-panel]','scenario');
+for(const button of document.querySelectorAll('[data-scenario]')){
+  button.addEventListener('click',()=>{
+    form.dataset.expected=button.dataset.result;
+    form.reset(); feedback.textContent='';
+  });
+}
+form.hidden=false;
+form.addEventListener('change',()=>{feedback.textContent=''});
+form.addEventListener('submit',(event)=>{
+  event.preventDefault();
+  const answer=new FormData(form).get('outcome');
+  const scenario=document.getElementById(document.querySelector('[data-scenario][aria-pressed=true]').dataset.scenario);
+  feedback.textContent=(answer===form.dataset.expected ? form.dataset.correct : form.dataset.reconsider)+' '+scenario.dataset.feedback;
+});
+run('#flow-controls','[data-flow-panel]','flow');
+run('#refinement-controls','[data-refinement-panel]','refinement');
+const items=Array.from(document.querySelectorAll('[data-jury]'));
+const previous=document.querySelector('#jury-previous');
+const next=document.querySelector('#jury-next');
+const progress=document.querySelector('#jury-progress');
+let position=0;
+function showJury(shouldFocus){
+  for(const [i,item] of items.entries()){
+    item.hidden=i!==position;
+    item.querySelector('details').open=false;
+  }
+  previous.disabled=position===0; next.disabled=position===items.length-1;
+  progress.textContent=progress.dataset.format.replace('{n}',String(position+1)).replace('{total}',String(items.length));
+  if(shouldFocus) items[position].querySelector('h3').focus();
+}
+previous.addEventListener('click',()=>{if(position>0){position--;showJury(true)}});
+next.addEventListener('click',()=>{if(position+1<items.length){position++;showJury(true)}});
+document.querySelector('#jury-controls').hidden=false;
+showJury(false);
+})();
+</script></body></html>

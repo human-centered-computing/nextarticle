@@ -1,0 +1,1991 @@
+{
+  "items": [
+    {
+      "order": 1,
+      "name": "NextLife",
+      "family": "workspace",
+      "functions": [
+        "Select a session and institution",
+        "Open an authorized workspace",
+        "Sign in safely during a module outage"
+      ],
+      "boundary": "NextLife owns the workspace shell; each module owns its own work records.",
+      "handoff": "Route the session to the module. If the institution or role does not match, return to the start without inferring work ownership or granting access.",
+      "contacts": "NextID, NextRole, NextDesign, NextConfig.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Work in your workspace",
+        "layout": "queue",
+        "sample": [
+          {
+            "label": "Open work",
+            "value": "Spring Workshop room layout"
+          },
+          {
+            "label": "Institution",
+            "value": "Demo University"
+          },
+          {
+            "label": "Resume at",
+            "value": "Draft review"
+          }
+        ],
+        "action": "Open work"
+      }
+    },
+    {
+      "order": 2,
+      "name": "NextDesign",
+      "family": "workspace",
+      "functions": [
+        "Appearance and language preferences",
+        "Consistent access and status indicators",
+        "Reversible layout choices"
+      ],
+      "boundary": "Defines appearance and component behavior; does not provide case files or assign roles.",
+      "handoff": "Reject the design if Simple and Detailed views cannot preserve the same case, revision, and appeal. Users can return to the previous view.",
+      "contacts": "NextLife, NextRole, NextView.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Customize your workspace",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "View",
+            "value": "Detailed → Simple"
+          },
+          {
+            "label": "Shared panel",
+            "value": "Right"
+          },
+          {
+            "label": "Preserved case revision",
+            "value": "WS-03 · Revision 2"
+          }
+        ],
+        "action": "Compare previews"
+      }
+    },
+    {
+      "order": 3,
+      "name": "NextID",
+      "family": "identity-and-control",
+      "functions": [
+        "Authentication",
+        "Institutional context",
+        "Session renewal or revocation"
+      ],
+      "boundary": "Manages credentials, sessions, and account references, not a person's entire life record.",
+      "handoff": "If identity cannot be verified, do not open case data. If anonymous access is allowed, return to the start without assuming new permissions.",
+      "contacts": "NextConfig; NextRole for access policy.",
+      "pinnedNextDesignNavigation": "Identity and Access",
+      "design": {
+        "title": "Identity and sessions",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Identity source",
+            "value": "Demo University identity realm"
+          },
+          {
+            "label": "Session type",
+            "value": "Simulated browser session"
+          },
+          {
+            "label": "Verification method",
+            "value": "Password and second step"
+          }
+        ],
+        "action": "Review session details"
+      }
+    },
+    {
+      "order": 4,
+      "name": "NextRole",
+      "family": "identity-and-control",
+      "functions": [
+        "Map roles to actions",
+        "Check scope and revision",
+        "Explain why access was denied"
+      ],
+      "boundary": "Owns role and permission assignments and policy. NextID owns identity, and NextOrg owns institutional membership.",
+      "handoff": "The server verifies the role at the point of handoff. If the role is lost, preserve the draft and block submission.",
+      "contacts": "NextID, NextOrg, application implementers.",
+      "pinnedNextDesignNavigation": "Identity and Access",
+      "design": {
+        "title": "View the scope of access",
+        "layout": "table",
+        "sample": [
+          {
+            "label": "Scope",
+            "value": "Spring Workshop drafts"
+          },
+          {
+            "label": "Access",
+            "value": "Read allowed; write suspended"
+          },
+          {
+            "label": "Reason",
+            "value": "Unit assignment ended"
+          }
+        ],
+        "action": "View access rationale"
+      }
+    },
+    {
+      "order": 5,
+      "name": "NextOrg",
+      "family": "identity-and-control",
+      "functions": [
+        "Unit directory",
+        "Assign the responsible unit",
+        "Correct a handover"
+      ],
+      "boundary": "Owns the record of the institutional structure, not authentication or full personal profiles.",
+      "handoff": "If no authorized unit can be found, do not transfer the case. The center lead identifies the correct unit.",
+      "contacts": "NextID, NextRole, NextConfig.",
+      "pinnedNextDesignNavigation": "Identity and Access",
+      "design": {
+        "title": "Units and handovers",
+        "layout": "steps",
+        "sample": [
+          {
+            "label": "Source unit",
+            "value": "Spring Workshops"
+          },
+          {
+            "label": "Destination unit",
+            "value": "North Campus Support"
+          },
+          {
+            "label": "Handover status",
+            "value": "Awaiting authorized review"
+          }
+        ],
+        "action": "Preview handover"
+      }
+    },
+    {
+      "order": 6,
+      "name": "NextPerson",
+      "family": "identity-and-control",
+      "functions": [
+        "Profile and preferred form of address",
+        "Self-service corrections",
+        "Separate profile from permissions"
+      ],
+      "boundary": "Provides the person view and identity mapping. Primary records, such as education or feedback, stay in the relevant module.",
+      "handoff": "Keep personal preferences separate from institutional roles. If the person cannot be matched, do not link the case to another identity.",
+      "contacts": "NextID, NextRole, NextOrg, NextIntegration, and NextCollect if needed.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Your profile and preferences",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Profile",
+            "value": "Demo profile 03"
+          },
+          {
+            "label": "Reading preference",
+            "value": "Wide view"
+          },
+          {
+            "label": "Notification preference",
+            "value": "Daily summary"
+          }
+        ],
+        "action": "Preview preferences"
+      }
+    },
+    {
+      "order": 7,
+      "name": "NextConfig",
+      "family": "identity-and-control",
+      "functions": [
+        "Version and environment records",
+        "Separate defaults from institution settings",
+        "Safe rollback"
+      ],
+      "boundary": "Owns institutional configuration, not product code, primary business records, or authentication.",
+      "handoff": "Reassess risk when the active configuration changes. Allow rollback to the previous safe setting.",
+      "contacts": "NextSetup, NextID, product owners.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Compare setting revisions",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Environment",
+            "value": "Demo installation"
+          },
+          {
+            "label": "Setting",
+            "value": "Search index refresh interval"
+          },
+          {
+            "label": "Revision difference",
+            "value": "30 minutes → 60 minutes"
+          }
+        ],
+        "action": "View revision difference"
+      }
+    },
+    {
+      "order": 8,
+      "name": "NextLog",
+      "family": "evidence-impact-and-publication",
+      "functions": [
+        "Event identification",
+        "Minimal event records",
+        "Authorized trace export"
+      ],
+      "boundary": "Records events without validating whether they were correct or beneficial.",
+      "handoff": "Route the event trace to technical follow-up. A log entry is not proof of human benefit or evidence of a decision.",
+      "contacts": "NextID/NextRole, NextMonitor, NextAudit, source modules.",
+      "pinnedNextDesignNavigation": "Analysis and Systems",
+      "design": {
+        "title": "Review audit events",
+        "layout": "timeline",
+        "sample": [
+          {
+            "label": "Event code",
+            "value": "DEN-LOG-042"
+          },
+          {
+            "label": "Action",
+            "value": "Draft access scope viewed"
+          },
+          {
+            "label": "Context",
+            "value": "Simulated workshop workflow"
+          }
+        ],
+        "action": "View event trace"
+      }
+    },
+    {
+      "order": 9,
+      "name": "NextMonitor",
+      "family": "evidence-impact-and-publication",
+      "functions": [
+        "Monitor health and dependencies",
+        "Alert on outages",
+        "Verify recovery"
+      ],
+      "boundary": "Provides operational signals. NextSetup owns installation and the module lifecycle.",
+      "handoff": "Offer another channel if the service is unavailable. Restored service health does not automatically close a person's case.",
+      "contacts": "NextLog, NextSetup, product health endpoints.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Service health",
+        "layout": "table",
+        "sample": [
+          {
+            "label": "Service",
+            "value": "Demo document gateway"
+          },
+          {
+            "label": "Last check",
+            "value": "Simulated check 12"
+          },
+          {
+            "label": "Simulation result",
+            "value": "Latency warning · 420 ms"
+          }
+        ],
+        "action": "View health details"
+      }
+    },
+    {
+      "order": 10,
+      "name": "NextStorage",
+      "family": "data-and-knowledge",
+      "functions": [
+        "Object and revision references",
+        "Permission-based uploads and reads",
+        "Restore previous versions"
+      ],
+      "boundary": "Owns file bytes. NextDocs owns the document's meaning in the workflow, and NextArchive owns archival policy.",
+      "handoff": "Provide an expiring reference to authorized evidence. Reassess even the summary if access is revoked.",
+      "contacts": "NextID, NextRole, NextConfig, source modules.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "File revisions and access",
+        "layout": "table",
+        "sample": [
+          {
+            "label": "File",
+            "value": "sample-workshop-plan.pdf"
+          },
+          {
+            "label": "Revision",
+            "value": "Revision 3 · 284 KB"
+          },
+          {
+            "label": "Access",
+            "value": "Limited to the demo unit"
+          }
+        ],
+        "action": "Open revision history"
+      }
+    },
+    {
+      "order": 11,
+      "name": "NextData",
+      "family": "data-and-knowledge",
+      "functions": [
+        "Map sources and units",
+        "Flag quality issues and missing values",
+        "Share only the minimum necessary measurement"
+      ],
+      "boundary": "Owns data definitions and governance. Domain records and raw content stay in the source system.",
+      "handoff": "If the measurement source, unit, or time range does not match, do not pass the data to NextResult as verified.",
+      "contacts": "NextEthics, NextStorage, NextIntegration, NextCollect.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Data sources and quality",
+        "layout": "table",
+        "sample": [
+          {
+            "label": "Dataset",
+            "value": "Simulated room capacity"
+          },
+          {
+            "label": "Unit of measure",
+            "value": "People"
+          },
+          {
+            "label": "Quality note",
+            "value": "Capacity missing in 2 of 12 rows"
+          }
+        ],
+        "action": "Open quality report"
+      }
+    },
+    {
+      "order": 12,
+      "name": "NextArchive",
+      "family": "data-and-knowledge",
+      "functions": [
+        "Retention decisions",
+        "Authorized archive retrieval",
+        "Preservation for appeals and disposal review"
+      ],
+      "boundary": "Owns the archive lifecycle, not active product records.",
+      "handoff": "Follow the retention procedure when the period expires. If an active appeal requires preservation, record a separate lawful preservation decision.",
+      "contacts": "NextStorage, NextData, NextRole, NextAudit.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Retention and archive status",
+        "layout": "timeline",
+        "sample": [
+          {
+            "label": "Archive file",
+            "value": "DEMO-ARC-008"
+          },
+          {
+            "label": "Retention plan",
+            "value": "Simulated 24-month period"
+          },
+          {
+            "label": "Disposal status",
+            "value": "On hold pending appeal review"
+          }
+        ],
+        "action": "Open retention history"
+      }
+    },
+    {
+      "order": 13,
+      "name": "NextIntegration",
+      "family": "data-and-knowledge",
+      "functions": [
+        "Map fields and identities",
+        "Confirm acceptance by recipient",
+        "Retry and error queue"
+      ],
+      "boundary": "Owns the connection and transfer contract, not the source record or business decision.",
+      "handoff": "Do not mark delivery complete until the recipient accepts the same event and revision. Retry without processing it twice.",
+      "contacts": "NextID, NextRole, NextConfig, source products, NextLog.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Connections and field mapping",
+        "layout": "steps",
+        "sample": [
+          {
+            "label": "Connection",
+            "value": "Demo room inventory"
+          },
+          {
+            "label": "Field mapping",
+            "value": "oda_kodu → salon_kodu"
+          },
+          {
+            "label": "Delivery status",
+            "value": "Awaiting simulated receipt confirmation"
+          }
+        ],
+        "action": "Preview mapping"
+      }
+    },
+    {
+      "order": 14,
+      "name": "NextCollect",
+      "family": "data-and-knowledge",
+      "functions": [
+        "Connect to an authorized source API",
+        "Collect streaming data at defined intervals",
+        "Send new records to NextData with source and timestamp"
+      ],
+      "boundary": "NextCollect keeps the collection schedule and transfer trace. NextData owns the data catalog and quality management. This flow excludes unauthorized or personal data.",
+      "handoff": "At each interval, send only new, authorized records to NextData. Stop if permission is revoked, and do not add duplicates.",
+      "contacts": "NextIntegration, NextData, NextStorage, NextRole.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "API stream and scheduled transfer",
+        "layout": "steps",
+        "sample": [
+          {
+            "label": "Source API",
+            "value": "NextWater · tank level measurement stream"
+          },
+          {
+            "label": "Transfer interval",
+            "value": "Every 15 minutes"
+          },
+          {
+            "label": "Destination",
+            "value": "NextData · water measurements"
+          }
+        ],
+        "action": "Preview transfer schedule"
+      }
+    },
+    {
+      "order": 15,
+      "name": "NextSearch",
+      "family": "data-and-knowledge",
+      "functions": [
+        "Permission-based indexing",
+        "Show source and revision",
+        "Remove results when access ends"
+      ],
+      "boundary": "The search index is derived. The source module is responsible for the accuracy of the record.",
+      "handoff": "A search result only indicates that a record can be found. Recheck access with the source module.",
+      "contacts": "NextRole, NextIntegration, NextData, source modules.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Find results and their sources",
+        "layout": "queue",
+        "sample": [
+          {
+            "label": "Search",
+            "value": "Workshop room criteria"
+          },
+          {
+            "label": "Result",
+            "value": "Demo accessibility checklist"
+          },
+          {
+            "label": "Source",
+            "value": "Document repository · Revision 2"
+          }
+        ],
+        "action": "Open source record"
+      }
+    },
+    {
+      "order": 16,
+      "name": "NextKnowledge",
+      "family": "data-and-knowledge",
+      "functions": [
+        "Link concepts to sources",
+        "Record alternative interpretations",
+        "Challenge outdated information"
+      ],
+      "boundary": "Curates and explains knowledge. Does not own documents or research evidence.",
+      "handoff": "Show the source trace for a term or previous proposal. Reopen any contradiction during case analysis.",
+      "contacts": "NextDocs, NextSearch, NextData, and NextAI if needed.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "See the sources behind the knowledge",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Concept",
+            "value": "Workshop accessibility"
+          },
+          {
+            "label": "Source",
+            "value": "Simulated campus guide · Section 3"
+          },
+          {
+            "label": "Alternative interpretation",
+            "value": "The scope could include a quiet participation area"
+          }
+        ],
+        "action": "Compare interpretations"
+      }
+    },
+    {
+      "order": 17,
+      "name": "NextDocs",
+      "family": "data-and-knowledge",
+      "functions": [
+        "Document drafts and revisions",
+        "Review and access",
+        "Evidence-based updates"
+      ],
+      "boundary": "Owns the editorial lifecycle; the raw object stays in NextStorage.",
+      "handoff": "If the document revision changes, revisit the approval and the outcome claim based on it.",
+      "contacts": "NextStorage, NextID, NextRole; NextApproval if needed.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Review the draft and changes",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Document",
+            "value": "Demo workshop layout"
+          },
+          {
+            "label": "Revision under review",
+            "value": "Draft 04"
+          },
+          {
+            "label": "Latest change",
+            "value": "Added a quiet work area"
+          }
+        ],
+        "action": "Compare changes"
+      }
+    },
+    {
+      "order": 18,
+      "name": "NextForm",
+      "family": "human-entry-and-participation",
+      "functions": [
+        "Accessible forms and previews",
+        "Validation and draft preservation",
+        "Alternative submission"
+      ],
+      "boundary": "Owns the form schema and submission record. It does not decide the institution's outcome on an application.",
+      "handoff": "If a person cannot complete a field, offer another submission channel without blocking the process. A form submission is not a project.",
+      "contacts": "NextID/NextRole, NextData, NextFlow; module responsible for the form’s purpose.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Accessible form preview",
+        "layout": "steps",
+        "sample": [
+          {
+            "label": "Form",
+            "value": "Demo room request"
+          },
+          {
+            "label": "Field preferences",
+            "value": "Room and time slot"
+          },
+          {
+            "label": "Alternative support",
+            "value": "Apply through the simulated help desk"
+          }
+        ],
+        "action": "Preview form"
+      }
+    },
+    {
+      "order": 19,
+      "name": "NextMessage",
+      "family": "human-entry-and-participation",
+      "functions": [
+        "Messages and conversations",
+        "Recipient permissions and delivery",
+        "Correction and retention policy"
+      ],
+      "boundary": "Owns messages and conversations, not case tasks or decisions.",
+      "handoff": "Two-way correspondence stays with the content owner. If it cannot be delivered, offer the person another channel.",
+      "contacts": "NextID, NextRole, NextNotify, relevant module.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Message within your work context",
+        "layout": "timeline",
+        "sample": [
+          {
+            "label": "Subject",
+            "value": "Workshop layout draft"
+          },
+          {
+            "label": "Channel",
+            "value": "Demo unit discussion"
+          },
+          {
+            "label": "Sample delivery status",
+            "value": "Delivered; no reply yet"
+          }
+        ],
+        "action": "Open conversation"
+      }
+    },
+    {
+      "order": 20,
+      "name": "NextNotify",
+      "family": "human-entry-and-participation",
+      "functions": [
+        "Choose channels and preferences",
+        "Sent and delivered statuses",
+        "Fallback for missed notifications"
+      ],
+      "boundary": "Owns the notification queue and delivery channel, not the decision or work content.",
+      "handoff": "Delivered, read, and acted on are distinct. A notification failure does not silently end the process.",
+      "contacts": "NextMessage, NextRole, NextConfig, source modules.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Notification and action status",
+        "layout": "queue",
+        "sample": [
+          {
+            "label": "Notification",
+            "value": "Simulated draft review"
+          },
+          {
+            "label": "Channel",
+            "value": "In-app"
+          },
+          {
+            "label": "Status",
+            "value": "Sent; unread; no action taken"
+          }
+        ],
+        "action": "View notification details"
+      }
+    },
+    {
+      "order": 21,
+      "name": "NextView",
+      "family": "workspace",
+      "functions": [
+        "Case views and filters",
+        "Return to source context",
+        "Keep visibility separate from permission"
+      ],
+      "boundary": "Visualizes authorized data from NextData without changing the raw records; preserves the source and measurement details.",
+      "handoff": "A display filter does not change who owns the record. Return to the source if a record appears to be missing.",
+      "contacts": "NextDesign, NextData, NextRole, NextResult.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "See the status at a glance",
+        "layout": "table",
+        "sample": [
+          {
+            "label": "Scenario",
+            "value": "Campus library service"
+          },
+          {
+            "label": "View",
+            "value": "Wait-time trend"
+          },
+          {
+            "label": "Period",
+            "value": "Sample weekly view"
+          }
+        ],
+        "action": "Open the view"
+      }
+    },
+    {
+      "order": 22,
+      "name": "NextVoice",
+      "family": "human-entry-and-participation",
+      "functions": [
+        "Keep the person's original words",
+        "Classify information, work, and needs",
+        "Respond and reopen"
+      ],
+      "boundary": "Keeps original feedback, its status, and authorized follow-up. Tasks belong to NextTask, projects to NextProject, and impact measurement to NextResult.",
+      "handoff": "Keep the person's words intact. Do not start a project automatically before verifying whether the issue concerns information, operations, or a structural need.",
+      "contacts": "NextVoiceCenter/Response, NextOrg, NextTask, NextProject, NextMessage, NextResult.",
+      "pinnedNextDesignNavigation": "Data and Participation",
+      "design": {
+        "title": "Describe your need in your own words",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Need",
+            "value": "Announce study-space hours"
+          },
+          {
+            "label": "Affected process",
+            "value": "Library access"
+          },
+          {
+            "label": "Record type",
+            "value": "Feedback containing no personal data"
+          }
+        ],
+        "action": "Preview the feedback"
+      }
+    },
+    {
+      "order": 23,
+      "name": "NextVoiceCenter",
+      "family": "human-entry-and-participation",
+      "functions": [
+        "Department triage queue",
+        "Reasoned assignment or handoff",
+        "Escalate exceptions to an authorized person"
+      ],
+      "boundary": "The central NextVoice case workspace. It does not create a separate product or primary record.",
+      "handoff": "Explain department assignments and make them reversible. Return unauthorized assignments to the center owner.",
+      "contacts": "NextVoice, NextOrg, NextRole.",
+      "pinnedNextDesignNavigation": "Data and Participation",
+      "design": {
+        "title": "Review and route feedback",
+        "layout": "queue",
+        "sample": [
+          {
+            "label": "Topic",
+            "value": "Announcing study-space hours"
+          },
+          {
+            "label": "Suggested department",
+            "value": "Library services"
+          },
+          {
+            "label": "Stage",
+            "value": "Awaiting human review"
+          }
+        ],
+        "action": "Open the review card"
+      }
+    },
+    {
+      "order": 24,
+      "name": "NextVoiceResponse",
+      "family": "human-entry-and-participation",
+      "functions": [
+        "Staff response",
+        "Correction or withdrawal by the person",
+        "Independent review referral"
+      ],
+      "boundary": "The NextVoice staff workspace. It does not alter the person's original statement.",
+      "handoff": "The recipient can correct or reopen a response. Staff cannot confirm the outcome on the person's behalf.",
+      "contacts": "NextVoiceCenter, NextMessage, NextTask, NextProject.",
+      "pinnedNextDesignNavigation": "Data and Participation",
+      "design": {
+        "title": "See the response and the right to reopen",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Topic",
+            "value": "Feedback on study-space hours"
+          },
+          {
+            "label": "Draft response",
+            "value": "Combine the hours in one announcement"
+          },
+          {
+            "label": "Next option",
+            "value": "Request a review and explain why"
+          }
+        ],
+        "action": "Open the draft response"
+      }
+    },
+    {
+      "order": 25,
+      "name": "NextVote",
+      "family": "human-entry-and-participation",
+      "functions": [
+        "Questions and choices",
+        "Eligible participants",
+        "Separate minority views from the result"
+      ],
+      "boundary": "Records and aggregates votes or survey responses. Separate authorization determines whether the result is binding.",
+      "handoff": "The distribution of views informs analysis. A majority vote does not extinguish a minority appeal or individual right.",
+      "contacts": "NextID, NextRole, NextData, NextResult.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "See the options and opposing views",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Option A",
+            "value": "Weekly announcement"
+          },
+          {
+            "label": "Option B",
+            "value": "Immediate announcement"
+          },
+          {
+            "label": "Minority view",
+            "value": "Keep a printed announcement too"
+          }
+        ],
+        "action": "Open the sample vote"
+      }
+    },
+    {
+      "order": 26,
+      "name": "NextSupport",
+      "family": "human-entry-and-participation",
+      "functions": [
+        "Help with product use",
+        "Technical issue reproduction and tracking",
+        "Link a separate institutional need"
+      ],
+      "boundary": "Keeps software support records. NextVoice is the entry point for general institutional needs.",
+      "handoff": "Track application errors in a technical ticket. If the underlying need persists, link it to NextVoice with the person's permission.",
+      "contacts": "NextLife, NextMessage, NextRole; NextAI if permitted; NextVoice and NextDeveloper for structural issues.",
+      "pinnedNextDesignNavigation": "Operations",
+      "design": {
+        "title": "Track a technical support request",
+        "layout": "queue",
+        "sample": [
+          {
+            "label": "Issue",
+            "value": "The sample PDF preview does not open"
+          },
+          {
+            "label": "Affected area",
+            "value": "Document viewer"
+          },
+          {
+            "label": "Classification",
+            "value": "Technical support"
+          }
+        ],
+        "action": "Open the support record"
+      }
+    },
+    {
+      "order": 27,
+      "name": "NextDeveloper",
+      "family": "transformation-and-delivery",
+      "functions": [
+        "Separate the problem from assumptions",
+        "Try non-software, evidence-gathering, and software options",
+        "Hand off options with reasons"
+      ],
+      "boundary": "Explores solutions, runs trials, and prepares delivery. NextRoadmap owns the canonical analysis, NextProject manages delivery, and NextCode owns code.",
+      "handoff": "Test alternatives against evidence. Send recurring structural needs to NextRoadmap for analysis without delaying urgent help with a deadline.",
+      "contacts": "NextAI, NextRoadmap, NextAgora when needed, NextProject, NextCode, NextHuman, NextAudit, NextResult.",
+      "pinnedNextDesignNavigation": "Developer",
+      "design": {
+        "title": "Compare ways to solve the problem",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Need",
+            "value": "Easy access to study-space hours"
+          },
+          {
+            "label": "Process option",
+            "value": "Consolidate the existing announcements"
+          },
+          {
+            "label": "Software option",
+            "value": "Add a shared schedule view"
+          }
+        ],
+        "action": "Open the solution options"
+      }
+    },
+    {
+      "order": 28,
+      "name": "NextRoadmap",
+      "family": "transformation-and-delivery",
+      "functions": [
+        "Canonical problem and acceptance criteria",
+        "Version assumptions and counterevidence",
+        "Reopen the plan"
+      ],
+      "boundary": "The authoritative analysis index for project work. It is not the workflow engine.",
+      "handoff": "Link reasoning and counterevidence in the analysis. Do not rely on an earlier approval if a change affects implementation.",
+      "contacts": "NextDeveloper Analyst, NextAgora, NextProject, NextResult.",
+      "pinnedNextDesignNavigation": "Developer",
+      "design": {
+        "title": "Track decisions and priorities",
+        "layout": "timeline",
+        "sample": [
+          {
+            "label": "Work",
+            "value": "Library access workflow"
+          },
+          {
+            "label": "Analysis version",
+            "value": "Draft 0.2"
+          },
+          {
+            "label": "Decision point",
+            "value": "Department review"
+          }
+        ],
+        "action": "Open the roadmap"
+      }
+    },
+    {
+      "order": 29,
+      "name": "NextAgora",
+      "family": "transformation-and-delivery",
+      "functions": [
+        "Evidence-linked discussion",
+        "Alternatives and reservations",
+        "Non-binding handoff to authorized analysis"
+      ],
+      "boundary": "Keeps a record of the discussion and its rounds. It is not a final operating decision or field evidence.",
+      "handoff": "Discuss disagreement using a summary safe to share publicly. Send the proposal back to analysis; it does not grant permission.",
+      "contacts": "NextRoadmap, NextEthics, NextArticle, NextCouncil when needed.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Discuss views with their supporting evidence",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Discussion",
+            "value": "One announcement or multiple channels?"
+          },
+          {
+            "label": "Opposing view",
+            "value": "Keep printed access"
+          },
+          {
+            "label": "Basis",
+            "value": "Synthetic process map"
+          }
+        ],
+        "action": "Open the sample discussion"
+      }
+    },
+    {
+      "order": 30,
+      "name": "NextProject",
+      "family": "transformation-and-delivery",
+      "functions": [
+        "Owner, scope, and stage",
+        "Delivery and rollback plan",
+        "Authorized revision changes"
+      ],
+      "boundary": "Manages the project lifecycle and stages. NextDeveloper handles technical trials, and NextResult measures human outcomes.",
+      "handoff": "Carry out only the authorized scope. Do not close a case on delivery alone when the impact is unmeasured.",
+      "contacts": "NextTask, NextApproval, NextRoadmap, NextDeveloper, NextResult.",
+      "pinnedNextDesignNavigation": "Data and Participation",
+      "design": {
+        "title": "Manage scope and delivery",
+        "layout": "steps",
+        "sample": [
+          {
+            "label": "Scope",
+            "value": "Announcement prototype"
+          },
+          {
+            "label": "Delivery criterion",
+            "value": "Hours can be read on one screen"
+          },
+          {
+            "label": "Out of scope",
+            "value": "Measuring effects in real use"
+          }
+        ],
+        "action": "Open the project draft"
+      }
+    },
+    {
+      "order": 31,
+      "name": "NextTask",
+      "family": "transformation-and-delivery",
+      "functions": [
+        "Time-bound work and owner",
+        "Acceptance check",
+        "Reopen or escalate"
+      ],
+      "boundary": "Keeps task and follow-up records. Decision ownership comes from the source module.",
+      "handoff": "Carry out short tasks with an owner and acceptance criteria. A task does not confer project authority.",
+      "contacts": "NextVoice, NextProject, NextFlow, NextNotify, NextRole.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "See assigned work and delivery criteria",
+        "layout": "queue",
+        "sample": [
+          {
+            "label": "Work",
+            "value": "Review the announcement prototype copy"
+          },
+          {
+            "label": "Assigned role",
+            "value": "Content reviewer"
+          },
+          {
+            "label": "Completion criterion",
+            "value": "Hours and access instructions are clear"
+          }
+        ],
+        "action": "Open the task card"
+      }
+    },
+    {
+      "order": 32,
+      "name": "NextCode",
+      "family": "transformation-and-delivery",
+      "functions": [
+        "Code, repositories, and hosting",
+        "Change review",
+        "Reversible releases"
+      ],
+      "boundary": "Keeps source code, delivery history, and local Git work. Institution configuration and approval gates are separate.",
+      "handoff": "Record the release, review, and hosting. Do not open a coding task if software is unnecessary; without production authorization, keep it as a candidate.",
+      "contacts": "NextDeveloper, NextProject, NextID/Role, NextDevOps, Git providers.",
+      "pinnedNextDesignNavigation": "Developer",
+      "design": {
+        "title": "Review the change and rollback plan",
+        "layout": "steps",
+        "sample": [
+          {
+            "label": "Component",
+            "value": "Schedule card"
+          },
+          {
+            "label": "Check",
+            "value": "Display an empty schedule correctly"
+          },
+          {
+            "label": "Rollback",
+            "value": "Return to the previous card version"
+          }
+        ],
+        "action": "Preview the change"
+      }
+    },
+    {
+      "order": 33,
+      "name": "NextResult",
+      "family": "evidence-impact-and-publication",
+      "functions": [
+        "Baseline and target",
+        "Human outcomes and measures that could disprove a claim",
+        "Return failures to the case"
+      ],
+      "boundary": "Keeps the scope and record of human-benefit evaluation. It does not close tasks.",
+      "handoff": "Define the baseline and access criteria first. If the solution does not work, reopen a new case revision and retain the negative finding.",
+      "contacts": "NextVoice, NextVote, NextProject, NextAudit; NextReport for summaries.",
+      "pinnedNextDesignNavigation": "Data and Participation",
+      "design": {
+        "title": "Evaluate the impact, not just the delivery",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Deliverable",
+            "value": "Announcement prototype"
+          },
+          {
+            "label": "Human impact measure",
+            "value": "Time to find the information"
+          },
+          {
+            "label": "Measurement status",
+            "value": "No pilot measurement yet"
+          }
+        ],
+        "action": "Open the impact card"
+      }
+    },
+    {
+      "order": 34,
+      "name": "NextFlow",
+      "family": "transformation-and-delivery",
+      "functions": [
+        "Events and conditions",
+        "Safe waiting states",
+        "Retries and human approval gates"
+      ],
+      "boundary": "Tracks the execution state of a workflow instance. Task and decision ownership stay with the source module.",
+      "handoff": "Handle handshakes and time limits. Stop unauthorized transitions and do not skip steps that require human judgment.",
+      "contacts": "NextIntegration, NextApproval, NextTask, NextLog.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "See where a workflow is waiting",
+        "layout": "steps",
+        "sample": [
+          {
+            "label": "Incoming event",
+            "value": "Announcement draft is ready"
+          },
+          {
+            "label": "Reason for waiting",
+            "value": "Content owner review"
+          },
+          {
+            "label": "Next step",
+            "value": "Announce after the human decision"
+          }
+        ],
+        "action": "Preview the workflow"
+      }
+    },
+    {
+      "order": 35,
+      "name": "NextApproval",
+      "family": "ai-and-governance",
+      "functions": [
+        "Review and decision owner",
+        "Reasoned approval for the exact revision",
+        "Revocation and renewed approval"
+      ],
+      "boundary": "Keeps the approval record. It is neither the decision maker nor the owner of the authorization policy.",
+      "handoff": "Bind the decision maker to the exact revision. Request new approval when scope changes or permission is withdrawn.",
+      "contacts": "NextID/NextRole, NextCouncil/NextEthics when needed, NextLog.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "See what you are deciding",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Approval subject",
+            "value": "Draft study-space hours announcement"
+          },
+          {
+            "label": "Revision under review",
+            "value": "Draft 0.2"
+          },
+          {
+            "label": "Decision status",
+            "value": "Example only, no decision made"
+          }
+        ],
+        "action": "Open the decision card"
+      }
+    },
+    {
+      "order": 36,
+      "name": "NextAudit",
+      "family": "evidence-impact-and-publication",
+      "functions": [
+        "Sampling and scope",
+        "Independent decision trail",
+        "Return findings and follow up"
+      ],
+      "boundary": "Keeps audit findings and the control trail. It does not manage raw source records.",
+      "handoff": "Review the decision trail using an independent sample. Return systemic findings to their owner without taking over the case.",
+      "contacts": "NextLog, NextEvidence, NextLedger, NextRole; NextResult for outcome verification.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Independently review the basis for a decision",
+        "layout": "table",
+        "sample": [
+          {
+            "label": "Review",
+            "value": "Version record before approval"
+          },
+          {
+            "label": "Expected evidence",
+            "value": "Version matches the decision"
+          },
+          {
+            "label": "Sample finding",
+            "value": "Evidence of the match is missing"
+          }
+        ],
+        "action": "Open the audit card"
+      }
+    },
+    {
+      "order": 37,
+      "name": "NextLedger",
+      "family": "evidence-impact-and-publication",
+      "functions": [
+        "Digest commitment",
+        "Verification records",
+        "Exclude personal content"
+      ],
+      "boundary": "Keeps a shared integrity trail. The source module retains the document and the assessment of its contribution.",
+      "handoff": "If needed, keep only the verification digest or reference. A ledger does not legitimize personal content or a flawed decision.",
+      "contacts": "NextContribution, NextApproval, NextAudit, NextRole.",
+      "pinnedNextDesignNavigation": "Security and Governance",
+      "design": {
+        "title": "Review the verification summary",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Record subject",
+            "value": "Announcement draft revision"
+          },
+          {
+            "label": "Evidence summary",
+            "value": "Illustrative digest, not a real transaction"
+          },
+          {
+            "label": "Content boundary",
+            "value": "No personal data or document content"
+          }
+        ],
+        "action": "Open the verification summary"
+      }
+    },
+    {
+      "order": 38,
+      "name": "NextContribution",
+      "family": "evidence-impact-and-publication",
+      "functions": [
+        "Declare a contribution",
+        "Attribution and consent",
+        "Withdrawal and appeal"
+      ],
+      "boundary": "Keeps contribution and visibility history. It does not automatically judge the worth of the work or the person.",
+      "handoff": "People confirm their own contribution. Visibility changes do not prove effectiveness or ownership.",
+      "contacts": "NextID, NextRole, NextAudit, NextLedger, and the source project.",
+      "pinnedNextDesignNavigation": "Analysis and Systems",
+      "design": {
+        "title": "Declare your contribution and visibility",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Contribution",
+            "value": "Suggest a printed announcement option"
+          },
+          {
+            "label": "Declaration status",
+            "value": "Not confirmed by the contributor"
+          },
+          {
+            "label": "Visibility",
+            "value": "Sharing permission pending"
+          }
+        ],
+        "action": "Open the contribution statement"
+      }
+    },
+    {
+      "order": 39,
+      "name": "NextReport",
+      "family": "evidence-impact-and-publication",
+      "functions": [
+        "Source-linked reporting",
+        "Separate plan, execution, and impact",
+        "Distribution with privacy controls"
+      ],
+      "boundary": "Keeps publication records for reports. It does not replace the owners of measurements or source data.",
+      "handoff": "Report delivery, impact, and uncertainty separately. Do not share data externally without authorization.",
+      "contacts": "NextResult, NextData, NextAudit, NextRole.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Separate delivery, impact, and evidence gaps",
+        "layout": "table",
+        "sample": [
+          {
+            "label": "Deliverable",
+            "value": "Announcement prototype"
+          },
+          {
+            "label": "Human impact",
+            "value": "Not measured yet"
+          },
+          {
+            "label": "Evidence gap",
+            "value": "Usability test record"
+          }
+        ],
+        "action": "Preview the report"
+      }
+    },
+    {
+      "order": 40,
+      "name": "NextAI",
+      "family": "ai-and-governance",
+      "functions": [
+        "Authorized summaries and queries",
+        "Alternatives and uncertainty",
+        "Human editing or rejection"
+      ],
+      "boundary": "Routes models and reports their operating state. It does not own business, project, or ethics decisions.",
+      "handoff": "Keep drafts editable and linked to sources. A person can reject the draft; mistakes return decisions to human review.",
+      "contacts": "NextShield, NextID/Role, NextConfig, and the calling modules.",
+      "pinnedNextDesignNavigation": "Analysis and Systems",
+      "design": {
+        "title": "Draft with AI and decide for yourself",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Input",
+            "value": "Synthetic study-space announcement"
+          },
+          {
+            "label": "Sample output",
+            "value": "A two-sentence plain-language announcement draft"
+          },
+          {
+            "label": "Human check",
+            "value": "Awaiting review and correction"
+          }
+        ],
+        "action": "Open the editable draft"
+      }
+    },
+    {
+      "order": 41,
+      "name": "NextShield",
+      "family": "ai-and-governance",
+      "functions": [
+        "Classify and mask data",
+        "Block protected outbound requests",
+        "Restore masked values using authorized context"
+      ],
+      "boundary": "Filtering and restoration only. Not a personal data store or an AI provider.",
+      "handoff": "Block outbound protected requests unless data is classified and protected. Masking does not authorize transmission.",
+      "contacts": "NextAI, NextRole, NextData, NextEthics.",
+      "pinnedNextDesignNavigation": "Security and Governance",
+      "design": {
+        "title": "Protected data flow",
+        "layout": "steps",
+        "sample": [
+          {
+            "label": "Data class",
+            "value": "Synthetic internal document"
+          },
+          {
+            "label": "Preview",
+            "value": "Institution name masked as [KURUM_01]"
+          },
+          {
+            "label": "Outbound rule",
+            "value": "No external transmission without permission"
+          }
+        ],
+        "action": "Review data protection steps"
+      }
+    },
+    {
+      "order": 42,
+      "name": "NextHuman",
+      "family": "ai-and-governance",
+      "functions": [
+        "Assess human impact",
+        "Identify who bears the burden",
+        "Reopen for review"
+      ],
+      "boundary": "Records human-centered checks and assessments. It does not run models or grant approvals.",
+      "handoff": "Review human impact and access to appeals. This does not substitute for authorized project execution or model recommendations.",
+      "contacts": "NextHumanAI, NextEthics, NextAudit, NextResult, NextCouncil.",
+      "pinnedNextDesignNavigation": "Analysis and Systems",
+      "design": {
+        "title": "Human impact",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Change",
+            "value": "Replacing a paper form with a digital application"
+          },
+          {
+            "label": "Potential burden",
+            "value": "An extra step for people with limited access"
+          },
+          {
+            "label": "Reassessment",
+            "value": "Compare a phone support option"
+          }
+        ],
+        "action": "Review impact card"
+      }
+    },
+    {
+      "order": 43,
+      "name": "NextCouncil",
+      "family": "ai-and-governance",
+      "functions": [
+        "Authorized, independent appeals",
+        "Recusals and conflicts of interest",
+        "Reasoned decisions"
+      ],
+      "boundary": "Council review and authority. Technical signatures and approval mechanisms are separate.",
+      "handoff": "Conflicts of interest and disputes over rights require a reasoned human decision. Keep applications and independent appeals separate.",
+      "contacts": "NextApproval, NextEthics, NextRole, NextAgora, NextAudit.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Independent appeal case",
+        "layout": "queue",
+        "sample": [
+          {
+            "label": "Issue under appeal",
+            "value": "Accessibility of workshop hours"
+          },
+          {
+            "label": "Conflict of interest",
+            "value": "The team that proposed the schedule does not take part in the review"
+          },
+          {
+            "label": "Next step",
+            "value": "Awaiting a reasoned human decision"
+          }
+        ],
+        "action": "Open appeal case"
+      }
+    },
+    {
+      "order": 44,
+      "name": "NextEthics",
+      "family": "ai-and-governance",
+      "functions": [
+        "Ethical principles and effective versions",
+        "Review exceptions",
+        "Maintain baseline safeguards"
+      ],
+      "boundary": "Links ethical cases and decisions. Formal authority remains with authorized people or councils.",
+      "handoff": "Turn ambiguous norms into explicit ethical questions. Do not exceed case-specific permissions before the rule takes effect.",
+      "contacts": "NextCouncil, NextApproval, NextData, NextShield, NextAudit.",
+      "pinnedNextDesignNavigation": "Security and Governance",
+      "design": {
+        "title": "Ethical rules and exceptions",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Rule",
+            "value": "AI does not make decisions"
+          },
+          {
+            "label": "Version history",
+            "value": "Draft proposal ET-01"
+          },
+          {
+            "label": "Limit on exceptions",
+            "value": "Baseline safeguards cannot be weakened"
+          }
+        ],
+        "action": "Open draft rule"
+      }
+    },
+    {
+      "order": 45,
+      "name": "NextSecurity",
+      "family": "ai-and-governance",
+      "functions": [
+        "Record defensive risks",
+        "Authorized fixes and safeguards",
+        "Track residual risk"
+      ],
+      "boundary": "Security assessment records. They do not grant permission to act on production systems.",
+      "handoff": "Send defensive findings to the authorized owner. Risk acceptance is not proof of safety or user benefit.",
+      "contacts": "NextArchitecture, NextDevOps, NextAudit, NextLog, and the product team.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Defensive risks",
+        "layout": "table",
+        "sample": [
+          {
+            "label": "Risk",
+            "value": "Maintenance panel permissions are too broad"
+          },
+          {
+            "label": "Safeguard",
+            "value": "Proposed read-only monitoring role"
+          },
+          {
+            "label": "Residual risk",
+            "value": "Role change requires human review"
+          }
+        ],
+        "action": "Review proposed safeguard"
+      }
+    },
+    {
+      "order": 46,
+      "name": "NextArchitecture",
+      "family": "ai-and-governance",
+      "functions": [
+        "Dependencies and alternatives",
+        "Compatibility decisions",
+        "Safe change planning"
+      ],
+      "boundary": "Architecture decisions and contracts. Product code and approvals remain with their respective owners.",
+      "handoff": "Revisit the alternatives when a solution exceeds scale or dependency limits. An architecture diagram does not authorize work.",
+      "contacts": "NextRoadmap, NextDeveloper, NextSecurity, NextIntegration.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Architecture decision options",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Dependency",
+            "value": "NextID authentication"
+          },
+          {
+            "label": "Options",
+            "value": "Live lookup or authorized caching"
+          },
+          {
+            "label": "Migration rule",
+            "value": "Keep the old path open until compatibility is confirmed"
+          }
+        ],
+        "action": "Compare options"
+      }
+    },
+    {
+      "order": 47,
+      "name": "NextDevOps",
+      "family": "transformation-and-delivery",
+      "functions": [
+        "Environment and deployment controls",
+        "Version rollback",
+        "Operational evidence"
+      ],
+      "boundary": "Tracks operational changes without taking ownership of code or projects.",
+      "handoff": "Tie rollback to a version. If operational indicators fail to recover, return to a safe state and leave human impact assessment to NextResult.",
+      "contacts": "NextCode, NextSetup, NextMonitor, NextConfig, NextSecurity.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Release and rollback",
+        "layout": "timeline",
+        "sample": [
+          {
+            "label": "Target environment",
+            "value": "Isolated test environment"
+          },
+          {
+            "label": "Release candidate",
+            "value": "0.4.2-taslak"
+          },
+          {
+            "label": "Rollback",
+            "value": "Plan to restore test release 0.4.1"
+          }
+        ],
+        "action": "View deployment plan"
+      }
+    },
+    {
+      "order": 48,
+      "name": "NextOpenSource",
+      "family": "transformation-and-delivery",
+      "functions": [
+        "Review components and licenses",
+        "Link sources and versions",
+        "Choose an alternative or adaptation"
+      ],
+      "boundary": "Tracks upstream research and adaptations. It does not own the decision or product release.",
+      "handoff": "If a component fails sustainability or license review, consider adaptations or options that do not require software.",
+      "contacts": "NextRoadmap, NextArchitecture, NextDeveloper, and product and legal or ethics teams.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Component and license review",
+        "layout": "table",
+        "sample": [
+          {
+            "label": "Component",
+            "value": "Synthetic Document Core 1.2"
+          },
+          {
+            "label": "License review",
+            "value": "MIT declaration awaiting source verification"
+          },
+          {
+            "label": "Alternative",
+            "value": "Look for an actively maintained equivalent"
+          }
+        ],
+        "action": "Open review card"
+      }
+    },
+    {
+      "order": 49,
+      "name": "NextHumanCenteredTransformationArchitect",
+      "family": "transformation-and-delivery",
+      "functions": [
+        "Frame human needs",
+        "Facilitate comparison of alternatives",
+        "Ask how people benefit"
+      ],
+      "boundary": "Expert analysis and methods, not binding authority, licensed professional status, or a personal profile.",
+      "handoff": "This is a human role. It considers alternatives and impact together without granting automatic privileges or creating separate data records.",
+      "contacts": "NextVoice, NextRoadmap, NextDeveloper, NextProject, NextResult.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "From a need to a human benefit",
+        "layout": "steps",
+        "sample": [
+          {
+            "label": "Need",
+            "value": "Avoid entering the same information in three forms"
+          },
+          {
+            "label": "Alternative",
+            "value": "Use one form or simplify the workflow"
+          },
+          {
+            "label": "Benefit metric",
+            "value": "Number of fields re-entered per application"
+          }
+        ],
+        "action": "View possible solutions"
+      }
+    },
+    {
+      "order": 50,
+      "name": "NextAPI",
+      "family": "data-and-knowledge",
+      "functions": [
+        "API contracts",
+        "Show synthetic examples and errors",
+        "Return issues to the service owner"
+      ],
+      "boundary": "API documentation and test catalog. Domain data remains with the domain module.",
+      "handoff": "Return failing contract tests to the provider. Validating with sample data does not create a real work record or grant permission to open one.",
+      "contacts": "NextIntegration, NextRole, and the relevant API owners.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "API contracts and examples",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Draft contract",
+            "value": "GET /v1/example/units"
+          },
+          {
+            "label": "Synthetic response",
+            "value": "200 · Workshop A"
+          },
+          {
+            "label": "Documented error",
+            "value": "503 · Service unavailable"
+          }
+        ],
+        "action": "Review contract"
+      }
+    },
+    {
+      "order": 51,
+      "name": "NextArticle",
+      "family": "evidence-impact-and-publication",
+      "functions": [
+        "Record articles and versions",
+        "Link review to evidence",
+        "Publish with human approval"
+      ],
+      "boundary": "Article, review, and publication versions, not raw data or council authority.",
+      "handoff": "Link research claims to evidence and a revision. Keep the article a draft unless human review is distinct from publication.",
+      "contacts": "NextAgora, NextRoadmap, NextCouncil, NextApproval, NextEvidence.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Article and review history",
+        "layout": "timeline",
+        "sample": [
+          {
+            "label": "Article draft",
+            "value": "Human Oversight in Workflows"
+          },
+          {
+            "label": "Version",
+            "value": "v0.2 LaTeX draft"
+          },
+          {
+            "label": "Review",
+            "value": "Awaiting source mapping and human publication approval"
+          }
+        ],
+        "action": "Open article draft"
+      }
+    },
+    {
+      "order": 52,
+      "name": "NextSetup",
+      "family": "identity-and-control",
+      "functions": [
+        "Installation inventory",
+        "Pinned plans and health checks",
+        "Rollbacks"
+      ],
+      "boundary": "Installation tasks and module lifecycle. NextConfig owns institution settings; NextMonitor owns monitoring.",
+      "handoff": "Do not enable a module without installation approval, a pinned version, and a rollback plan. A green status does not grant permission to work.",
+      "contacts": "NextCatalog, NextConfig, NextID, NextMonitor, and dependent products.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Installation plan and health",
+        "layout": "steps",
+        "sample": [
+          {
+            "label": "Installation candidate",
+            "value": "NextCatalog preview package"
+          },
+          {
+            "label": "Pinned version",
+            "value": "0.3.0-taslak"
+          },
+          {
+            "label": "Rollback",
+            "value": "Plan to restore the previous test profile"
+          }
+        ],
+        "action": "Review installation plan"
+      }
+    },
+    {
+      "order": 53,
+      "name": "NextCatalog",
+      "family": "identity-and-control",
+      "functions": [
+        "Catalog capabilities and products",
+        "Identify owners and dependencies",
+        "Retire outdated entries"
+      ],
+      "boundary": "Installation reference, not the NextDesign menu catalog or live service status.",
+      "handoff": "Link each discovered product to an authorized source. Match duplicate definitions without adding duplicate menu entries.",
+      "contacts": "NextSetup, NextConfig, and the product owner.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Capabilities and owners",
+        "layout": "table",
+        "sample": [
+          {
+            "label": "Capability",
+            "value": "Document classification preview"
+          },
+          {
+            "label": "Owner and dependency",
+            "value": "Documentation team · NextDocs"
+          },
+          {
+            "label": "Lifecycle",
+            "value": "Old catalog card proposed for retirement"
+          }
+        ],
+        "action": "Open capability card"
+      }
+    },
+    {
+      "order": 54,
+      "name": "NextEvidence",
+      "family": "evidence-impact-and-publication",
+      "functions": [
+        "Evidence IDs and revisions",
+        "Distinguish findings, plans, and references",
+        "Restrict sharing"
+      ],
+      "boundary": "Evidence references and access controls. The owner retains the raw source when needed.",
+      "handoff": "Distinguish evidence from plans. Return unsupported claims for further analysis and do not expose raw content to everyone.",
+      "contacts": "NextAudit, NextResult, NextRoadmap/NextAgora, NextRole.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Evidence type and revision",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Evidence ID",
+            "value": "EV-017 · r2"
+          },
+          {
+            "label": "Type",
+            "value": "Measurement plan, not a verified finding"
+          },
+          {
+            "label": "Sharing scope",
+            "value": "Project review team"
+          }
+        ],
+        "action": "Review evidence record"
+      }
+    },
+    {
+      "order": 55,
+      "name": "NextVision",
+      "family": "domain-applications",
+      "functions": [
+        "Capture images and assess quality",
+        "Extract uncertain findings",
+        "Human verification"
+      ],
+      "boundary": "Image-processing product and experiment records. NextView handles display; NextResult handles human impact.",
+      "handoff": "Label image findings with uncertainty and source information. Do not make automatic decisions about people.",
+      "contacts": "NextData, NextRole, NextStorage, NextSecurity, and NextCollect when needed.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Verifiable findings from images",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Image",
+            "value": "Synthetic warehouse aisle frame"
+          },
+          {
+            "label": "Quality",
+            "value": "Low light · possible obstruction"
+          },
+          {
+            "label": "Verification",
+            "value": "Awaiting human verification"
+          }
+        ],
+        "action": "Review image finding"
+      }
+    },
+    {
+      "order": 56,
+      "name": "NextTeach",
+      "family": "domain-applications",
+      "functions": [
+        "Personalized topics",
+        "Examples and exercises",
+        "Verify learning separately"
+      ],
+      "boundary": "Learning content and methods, not an official competency or achievement record.",
+      "handoff": "Offer learning support without making it a prerequisite for accessible help or appeals.",
+      "contacts": "Authorized sources and voluntary users; NextAI only through approved methods.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Personalized learning",
+        "layout": "steps",
+        "sample": [
+          {
+            "label": "Topic",
+            "value": "Map a workflow"
+          },
+          {
+            "label": "Exercise",
+            "value": "Mark repeated steps in a three-step application"
+          },
+          {
+            "label": "Learning verification",
+            "value": "Apply the skill independently to a new example"
+          }
+        ],
+        "action": "View exercise"
+      }
+    },
+    {
+      "order": 57,
+      "name": "NextCity",
+      "family": "domain-applications",
+      "functions": [
+        "Route urban needs",
+        "Identify the authorized institution's scope",
+        "Report the outcome to residents"
+      ],
+      "boundary": "NextRoadmap holds the official project analysis. This module does not own institutional operations.",
+      "handoff": "Without an authorized institution and consent, keep the urban pilot at proposal stage. Do not broadcast residents' complaints indiscriminately.",
+      "contacts": "NextAgora, NextVoice, NextRoadmap, NextProject, NextResult.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Urban needs and authority",
+        "layout": "queue",
+        "sample": [
+          {
+            "label": "Need",
+            "value": "Unreadable directional sign on a footpath"
+          },
+          {
+            "label": "Scope",
+            "value": "Awaiting confirmation of the authorized maintenance unit and consent"
+          },
+          {
+            "label": "Feedback",
+            "value": "Draft notification of review outcome"
+          }
+        ],
+        "action": "Open need card"
+      }
+    },
+    {
+      "order": 58,
+      "name": "NextHumanAI",
+      "family": "ai-and-governance",
+      "functions": [
+        "Analyze and prepare drafts with authorized AI agents",
+        "Show evidence and uncertainty",
+        "Prohibit automated decisions"
+      ],
+      "boundary": "AI assistance report within the NextHuman framework. Humans retain decision authority.",
+      "handoff": "Keep AI-assisted assessments as proposals for human review. The system does not sign for NextHuman or an authorized person.",
+      "contacts": "NextAI infrastructure, NextHuman, NextAudit, NextEthics.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Proposal for human review",
+        "layout": "compare",
+        "sample": [
+          {
+            "label": "Proposal",
+            "value": "Use plain language in the application form"
+          },
+          {
+            "label": "Basis",
+            "value": "Synthetic use case · impact has not yet been measured"
+          },
+          {
+            "label": "Decision authority",
+            "value": "Awaiting authorized human review"
+          }
+        ],
+        "action": "View supporting evidence"
+      }
+    },
+    {
+      "order": 59,
+      "name": "NextLawyer",
+      "family": "ai-and-governance",
+      "functions": [
+        "Refer matters for expert legal review",
+        "Define scope and human oversight",
+        "Confirm applicability"
+      ],
+      "boundary": "Legal analysis notes, not formal actions or professional decisions.",
+      "handoff": "Refer legal matters to qualified human specialists. A model recommendation grants no legal authority and makes no legal decision.",
+      "contacts": "NextEthics, NextRoadmap, and an authorized human specialist.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Expert review note",
+        "layout": "queue",
+        "sample": [
+          {
+            "label": "Topic",
+            "value": "Synthetic document retention process"
+          },
+          {
+            "label": "Scope",
+            "value": "Draft text review, not a legal decision"
+          },
+          {
+            "label": "Referral",
+            "value": "Awaiting review by an authorized legal specialist"
+          }
+        ],
+        "action": "Open review note"
+      }
+    },
+    {
+      "order": 60,
+      "name": "NextLifeCoin",
+      "family": "evidence-impact-and-publication",
+      "functions": [
+        "Symbolic recognition and consent",
+        "Appeals and visibility",
+        "Clarify that recognition confers no payments or rights"
+      ],
+      "boundary": "Pilot concept. NextContribution holds contribution records; NextLedger holds receipts.",
+      "handoff": "Base symbolic recognition on assessment, not on hours worked. It does not imply payment or transfer of economic value.",
+      "contacts": "NextContribution, NextLedger, NextEthics.",
+      "pinnedNextDesignNavigation": null,
+      "design": {
+        "title": "Symbolic contribution recognition",
+        "layout": "record",
+        "sample": [
+          {
+            "label": "Contribution proposal",
+            "value": "Suggested accessible language for applications"
+          },
+          {
+            "label": "Consent and visibility",
+            "value": "Proposed internal display; appeals remain open"
+          },
+          {
+            "label": "Scope",
+            "value": "Symbolic pilot, with no payments, transfers, or authority"
+          }
+        ],
+        "action": "Review recognition proposal"
+      }
+    }
+  ],
+  "source": "https://github.com/human-centered-computing/nextagora/blob/22a98989fe5fcda1a94acda5d6a2d737166e08cf/NA-00000000001/rands/rand-0017/MODULES.tr.md",
+  "decisions": "https://github.com/human-centered-computing/nextagora/blob/22a98989fe5fcda1a94acda5d6a2d737166e08cf/NA-00000000001/rands/rand-0017/EVIDENCE.md",
+  "counts": {
+    "catalog": 60,
+    "menuRows": 49,
+    "offMenu": 11
+  }
+}

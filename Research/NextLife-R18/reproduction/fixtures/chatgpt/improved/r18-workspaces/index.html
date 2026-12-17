@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-evidence-preview="true"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Workspaces · NextDesign</title><link rel="stylesheet" href="../theme-tokens.css"><link rel="stylesheet" href="./workspace.css?v=10"><link rel="stylesheet" href="./trial.css?v=4"><script defer src="./integration-model.js?v=2"></script><script defer src="./workspace.js?v=17"></script><script defer src="./trial.js?v=6"></script></head>
+<body>
+<a class="skip-link" href="#workspace">Skip to workspace</a>
+<header class="top"><a href="../index.html" class="brand"><svg viewBox="68 68 376 376" aria-hidden="true"><path fill="#9cc3e6" d="M93 386V174c0-35 29-64 64-64 22 0 39 10 54 30l43 58a59 59 0 0 0-41 20l-46-61c-8-11-27-5-27 9v177c0 24-19 43-43 43h-4Z"/><path fill="#64cfc4" d="M419 126v212c0 35-29 64-64 64-22 0-39-10-54-30l-43-58a59 59 0 0 0 41-20l46 61c8 11 27 5 27-9V169c0-24 19-43 43-43h4Z"/><circle cx="256" cy="256" r="33" fill="#e5a13a"/></svg><strong>NextLife</strong></a><span class="top-title">NextDesign <span aria-hidden="true">·</span> Workspaces</span><span class="status">Design preview</span></header>
+<div id="app" class="shell" aria-busy="true">
+<aside class="catalog" aria-label="Module catalog">
+ <div class="catalog-head"><div class="eyebrow">FROM ROUND 17 TO DESIGN</div><h1>Catalog</h1><p>60 catalog views and 6 additional workspaces. This list does not show which modules are installed or active.</p></div>
+ <div class="filters"><label for="search">Search modules</label><input id="search" type="search" placeholder="E.g. NextVoice" autocomplete="off"><label for="family">Function group</label><select id="family"></select></div>
+ <div id="match" class="match" aria-live="polite"></div><nav id="module-list" class="module-list" aria-label="Module previews"></nav>
+</aside>
+<main id="workspace" class="main" tabindex="-1">
+ <nav id="module-review" class="module-review" aria-labelledby="module-review-heading" hidden>
+  <h2 id="module-review-heading">Review the module design</h2>
+  <ol>
+   <li><a href="../index.html#scope" target="_blank" rel="noopener noreferrer"><strong>1. NextRoadmap analysis</strong><span>Scope of the public evidence</span></a></li>
+   <li><a href="https://github.com/human-centered-computing/nextagora/pull/68/files" target="_blank" rel="noopener noreferrer"><strong>2. NextAgora Round 17 discussion</strong><span>Decisions and evidence behind the design</span></a></li>
+   <li><a id="module-design-link" href="#stage"><strong>3. Module design</strong><span>Preview of the selected module</span></a></li>
+  </ol>
+ </nav>
+ <section class="trial" id="three-entry-trial" aria-labelledby="trial-heading" hidden>
+ <header class="trial-head"><h2 id="trial-heading"><strong>Human-centered transformation</strong>: where would you like to start?</h2><p>Report a need so it can be reviewed, get help with an app, or draft a proposal for planned work. These are separate paths: asking for help does not open a project.</p><p class="trial-note"><strong class="example">(Sample data)</strong> Use fictional information only. This preview does not send records to any module.</p></header>
+ <div id="trial-choices" class="trial-choices" role="group" aria-label="Entry path"></div>
+ <div id="trial-pane"></div>
+ </section>
+ <section class="scope" aria-labelledby="scope-label"><div><h2 id="scope-label">From problem to outcome</h2><p>A fix is not the same as a result. Check whether people can now do what they came to do. You can get human support without opening a project, and develop software only when needed.</p></div><ol id="route" class="route" aria-label="Cross-module process"></ol></section>
+ <div class="topline"><span class="trail">My Workspace <span aria-hidden="true">/</span> <strong id="crumb"></strong></span><div class="seg" role="group" aria-label="Workspace view"><button type="button" id="simple" aria-pressed="true" aria-controls="stage analysis-details" disabled>Simple</button><button type="button" id="detailed" aria-pressed="false" aria-controls="stage analysis-details" disabled>Detailed</button></div></div>
+ <section id="stage" class="stage" tabindex="-1" aria-live="polite"><p>Loading workspaces…</p></section>
+ <footer>
+  <section id="analysis-footer" class="analysis-footer" aria-labelledby="analysis-heading" hidden>
+   <h2 id="analysis-heading">Analysis</h2>
+   <div id="analysis-content" aria-labelledby="analysis-module">
+    <h3 id="analysis-module" tabindex="-1"></h3>
+    <p id="analysis-summary" class="analysis-summary"></p>
+    <details id="analysis-details" class="analysis-details">
+     <summary>Show details</summary>
+     <div id="analysis-body"></div>
+     <a id="analysis-source" href="../index.html#scope" target="_blank" rel="noopener noreferrer">View the scope of evidence ↗</a>
+    </details>
+   </div>
+   <nav class="analysis-nav" aria-label="Browse module analyses in order">
+    <button type="button" class="secondary" id="analysis-prev">Previous</button>
+    <span id="analysis-position"></span>
+    <button type="button" class="secondary" id="analysis-next">Next</button>
+   </nav>
+  </section>
+  <div class="foot"><span>Design preview only. This page does not create real records or change permissions.</span><a href="https://github.com/human-centered-computing/nextagora/pull/68" target="_blank" rel="noopener noreferrer">Round 17 design record ↗</a></div>
+ </footer>
+</main>
+</div>
+<dialog id="preview"><form method="dialog"><button type="submit" class="close" aria-label="Close preview">×</button></form><div id="preview-body"></div><form method="dialog"><button type="submit" class="primary">Close preview</button></form></dialog>
+</body></html>
