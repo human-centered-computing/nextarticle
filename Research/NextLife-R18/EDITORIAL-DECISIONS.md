@@ -21,3 +21,9 @@ All four revision requests used the same original English HTML manuscript as the
 - The proposed comparator and falsifiers are future methods, not findings. A shorter queue is not completed registration; identify unknown outcomes rather than labeling them pass or fail.
 - The NextTeach pages are separately linkable instructional material, not completed participant evidence or an instrument already administered.
 - Before any submission, obtain Murat Delen’s final review, check venue requirements and disclosures, verify links and bibliographic details again, and collect any additional approved evaluation evidence needed to warrant the intended claims.
+
+## Design owner’s review and referee handoff
+
+The bilingual manuscript records Murat Delen’s existing formative direction: preserve and improve the same workspace; distinguish the three entry tasks; keep module purpose stable across Simple/Detailed; and do not accept preview behavior as proof that the real route or the person’s task works. The paper gives a test or an explicit evidence gap for each requirement. This direction is not a participant study, a final endorsement, or independent corroboration.
+
+For referee-style assessment, hand the same immutable English and Turkish manuscript revision and its evidence register to all four reviewers. Record each report independently, evaluate recommendations in a separate author response, and distinguish AI-assisted review from journal peer review. Full agreement to submit would establish only an internal decision gate, not journal acceptance, indexing, or permission to infer real-world outcomes.

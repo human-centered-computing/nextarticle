@@ -1,5 +1,5 @@
 # NextLife Module Analysis · Round 18 manuscript
-**One manuscript, two language editions. Editorial working draft.** Human evaluation, independent review and publication decision are pending.
+**One manuscript, two language editions. Complete research-case draft for AI referee-style assessment.** Formative design-owner feedback is included; independent referee-style assessment, final human evaluation, and publication decision are pending.
 
 - [English manuscript](index.en.html) · [Türkçe makale](index.tr.html)
 - [NextTeach companion in English](nextteach.en.html) · [Türkçe NextTeach dersi](nextteach.tr.html)
