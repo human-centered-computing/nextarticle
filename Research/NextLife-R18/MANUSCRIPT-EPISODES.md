@@ -11,7 +11,7 @@ This retrospective register uses a purposive selection of recoverable, public ve
 
 ## Repository clock, not human work time
 
-Git commit timestamps for selected public checkpoints, converted to UTC:
+Git committer timestamps (%cI) for selected public checkpoints, converted to UTC. Author timestamps (%aI) were also checked and match both interval endpoints:
 
 - R18.2 (d4ee97a): 2026-12-17 17:07:42 UTC.
 - R18.17 (0fa0c3d): 2026-12-17 18:21:33 UTC.
@@ -19,4 +19,4 @@ Git commit timestamps for selected public checkpoints, converted to UTC:
 - R18.19 (14b6766): 2026-12-17 18:33:48 UTC.
 - R18.20 (92b6cd0): 2026-12-17 18:42:04 UTC.
 
-The chosen R18.2 to R18.20 version window is 34 minutes 22 seconds. This is the elapsed interval between two Git-recorded timestamps, not the full research duration, active human time, a causal time saving, or time to journal decision. Earlier discussions, source preparation and prior writing were already available. The record does not support comparison against a human-only author or claim that an article is ready or peer-reviewed in days.
+The chosen R18.2 to R18.20 version window is 1 hour 34 minutes 22 seconds (5,662 seconds). This is the elapsed interval between two Git-recorded timestamps, not the full research duration, active human time, a causal time saving, or time to journal decision. Earlier discussions, source preparation and prior writing were already available. The record does not support comparison against a human-only author or claim that an article is ready or peer-reviewed in days.
