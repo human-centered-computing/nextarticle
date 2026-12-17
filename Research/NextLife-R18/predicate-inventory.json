@@ -1,0 +1,418 @@
+{
+  "schema": "nextagora-r18-predicate-inventory/v1",
+  "scope": "Map late retrospective scripts to serialized observations for candidate dba22bc. Does not recover the historical E6 predicates.",
+  "environmentCommon": {
+    "widthCssPx": [
+      390,
+      1440
+    ],
+    "heightCssPx": 900,
+    "deviceScaleFactor": 1,
+    "locale": "en-US",
+    "freshContexts": true,
+    "serviceWorkers": "block",
+    "initialPageAnchor": "#NextLife",
+    "network": "loopback fixture origin only",
+    "readiness": {
+      "status": 200,
+      "ariaBusy": "false"
+    },
+    "browserSelection": "An explicit external headless Chrome executable was recorded. Set CHROME_PATH to the executable. PLAYWRIGHT_MODULE can explicitly point to the installed package. With CHROME_PATH unset the Playwright-managed browser is an alternative, not the recorded environment."
+  },
+  "runs": [
+    {
+      "id": "refined-original-replay",
+      "fixtureCommit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "fixturePrefix": "discussion/NA-00000000001/18/nextlife-module-analysis",
+      "fixtureFiles": 41,
+      "harnessPath": "reproduction/reproduce-r18.cjs",
+      "harnessSHA256": "26598de53545c1ca40b58a1e0db1a7ad7315f7a497f53639e0d700fbd4214cb8",
+      "fixtureManifestPath": "reproduction/fixture-manifest.json",
+      "fixtureManifestSHA256": "d277fb6935907bd476d1e95faacdd6835052ded8422abde5e825ce2f559aace2",
+      "reportPath": "reproduction/reproduction-results.json",
+      "reportSHA256": "4a9b50a1dfa2fff179148e87018f13fe5d612b75b3fb36148cadfc8903440e4c",
+      "utc": "2026-12-17T17:17:52.265Z",
+      "environment": {
+        "node": "v24.16.0",
+        "playwright": "1.58.2",
+        "os": "Darwin",
+        "osRelease": "25.6.0",
+        "arch": "x64",
+        "headless": true,
+        "locale": "en-US",
+        "viewportHeight": 900,
+        "browser": "External Chromium-family executable",
+        "browserVersion": "159.0.8154.107"
+      },
+      "counts": {
+        "pass": 24,
+        "fail": 0,
+        "notRun": 0
+      },
+      "notes": "Author-associated retrospective replay, not the original historical E6 program."
+    },
+    {
+      "id": "refined-state-repeat",
+      "fixtureCommit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "fixturePrefix": "discussion/NA-00000000001/18/nextlife-module-analysis",
+      "fixtureFiles": 41,
+      "harnessPath": "reproduction/reproduce-r18-initial-state.cjs",
+      "harnessSHA256": "08f81bd8783725bd7a581af97914376d3fb9713d40ddb2005ad530892a8da4a8",
+      "fixtureManifestPath": "reproduction/fixture-manifest.json",
+      "fixtureManifestSHA256": "d277fb6935907bd476d1e95faacdd6835052ded8422abde5e825ce2f559aace2",
+      "reportPath": "reproduction/initial-state-results.json",
+      "reportSHA256": "7e73c3993f729dbf785cb6deb16fe4ded79924d1872f6ffb7f4bc5c82fafee6b",
+      "utc": "2026-12-17T17:41:48.510Z",
+      "environment": {
+        "node": "v24.16.0",
+        "playwright": "1.58.2",
+        "os": "Darwin",
+        "osRelease": "25.6.0",
+        "arch": "x64",
+        "headless": true,
+        "locale": "en-US",
+        "viewportHeight": 900,
+        "browser": "External Chromium-family executable",
+        "browserVersion": "159.0.8154.107"
+      },
+      "counts": {
+        "pass": 24,
+        "fail": 0,
+        "notRun": 0
+      },
+      "notes": "Instrumented repeat of the same 24 labeled predicates and same fixture commit; not extra independent coverage. Serializes Gemini starting condition."
+    },
+    {
+      "id": "human-baseline-replay",
+      "fixtureCommit": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+      "fixturePrefix": "discussion/NA-00000000001/18/nextlife-module-analysis/human",
+      "fixtureFiles": 10,
+      "harnessPath": "reproduction/baseline/reproduce-baseline.cjs",
+      "harnessSHA256": "78765811163d6095b91ebbe6a1e3caa4d2d0fe2bb9a2fc6d1b4a520a14b7d63b",
+      "fixtureManifestPath": "reproduction/baseline/fixture-manifest.json",
+      "fixtureManifestSHA256": "c09bae10725d9b60419a5187679f918411b6597465a3fc639fe36b1a3296240a",
+      "reportPath": "reproduction/baseline/baseline-results.json",
+      "reportSHA256": "e5a4157680854615a935fdf0bc82ec0a455c778b746755a86ebef64bba913f3b",
+      "utc": "2026-12-17T17:29:13.983Z",
+      "environment": {
+        "node": "v24.16.0",
+        "playwright": "1.58.2",
+        "os": "Darwin",
+        "osRelease": "25.6.0",
+        "arch": "x64",
+        "headless": true,
+        "locale": "en-US",
+        "viewportHeight": 900,
+        "deviceScaleFactor": 1,
+        "browser": "External Chromium-family executable",
+        "browserVersion": "159.0.8154.107"
+      },
+      "counts": {
+        "pass": 0,
+        "fail": 8,
+        "notRun": 0
+      },
+      "notes": "Readiness asserts shared navigation, but only 8 comparative probes are counted. A failed composite is an observed nonmatch, not an execution failure or quality score."
+    }
+  ],
+  "predicates": [
+    {
+      "id": "shared-catalog",
+      "historicalLabel": "66 entries",
+      "appliesTo": [
+        "chatgpt",
+        "codex",
+        "gemini",
+        "claude"
+      ],
+      "steps": [
+        "Fresh English page, wait for initialization",
+        "Count #module-list [data-module]"
+      ],
+      "expected": {
+        "documentLang": "en",
+        "buttonCount": 66
+      },
+      "refinedJSONObservationFields": [
+        "observations.count",
+        "observations.lang"
+      ],
+      "refinedFirstReplayAssertedNotSerialized": [],
+      "refinedBothRunsAssertedNotSerialized": [
+        "Navigation status 200; #app aria-busy=false before assertions"
+      ],
+      "baseline": {
+        "countedAsProbe": false,
+        "readinessFields": [
+          "readiness.count",
+          "readiness.lang"
+        ],
+        "expected": {
+          "count": 66,
+          "lang": "en"
+        }
+      },
+      "historicalE6Lines": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22
+      ]
+    },
+    {
+      "id": "shared-detailed",
+      "historicalLabel": "detailed opens analysis",
+      "appliesTo": [
+        "chatgpt",
+        "codex",
+        "gemini",
+        "claude"
+      ],
+      "steps": [
+        "Check #analysis-details.open before interaction",
+        "Click #detailed; wait for #analysis-body visible",
+        "Check #analysis-details.open and #detailed aria-pressed"
+      ],
+      "expected": {
+        "initialOpen": false,
+        "afterOpen": true,
+        "analysisBodyVisible": true,
+        "detailedAriaPressed": "true"
+      },
+      "refinedJSONObservationFields": [
+        "observations.wasOpen",
+        "observations.isOpen",
+        "observations.bodyVisible"
+      ],
+      "refinedFirstReplayAssertedNotSerialized": [],
+      "refinedBothRunsAssertedNotSerialized": [
+        "#detailed aria-pressed=true"
+      ],
+      "baseline": {
+        "countedAsProbe": false,
+        "readinessFields": [
+          "readiness.initiallyOpen",
+          "readiness.detailedOpens"
+        ],
+        "expected": {
+          "initiallyOpen": false,
+          "detailedOpens": true
+        },
+        "mappingNote": "detailedOpens combines open and visibility; selected aria-pressed is not part of baseline readiness"
+      },
+      "historicalE6Lines": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17,
+        20,
+        23
+      ]
+    },
+    {
+      "id": "tr01",
+      "historicalLabel": "three separate sample outcomes",
+      "appliesTo": [
+        "chatgpt"
+      ],
+      "steps": [
+        "Activate [data-flow] for each route",
+        "Click #trial-fill then submit #trial-form",
+        "Wait for #trial-output visible; read heading and matching prompt",
+        "Require 3 distinct prompt strings"
+      ],
+      "expected": {
+        "sampleIds": [
+          "EX-VOICE-01",
+          "EX-SUPPORT-01",
+          "EX-PROJECT-01"
+        ],
+        "headingIncludesCorrespondingId": true,
+        "promptPrefix": "Before calling this resolved:",
+        "promptRegexPatternsIgnoreCase": [
+          "shorter queue does not show that access improved",
+          "badge now match the unread list after refresh",
+          "agree on a baseline before the pilot"
+        ],
+        "distinctQuestions": 3,
+        "outputVisibleEach": true
+      },
+      "refinedJSONObservationFields": [
+        "observations[].id",
+        "observations[].question"
+      ],
+      "refinedFirstReplayAssertedNotSerialized": [],
+      "refinedBothRunsAssertedNotSerialized": [
+        "Output visibility; actual heading contents; observations[].id is the expected identifier after heading assertion, not a verbatim rendered heading"
+      ],
+      "baseline": {
+        "countedAsProbe": true,
+        "fields": [
+          "observations.samples[].heading",
+          "observations.samples[].correctId",
+          "observations.samples[].questions",
+          "observations.samples[].matchesExpectedQuestion"
+        ],
+        "observed": "3 distinct headings/IDs; questions empty for all; complete predicate did not match"
+      },
+      "historicalE6Lines": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "tr04",
+      "historicalLabel": "summary in both modes",
+      "appliesTo": [
+        "codex"
+      ],
+      "steps": [
+        "Activate #simple and #detailed in turn",
+        "Read visible #stage .hero .analysis-summary after each"
+      ],
+      "expected": {
+        "selector": "#stage .hero .analysis-summary",
+        "module": "NextLife",
+        "visibleInBoth": true,
+        "minTrimmedLengthExclusive": 10,
+        "textsEqual": true
+      },
+      "refinedJSONObservationFields": [
+        "observations.simple",
+        "observations.detailed"
+      ],
+      "refinedFirstReplayAssertedNotSerialized": [],
+      "refinedBothRunsAssertedNotSerialized": [
+        "Element visibility; selector match in the hero; DOM position inferred from selector, not measured pixel geometry"
+      ],
+      "baseline": {
+        "countedAsProbe": true,
+        "fields": [
+          "observations.simple.hero",
+          "observations.detailed.hero",
+          "observations.simple.footer",
+          "observations.detailed.footer"
+        ],
+        "observed": "both hero values null; footer text nonempty and identical; the comparator inspects footer as additional context, not a substitute for hero"
+      },
+      "historicalE6Lines": [
+        9,
+        12
+      ]
+    },
+    {
+      "id": "tr02",
+      "historicalLabel": "mounted result and retained focus",
+      "appliesTo": [
+        "gemini"
+      ],
+      "steps": [
+        "Find attached output.connection-result",
+        "Read initial trimmed text, hidden property and ARIA attributes",
+        "Focus Try the connection and press Enter",
+        "Read result and test same connected output node and active element"
+      ],
+      "expected": {
+        "initialTextTrimmed": "",
+        "initialHidden": false,
+        "ariaLive": "polite",
+        "ariaAtomic": "true",
+        "activation": "Enter",
+        "resultRegex": "Handoff previewed; no real record was sent",
+        "sameConnectedOutputNode": true,
+        "triggerFocusRetained": true
+      },
+      "refinedJSONObservationFields": [
+        "observations.ariaLive",
+        "observations.ariaAtomic",
+        "observations.result",
+        "observations.sameOutputNode",
+        "observations.triggerFocusRetained"
+      ],
+      "refinedFirstReplayAssertedNotSerialized": [
+        "observations.initial.text (only in refined-state-repeat)",
+        "observations.initial.hidden (only in refined-state-repeat)"
+      ],
+      "refinedBothRunsAssertedNotSerialized": [
+        "Attachment wait and keyboard action are not separately serialized. ARIA values and boolean matches are emitted as constants after assertions; not a direct trace of assistive technology."
+      ],
+      "baseline": {
+        "countedAsProbe": true,
+        "fields": [
+          "observations.initial.text",
+          "observations.initial.hidden",
+          "observations.ariaLive",
+          "observations.ariaAtomic",
+          "observations.after",
+          "observations.sameOutputNode",
+          "observations.triggerFocusRetained"
+        ],
+        "observed": "Initially hidden, aria-atomic absent; result, node identity and trigger focus were already present"
+      },
+      "historicalE6Lines": [
+        15,
+        18
+      ]
+    },
+    {
+      "id": "tr03",
+      "historicalLabel": "search by purpose and reset",
+      "appliesTo": [
+        "claude"
+      ],
+      "steps": [
+        "Verify phrase occurs in NextShield English module-copy summary, not in lowercased concatenated name+title",
+        "Fill #search; read #module-list [data-module] dataset sequence",
+        "Clear query and count directory entries"
+      ],
+      "expected": {
+        "query": "stops transfers",
+        "phraseInSummary": true,
+        "phraseInNameOrTitle": false,
+        "filtered": [
+          "NextShield"
+        ],
+        "restored": 66
+      },
+      "refinedJSONObservationFields": [
+        "observations.query",
+        "observations.filtered",
+        "observations.restored"
+      ],
+      "refinedFirstReplayAssertedNotSerialized": [],
+      "refinedBothRunsAssertedNotSerialized": [
+        "Source presence/absence assertions for this single phrase are not serialized"
+      ],
+      "baseline": {
+        "countedAsProbe": true,
+        "fields": [
+          "observations.phrase",
+          "observations.containsInSummary",
+          "observations.containsInNameOrTitle",
+          "observations.filtered",
+          "observations.restored",
+          "observations.nameControl"
+        ],
+        "observed": "purpose query filtered []; reset 66; supplementary name-control returned NextShield"
+      },
+      "historicalE6Lines": [
+        21,
+        24
+      ]
+    }
+  ],
+  "excluded": [
+    "production route or authorization",
+    "access-denial/appeal/recourse predicate even as a mock in these runs",
+    "user task or other human outcomes",
+    "audible assistive technology behavior",
+    "comparative model quality",
+    "historical E6 predicate equivalence"
+  ]
+}
