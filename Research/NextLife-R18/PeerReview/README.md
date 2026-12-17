@@ -26,6 +26,8 @@ Reviewed versions are exact, immutable Git commits. These are genuine model resp
 | R18.14 (`1f67c47`) | ChatGPT | MINOR REVISION REQUIRED | [Provider response](1f67c47/ChatGPT.md) |
 | R18.14 (`1f67c47`) | Gemini | MAJOR REVISION REQUIRED | [Recorded provider verdict and findings](1f67c47/Gemini.md) |
 | R18.15 (`4ca1bbb`) | Codex | MAJOR REVISION REQUIRED | [Provider response](4ca1bbb/Codex.md) |
+| R18.16 (`18727e2`) | Codex | MAJOR REVISION REQUIRED | [Provider record](18727e2/Codex.md) |
+| R18.15 (`4ca1bbb`) | Gemini | MAJOR REVISION REQUIRED | [Provider record](4ca1bbb/Gemini.md) |
 
 | R18.4 (`b6d3862`) | ChatGPT | MAJOR REVISION REQUIRED | [Verified decision capture](b6d3862/ChatGPT.md) |
 | R18.6 (`af500b7`) | ChatGPT | Verdict withheld | [Provider response](af500b7/ChatGPT.md) |
@@ -76,3 +78,5 @@ Gemini confirmed complete R18.10 input and did not independently access the livi
 R18.14: Codex reviewed the complete embedded English packet for `1f67c47e902a7acdd8e837bed8b384331e66f800` (SHA-256 `e56adf6e617e227ba48323a12282e7411f02eb95cb98b68bd00fb8d0f7588576`). It did not independently open external evidence, verify digests, execute the replay, or check the Turkish text.
 
 For R18.14 ChatGPT reports opening the living NextAgora index, selected frozen source and implementation files, and W3C material. It parsed embedded replay counts but did not execute the tests or independently verify their digests.
+
+R18.16 Codex reviewed the full English dossier for `18727e2ef871f736aec7ef0d45ac29553e2edc6e` (240,277 bytes; SHA-256 `88b02b7436e9d26a11d28202db9440332ae7e88a34208bd936e8745be288f723`), including the all-source directory; opening those sources or running the replay was not independently verified.
