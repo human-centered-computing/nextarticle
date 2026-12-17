@@ -4,6 +4,7 @@ Reviewed versions are exact, immutable Git commits. These are genuine model resp
 
 | Version | Reviewer | Verdict | Record |
 |---|---|---|---|
+| R18.22 (`036868d`) | Codex | MAJOR REVISION REQUIRED | [Provider response with bilingual form section](036868d/Codex.md) |
 | R18.21 (`928ebea`) | Codex | MAJOR REVISION REQUIRED | [Provider response](928ebea/Codex.md) |
 | R18.21 (`928ebea`) | Codex (formal addendum) | FORM REPORT | [Provider response](928ebea/Codex-Form.md) |
 | R18.21 (`928ebea`) | Gemini | MAJOR REVISION REQUIRED | [Editorial summary of provider response](928ebea/Gemini.md) |
