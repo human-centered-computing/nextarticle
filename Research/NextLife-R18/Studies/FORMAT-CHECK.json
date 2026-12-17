@@ -1,0 +1,165 @@
+{
+  "scope": "Offline render, structural navigation and first NextTeach keyboard disclosure; not external availability or accessibility certification",
+  "checks": [
+    {
+      "file": "academic-workflow.en.html",
+      "width": 390,
+      "lang": "en",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 0
+    },
+    {
+      "file": "academic-workflow.en.html",
+      "width": 1440,
+      "lang": "en",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 0
+    },
+    {
+      "file": "academic-workflow.tr.html",
+      "width": 390,
+      "lang": "tr",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 0
+    },
+    {
+      "file": "academic-workflow.tr.html",
+      "width": 1440,
+      "lang": "tr",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 0
+    },
+    {
+      "file": "article-as-learning.en.html",
+      "width": 390,
+      "lang": "en",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 3
+    },
+    {
+      "file": "article-as-learning.en.html",
+      "width": 1440,
+      "lang": "en",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 3
+    },
+    {
+      "file": "article-as-learning.tr.html",
+      "width": 390,
+      "lang": "tr",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 3
+    },
+    {
+      "file": "article-as-learning.tr.html",
+      "width": 1440,
+      "lang": "tr",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 3
+    },
+    {
+      "file": "design-evidence.en.html",
+      "width": 390,
+      "lang": "en",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 0
+    },
+    {
+      "file": "design-evidence.en.html",
+      "width": 1440,
+      "lang": "en",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 0
+    },
+    {
+      "file": "design-evidence.tr.html",
+      "width": 390,
+      "lang": "tr",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 0
+    },
+    {
+      "file": "design-evidence.tr.html",
+      "width": 1440,
+      "lang": "tr",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 0
+    },
+    {
+      "file": "index.en.html",
+      "width": 390,
+      "lang": "en",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 0
+    },
+    {
+      "file": "index.en.html",
+      "width": 1440,
+      "lang": "en",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 0
+    },
+    {
+      "file": "index.tr.html",
+      "width": 390,
+      "lang": "tr",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 0
+    },
+    {
+      "file": "index.tr.html",
+      "width": 1440,
+      "lang": "tr",
+      "h1": 1,
+      "duplicateIds": [],
+      "brokenFragments": [],
+      "overflow": 0,
+      "details": 0
+    }
+  ]
+}
