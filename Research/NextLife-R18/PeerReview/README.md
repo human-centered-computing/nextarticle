@@ -25,8 +25,12 @@ Reviewed versions are exact, immutable Git commits. These are genuine model resp
 
 | R18.7 (`fa85268`) | Gemini | MAJOR REVISION REQUIRED | [Editorial summary](fa85268/Gemini.md) |
 
+| R18.7 (`fa85268`) | ChatGPT | MINOR REVISION REQUIRED | [Provider response](fa85268/ChatGPT.md) |
+
 ## Incoming reviewer packet
 
 The next review packet is for `fa85268c0c5b2ea81e33f359366ff3dd8e0373d6`. It contains the English article text, author response, original-design comparator, candidate replay results, trace register, second source reconstruction, analytical provenance, and a link to the [living NextAgora discussion index](https://github.com/human-centered-computing/nextagora/tree/main/NA-00000000001) alongside frozen citations. Packet SHA-256: `7d13c34714dfe1faad74b6aa344af4a14b39f6f431805792052c9f04c71032f4`. The candidate and archive were merged to main as part of PR #15 before the sixth review was assigned. Individual transport and reply confirmation are recorded as they become available. The living index is supplemental; trace citations remain pinned.
 
 Submission record for R18.7: Codex confirmed completed review; Gemini confirmed receipt of all segments and completed its review. Both reports explicitly say external links were not checked, although the living index was included.
+
+ChatGPT confirmed the complete R18.7 packet and returned minor revision; its report does not claim independent external verification.
