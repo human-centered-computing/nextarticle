@@ -1,0 +1,199 @@
+{
+  "checked_at_utc": "2026-12-17T18:21:21.711498+00:00",
+  "scope": "Static HTML format check using desktop Chrome viewport emulation; no WCAG conformance or physical mobile or journal-template certification. In-page anchors checked, not every external URL; a separate literature verification was recorded.",
+  "files": {
+    "index.en.html": "c2a653e5278cb5eded60b2fe2c03532c5b79cda5f2cbc03b24d6817dabb748e4",
+    "index.tr.html": "4ac3b3a1bfe55fe0532146fb2030fe9ec4a7c26c4fa28dd7bf8438271321c456"
+  },
+  "browser": "Desktop Chrome 159.0.8154.107, headless Playwright 1.58.2",
+  "a4_print_page_counts": {
+    "tr": 25,
+    "en": 26
+  },
+  "checks": [
+    {
+      "lang": "en",
+      "width": 390,
+      "language": "en",
+      "title": "Human-Centered Transformation in Software Development in the AI Era: Designing the Future from Problem to Solution with ChatGPT, Gemini, Claude, and Codex",
+      "pageOverflow": 0,
+      "h1": 1,
+      "headingJumps": [],
+      "duplicateIds": [],
+      "broken": [],
+      "tables": [
+        {
+          "caption": "Table 1. Design-owner requirements used to interpret the artifact.",
+          "head": 7
+        },
+        {
+          "caption": "Table 2. Table 1. Versioned direction → responsible module or design boundary → check or open claim.",
+          "head": 6
+        },
+        {
+          "caption": "Table 3. Table 2. Contributions and evidence limits for the retained in-place refinements.",
+          "head": 7
+        },
+        {
+          "caption": "Table 4. Reconciled source, specificity, selection, authority, test, and inference.",
+          "head": 10
+        },
+        {
+          "caption": "Table 5. Crosswalk from the original labels to the reconstructed predicates, at both 390 and 1440 CSS pixels.",
+          "head": 9
+        },
+        {
+          "caption": "Table 6. Table 3. Proposed disconfirmation checks (not conducted).",
+          "head": 6
+        },
+        {
+          "caption": "Table 7. Coverage and version boundary.",
+          "head": 5
+        }
+      ],
+      "figures": [
+        "Figure 1. Proposed cycle for human benefit. Learning and unresolved needs return to the next design round; the complete loop was not evaluated."
+      ],
+      "nav": 10,
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "language": "en",
+      "title": "Human-Centered Transformation in Software Development in the AI Era: Designing the Future from Problem to Solution with ChatGPT, Gemini, Claude, and Codex",
+      "pageOverflow": 0,
+      "h1": 1,
+      "headingJumps": [],
+      "duplicateIds": [],
+      "broken": [],
+      "tables": [
+        {
+          "caption": "Table 1. Design-owner requirements used to interpret the artifact.",
+          "head": 7
+        },
+        {
+          "caption": "Table 2. Table 1. Versioned direction → responsible module or design boundary → check or open claim.",
+          "head": 6
+        },
+        {
+          "caption": "Table 3. Table 2. Contributions and evidence limits for the retained in-place refinements.",
+          "head": 7
+        },
+        {
+          "caption": "Table 4. Reconciled source, specificity, selection, authority, test, and inference.",
+          "head": 10
+        },
+        {
+          "caption": "Table 5. Crosswalk from the original labels to the reconstructed predicates, at both 390 and 1440 CSS pixels.",
+          "head": 9
+        },
+        {
+          "caption": "Table 6. Table 3. Proposed disconfirmation checks (not conducted).",
+          "head": 6
+        },
+        {
+          "caption": "Table 7. Coverage and version boundary.",
+          "head": 5
+        }
+      ],
+      "figures": [
+        "Figure 1. Proposed cycle for human benefit. Learning and unresolved needs return to the next design round; the complete loop was not evaluated."
+      ],
+      "nav": 10,
+      "errors": []
+    },
+    {
+      "lang": "tr",
+      "width": 390,
+      "language": "tr",
+      "title": "Yapay Zekâ Çağında Yazılım Geliştirme Alanında İnsan Merkezli Dönüşüm: ChatGPT, Gemini, Claude ve Codex ile Sorundan Çözüme Geleceğin Tasarımı",
+      "pageOverflow": 0,
+      "h1": 1,
+      "headingJumps": [],
+      "duplicateIds": [],
+      "broken": [],
+      "tables": [
+        {
+          "caption": "Tablo 1. Tasarım ürününü yorumlamak için kullanılan tasarım sahibi gereksinimleri.",
+          "head": 7
+        },
+        {
+          "caption": "Tablo 2. Tablo 1. Sürümü kayıtlı karar → sorumlu modül veya tasarım sınırı → kontrol veya açık iddia.",
+          "head": 6
+        },
+        {
+          "caption": "Tablo 3. Tablo 2. Karşılaştırmaya alınan iyileştirmeler ve bunlara ilişkin kanıtların sınırları.",
+          "head": 7
+        },
+        {
+          "caption": "Tablo 4. Kaynağın, ayrıntının, seçimin, yetkinin, testin ve çıkarımın ortak kaydı.",
+          "head": 10
+        },
+        {
+          "caption": "Tablo 5. İlk kayıt adları ile 390 ve 1440 CSS pikselde uygulanan yeni doğrulama koşullarının eşleştirilmesi.",
+          "head": 9
+        },
+        {
+          "caption": "Tablo 6. Tablo 3. İyileştirme önermelerini yanlışlayabilecek, henüz uygulanmamış kontroller.",
+          "head": 6
+        },
+        {
+          "caption": "Tablo 7. Kapsam ve sürüm sınırı.",
+          "head": 5
+        }
+      ],
+      "figures": [
+        "Şekil 1. Önerilen insan faydası döngüsü. Öğrenilenler ve açık kalan ihtiyaçlar yeni tasarım turuna döner; döngünün tamamı değerlendirilmemiştir."
+      ],
+      "nav": 10,
+      "errors": []
+    },
+    {
+      "lang": "tr",
+      "width": 1440,
+      "language": "tr",
+      "title": "Yapay Zekâ Çağında Yazılım Geliştirme Alanında İnsan Merkezli Dönüşüm: ChatGPT, Gemini, Claude ve Codex ile Sorundan Çözüme Geleceğin Tasarımı",
+      "pageOverflow": 0,
+      "h1": 1,
+      "headingJumps": [],
+      "duplicateIds": [],
+      "broken": [],
+      "tables": [
+        {
+          "caption": "Tablo 1. Tasarım ürününü yorumlamak için kullanılan tasarım sahibi gereksinimleri.",
+          "head": 7
+        },
+        {
+          "caption": "Tablo 2. Tablo 1. Sürümü kayıtlı karar → sorumlu modül veya tasarım sınırı → kontrol veya açık iddia.",
+          "head": 6
+        },
+        {
+          "caption": "Tablo 3. Tablo 2. Karşılaştırmaya alınan iyileştirmeler ve bunlara ilişkin kanıtların sınırları.",
+          "head": 7
+        },
+        {
+          "caption": "Tablo 4. Kaynağın, ayrıntının, seçimin, yetkinin, testin ve çıkarımın ortak kaydı.",
+          "head": 10
+        },
+        {
+          "caption": "Tablo 5. İlk kayıt adları ile 390 ve 1440 CSS pikselde uygulanan yeni doğrulama koşullarının eşleştirilmesi.",
+          "head": 9
+        },
+        {
+          "caption": "Tablo 6. Tablo 3. İyileştirme önermelerini yanlışlayabilecek, henüz uygulanmamış kontroller.",
+          "head": 6
+        },
+        {
+          "caption": "Tablo 7. Kapsam ve sürüm sınırı.",
+          "head": 5
+        }
+      ],
+      "figures": [
+        "Şekil 1. Önerilen insan faydası döngüsü. Öğrenilenler ve açık kalan ihtiyaçlar yeni tasarım turuna döner; döngünün tamamı değerlendirilmemiştir."
+      ],
+      "nav": 10,
+      "errors": []
+    }
+  ]
+}
