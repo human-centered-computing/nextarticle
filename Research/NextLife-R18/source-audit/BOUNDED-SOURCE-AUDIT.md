@@ -37,3 +37,7 @@ Locators resolve against the pinned paths in the inventory. A = exact antecedent
 
 
 Re-run from an empty directory: `python3 /path/to/source-audit/bounded-source-audit.py /path/to/source-audit/bounded-source-connector-payload.json`. The script uses the bundled, hashed browser fixtures under the adjacent `reproduction/` directory and emits the inventory and uncompressed hit index. The owner-associated rerun over the relocated copy was byte-identical to the archived inventory and hit index.
+
+### Follow-up connection of cited sources to file accounting
+
+The earlier disposition column enumerated recorded links in the focused adjudication table, not every source discussed in the article. We separately rechecked R17 EVIDENCE.md lines 8–17 and the R18 human proposal lines 5–9 against identical frozen bytes and label both in the follow-up column. The former is a synthesis of attributed model contributions and assigned module responsibilities (not individual raw responses); the latter is a human design instruction (not field adoption). This follow-up is new contextual checking, not retrospective documentation of an earlier full-file semantic read.

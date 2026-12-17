@@ -1,0 +1,48 @@
+{
+  "evidence": "E12",
+  "origin_version": "R18.18",
+  "origin_candidate": "8db5e5f4fec3fbeef33ab004fe165389f9315ccb",
+  "pins": {
+    "baseline": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+    "variants": "2942f3b61e7e34404bc52242122ab35ede678820"
+  },
+  "predicate_inventory": [
+    {
+      "id": "SV01",
+      "label": "simple-to-detailed preserves synthetic case, revision and displayed role/appeal",
+      "operationalization": "Same synthetic scenario identifier and revision stamp, plus the four explicitly labeled displayed fields, agree after toggling Simple/Detailed.",
+      "passed_instances": 10
+    },
+    {
+      "id": "SV02",
+      "label": "selected synthetic case and displayed fields persist after reload",
+      "operationalization": "After choosing a different fictional case, the selected ID, displayed revision and four named fields agree before and after reload.",
+      "passed_instances": 10
+    },
+    {
+      "id": "SV03",
+      "label": "denied demo condition shows no-transfer preview text",
+      "operationalization": "Interactive mock denied state exposes the expected no-transfer message. Does not contact or verify an actual authorization service.",
+      "passed_instances": 10
+    }
+  ],
+  "superseded_selector_run": {
+    "pass_labels": 20,
+    "fail_labels": 10,
+    "inferential_use": "none; no result from initial harness run included in the reported symmetric comparison"
+  },
+  "accepted_run": {
+    "passes": 30,
+    "failures": 0,
+    "not_run": 0,
+    "time": "2026-12-17T18:26:00.781Z"
+  },
+  "inputs_and_outputs_sha256": {
+    "reproduction/fixture-manifest.json": "d277fb6935907bd476d1e95faacdd6835052ded8422abde5e825ce2f559aace2",
+    "reproduction/baseline/fixture-manifest.json": "c09bae10725d9b60419a5187679f918411b6597465a3fc639fe36b1a3296240a",
+    "reproduction/symmetric-preview.cjs": "d5d83d63038e6f38dbee84962b0868667910824a72b6715a1a1f75651584c2b9",
+    "reproduction/symmetric-preview-results.json": "2b59bc5176e8d7b30bdb64c30a550340ea2b8e79b4a287a184bf5f8b2e978053",
+    "reproduction/symmetric-preview-initial-selector-failure.json": "04737e1013920b5c659ca04e5153616662ec602fff60c315c4c8f1e4732d1933"
+  },
+  "scope": "Independent browser contexts, not independent human authors or production systems. No human result, service authorization, assistive-technology behavior, or comparative effectiveness is measured."
+}
