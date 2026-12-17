@@ -34,6 +34,8 @@ Reviewed versions are exact, immutable Git commits. These are genuine model resp
 
 | R18.9 (`dba22bc`) | Codex | MAJOR REVISION REQUIRED | [Provider response](dba22bc/Codex.md) |
 
+| R18.9 (`dba22bc`) | Gemini | MAJOR REVISION REQUIRED | [Editorial summary](dba22bc/Gemini.md) |
+
 ## Incoming reviewer packet
 
 The next review packet is for `fa85268c0c5b2ea81e33f359366ff3dd8e0373d6`. It contains the English article text, author response, original-design comparator, candidate replay results, trace register, second source reconstruction, analytical provenance, and a link to the [living NextAgora discussion index](https://github.com/human-centered-computing/nextagora/tree/main/NA-00000000001) alongside frozen citations. Packet SHA-256: `7d13c34714dfe1faad74b6aa344af4a14b39f6f431805792052c9f04c71032f4`. The candidate and archive were merged to main as part of PR #15 before the sixth review was assigned. Individual transport and reply confirmation are recorded as they become available. The living index is supplemental; trace citations remain pinned.
@@ -47,3 +49,5 @@ R18.8 receipt: candidate `8d27d83d8ea9c66da091edce35ff28176be56e9b`; full packet
 ChatGPT reported directly opening the living index and README and inspecting the frozen reproduction directory, harness and original replay report. It did not execute the harness or verify the entire Turkish manuscript or all fixture hashes. This is its R18.8 report, not a decision on R18.9.
 
 R18.9 packet: `dba22bc1a93786ab106d6b0b3d3d00966fc9acb6`, SHA-256 `5c0245214106fd990253066d871c754955ce7c96f10481694bdee484f6cfd4f6`; Codex confirmed reading the paper, response and supplied evidence. It explicitly did not open the linked external sources.
+
+Gemini completed all six segments of R18.9. It did not open the living index, pinned external links, demos, Turkish material, or citation metadata.
