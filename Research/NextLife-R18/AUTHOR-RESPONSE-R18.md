@@ -38,3 +38,10 @@ Neither response independently inspected the external links. No human coding or 
 Codex and Gemini returned major revision on dba22bc. A technical appendix now distinguishes supplied, positively cited and currently retrievable evidence; supplies a forward, bounded corpus and trace-search protocol; and leaves missing retrievals visible. A machine-readable predicate inventory connects historical labels to exact retrospective checks, unlogged conditions and nine verified artifact digests. The manuscript states the selection rule for variants and does not say they were selected because they demonstrably improved human outcomes. Method framing is sharpened with the published Runeson and Höst case study guidance. The reported trace procedures are prospective documentation of how to challenge the result, not a preregistered search or reconstructing missing author history.
 
 The exact earlier reports were archived individually. No field, human second-coder or screen-reader study is claimed.
+
+
+## After the ninth reviewer round
+
+Codex and Gemini returned major revision for b66f6c4. The main request was to execute the source search and show exactly what inference the evidence does and does not support. The author-associated review now documents full-byte verification and term search of 69 files, one retrieval gap and contrasting source passages. A separate rerun of the repository copy reproduced the inventory and compressed-ready hit data byte-for-byte. The manuscript states example inferences the records do not establish and uses Wohlin and Rainer to distinguish this audit from a natural-setting empirical study. Legacy artifact generation scope is preserved while present applicability is stated.
+
+No additional user study, operational check, formal peer review or accessibility evaluation is implied. The latest article claims still require real human author approval before a release.
