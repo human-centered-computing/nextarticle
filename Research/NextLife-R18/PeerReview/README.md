@@ -5,6 +5,7 @@ Reviewed versions are exact, immutable Git commits. These are genuine model resp
 | Version | Reviewer | Verdict | Record |
 |---|---|---|---|
 | R18.23 (`39dda5a`) | Codex | MAJOR REVISION REQUIRED | [Provider response with bilingual form section](39dda5a/Codex.md) |
+| R18.23 (`39dda5a`) | Gemini | MAJOR REVISION REQUIRED; form MINOR (conditional) | [Editorial summary of provider response](39dda5a/Gemini.md) |
 | R18.22 (`036868d`) | Codex | MAJOR REVISION REQUIRED | [Provider response with bilingual form section](036868d/Codex.md) |
 | R18.22 (`036868d`) | Gemini | MAJOR REVISION REQUIRED; form MINOR | [Editorial summary of provider response](036868d/Gemini.md) |
 | R18.22 (`036868d`) | ChatGPT | MAJOR REVISION REQUIRED | [Provider response with form assessment](036868d/ChatGPT.md) |
