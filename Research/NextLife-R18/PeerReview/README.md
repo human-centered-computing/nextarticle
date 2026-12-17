@@ -25,6 +25,7 @@ Reviewed versions are exact, immutable Git commits. These are genuine model resp
 | R18.14 (`1f67c47`) | Codex | MAJOR REVISION REQUIRED | [Provider response](1f67c47/Codex.md) |
 | R18.14 (`1f67c47`) | ChatGPT | MINOR REVISION REQUIRED | [Provider response](1f67c47/ChatGPT.md) |
 | R18.14 (`1f67c47`) | Gemini | MAJOR REVISION REQUIRED | [Recorded provider verdict and findings](1f67c47/Gemini.md) |
+| R18.15 (`4ca1bbb`) | Codex | MAJOR REVISION REQUIRED | [Provider response](4ca1bbb/Codex.md) |
 
 | R18.4 (`b6d3862`) | ChatGPT | MAJOR REVISION REQUIRED | [Verified decision capture](b6d3862/ChatGPT.md) |
 | R18.6 (`af500b7`) | ChatGPT | Verdict withheld | [Provider response](af500b7/ChatGPT.md) |
