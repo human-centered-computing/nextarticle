@@ -1,6 +1,8 @@
 # Technical appendix: source search and retrospective test predicates
 **Case under review:** NextLife Round 18 candidate `dba22bc1a93786ab106d6b0b3d3d00966fc9acb6`. This appendix documents the inspectable records and gives a **new, forward procedure** a reader can apply. It does not retroactively supply time logs, search terms, quotations, exact model inputs, or permissions that were never recorded.
 
+**Applicability.** This appendix originated in the retrospective audit scoped to the earlier dba22bc manuscript and was packaged in b66f6c4. Its file identities, recorded environments and predicates apply to the unchanged replay evidence in this later manuscript. The separately dated, executed search is documented in [the bounded source audit](source-audit/BOUNDED-SOURCE-AUDIT.md). It does not alter the original scope or timestamps.
+
 ## A. What was supplied, what can be inspected, and what remains unknown
 | Activity | Documented input or scope | Positive inspection evidence | Not established |
 | --- | --- | --- | --- |

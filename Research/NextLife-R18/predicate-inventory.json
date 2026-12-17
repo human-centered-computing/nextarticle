@@ -414,5 +414,6 @@
     "audible assistive technology behavior",
     "comparative model quality",
     "historical E6 predicate equivalence"
-  ]
+  ],
+  "applicability": "Predicates were inventoried against the earlier dba22bc artifact evidence and packaged with b66f6c4. They apply here because the referenced executable files and reports are unchanged; the original generation scope and digests are preserved."
 }

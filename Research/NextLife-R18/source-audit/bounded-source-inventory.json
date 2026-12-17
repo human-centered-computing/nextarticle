@@ -1,0 +1,768 @@
+{
+  "terms": [
+    [
+      "queue; waiting; enroll; registr; access; outcome; completion; delivery; proxy; NextResult; NextVoice",
+      "kuyruk; bekle; kayıt; erişim; sonuç; tamamla; teslim; gösterge"
+    ],
+    [
+      "focus; keyboard; restore; connection; status; live region; announcement; aria-live; aria-atomic; hidden; safeguard; approval; appeal",
+      "odak; klavye; geri getir; bağlantı; durum; canlı bölge; duyur; gizle; koru; yetki; onay; itiraz"
+    ],
+    [
+      "search; filter; catalog; purpose; role; summary; findability; NextShield; NextSearch",
+      "ara; filtre; katalog; amaç; rol; özet; bul; bulabilirlik"
+    ],
+    [
+      "simple; detailed; mode; view; same; equivalent; purpose; placement; hero; heading; evidence; recourse",
+      "sade; ayrıntı; görünüm; aynı; değişmez; amaç; yerleşim; başlık; kanıt; itiraz"
+    ]
+  ],
+  "records": [
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0006/README.md",
+      "blob": "28575b8832b6215f6897ea2e2e4e7742a68e561c",
+      "sha256": "a246774fae1fbde2eac99a1c66d0d819e186902396b0ffba979338150e4222ed",
+      "bytes": 3999,
+      "lines": 41,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0006/EVIDENCE.md",
+      "blob": "2173704bf2f45753adcb32451aaaf938e165cbf1",
+      "sha256": "f075374083affd55cef3bcb75345614f5fdbcef459b4708441736ab949fa86a9",
+      "bytes": 3189,
+      "lines": 23,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0006/RESOLVE.md",
+      "blob": "13524bdf41ded785fd73489e3f0f20a714d0c7f7",
+      "sha256": "fbb872b9c2b1cdc2c17c006bd59bf4984a74128ab1f443744fa435af6155d2de",
+      "bytes": 324,
+      "lines": 8,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0006/VIEWS.md",
+      "blob": "c81a503dfd90c08c00be3822314be12ff2166c9d",
+      "sha256": "f3651b68d12a76159f57777828d27d03ad298c522614d6449b2ac32ab81540e4",
+      "bytes": 2348,
+      "lines": 29,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0009/README.md",
+      "blob": "01527df22cf121b7254ce71ba8802060af70f411",
+      "sha256": "d86ac8ede5c840a10c4e4b9d3661d46a2007cc8bd74a9be954217fdcb3d5fcad",
+      "bytes": 3376,
+      "lines": 37,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0009/EVIDENCE.md",
+      "blob": "923f96e04271a05dcf2aa4fcee47481c0ddda11a",
+      "sha256": "d44a8c25f4cded0c45800993a1902018d6279ae7b4ae39f0c7ac50b50c0f166b",
+      "bytes": 2607,
+      "lines": 22,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0009/RESOLVE.md",
+      "blob": "61aea6653d6b448d54fcc9efa4977358cd043783",
+      "sha256": "7572e0fa693cb5398022ef09a8660f879c9ee8cd25dd3a642e3e620e6f72cf8d",
+      "bytes": 340,
+      "lines": 8,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0009/VIEWS.md",
+      "blob": "b8da9b0864e4b4c7c8434b4d55ef5a9d4498dfb6",
+      "sha256": "e9466e1a668a23bf26e47df2dea0ab01f703ae965aabec8c20ade3792060852b",
+      "bytes": 1703,
+      "lines": 21,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0014/README.md",
+      "blob": "004c44c4b6556db94439f2f67b4f13b17b8f99e3",
+      "sha256": "568742c3a065fd656b08a3ac12d5a77e6c7ec4e77bc4a511765a5b46f29e8ff1",
+      "bytes": 4157,
+      "lines": 40,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0014/EVIDENCE.md",
+      "blob": "b0f920a9bc28f703da937eba98889cb042f21562",
+      "sha256": "c491ce6befa3ba1407a75bb468324f672dd52d65d6e1d1a4fda4d6a4ee846ac7",
+      "bytes": 2664,
+      "lines": 20,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0014/RESOLVE.md",
+      "blob": "f01b0a1d0dc67dba26bc415fb1f76134a1c68d5b",
+      "sha256": "c3b5c1dadfa4ddabf5576860e0e615d9b423c43d9e41fbc138e722c88cf180eb",
+      "bytes": 374,
+      "lines": 8,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0014/VIEWS.md",
+      "blob": "ff0563f3b08921bcb0a76a68a36dccfc1a51c3fe",
+      "sha256": "7f25beedd7e1a1c2c2d9f4eb43d0327debedf9280a9f00d4873416cde39fdaf5",
+      "bytes": 2159,
+      "lines": 27,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0017/README.md",
+      "blob": "d02a2f444d0beffaa340903e1a91dd2bc550e617",
+      "sha256": "92da2d92e97b123eaeb46ef9194103c8446798d5b197d60868a6c64a352e5df3",
+      "bytes": 772,
+      "lines": 7,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0017/EVIDENCE.md",
+      "blob": "7128ea3570946662d4b068a04d224a9866c26a3e",
+      "sha256": "5b3cedd0c3a42876988a9d69637fc0cb215ab0e8791f125c4b4254145f76e456",
+      "bytes": 2560,
+      "lines": 17,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0017/RESOLVE.md",
+      "blob": "81ea62e118809593532ecf6cb68d370de8442a1a",
+      "sha256": "8cb5400c5ea32a8df98591ab0b573bc5a790f018f0e6b2a20765d9fda6d68a2a",
+      "bytes": 1359,
+      "lines": 10,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 1,
+      "commit": "22a98989fe5fcda1a94acda5d6a2d737166e08cf",
+      "path": "NA-00000000001/rands/rand-0017/VIEWS.md",
+      "status": "retrieval gap: connector returned no file payload or blob"
+    },
+    {
+      "tier": 2,
+      "commit": "f0834484a2eb8ba91053c9300ccd052579f24e27",
+      "path": "NA-00000000001/protocols/r16-r20/r18/evidence/NEXTLIFE-ALL-MODULES-ANALYSIS.md",
+      "blob": "8e32ff502dca0352d9c3c771e1343be914ca9c0e",
+      "sha256": "f7ea496ce97ff6c5ed4f1fefa7ad0a35325b3a5b37fb5349071e38d5b5eece69",
+      "bytes": 51761,
+      "lines": 609,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 2,
+      "commit": "2e8ffdf16e793b3ca78011f75465ef6461c96188",
+      "path": "NA-00000000001/protocols/r16-r20/r18/evidence/HUMAN-PROPOSAL.md",
+      "blob": "d7c5e96661ebc2436255c49d029f9a090f657605",
+      "sha256": "92adb64276a3b67fd625db5660254c8fc2583c45f23c645ec4e12efa9cca5659",
+      "bytes": 1431,
+      "lines": 9,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 2,
+      "commit": "2e8ffdf16e793b3ca78011f75465ef6461c96188",
+      "path": "NA-00000000001/protocols/r16-r20/r18/evidence/REDESIGN-BRIEF.md",
+      "blob": "99aa684a14b400d2f1dd6cc0db7cb3617d7ba4a8",
+      "sha256": "230b11b4e54f216ae98ece9d78e4cb983cc2064b298e240fe9fb7f1f460b1761",
+      "bytes": 2130,
+      "lines": 16,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/index.html",
+      "blob": "716f5db396b5f4ca8f3606176348a14603b4bf83",
+      "sha256": "3cdb75254b7363ad50263d0dc74f4456b44b6384ce247bc54a032ec42b61f835",
+      "origin": "manifest fixture",
+      "bytes": 5612,
+      "lines": 52,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/workspace.css",
+      "blob": "01c97143116810caabbda1d08bccaf329c54f84d",
+      "sha256": "6e2f7eb0471ddf0258b88f0a80920a7d67b2e955075bbfb0d8179b4ad05dfa5c",
+      "origin": "manifest fixture",
+      "bytes": 10801,
+      "lines": 46,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/trial.css",
+      "blob": "fee97265e0ef1e6286df02c33ef6ed06c58738b6",
+      "sha256": "26d3321bdeb8ae842e8b9fb1c618dd02be9044d73a4c248d8c17c6837d122746",
+      "origin": "manifest fixture",
+      "bytes": 2463,
+      "lines": 23,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/integration-model.js",
+      "blob": "2303b23b33d6482309fc7e322eed83ce03f275f4",
+      "sha256": "5743924249bd0418b65c83bab365cbe9d6c693065e416c93eb983c83e0508ad4",
+      "origin": "manifest fixture",
+      "bytes": 3454,
+      "lines": 52,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/workspace.js",
+      "blob": "ffa463fc1a2cfd35d25211726094a823498e6b55",
+      "sha256": "f2ac422c5c8086818f50c3fd5af777f1142d2c7f9359d7b4d8e35eef331ae616",
+      "origin": "manifest fixture",
+      "bytes": 17960,
+      "lines": 279,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/trial.js",
+      "blob": "d52801ba483aa0a7cb0c7f61ff71d21d28c25364",
+      "sha256": "b5237435a9cd434c41c4ea2e0c18191143ab26e70a6888829aabcda2c740f666",
+      "origin": "manifest fixture",
+      "bytes": 10629,
+      "lines": 117,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/locales/en/catalog.json",
+      "blob": "c96730e790eb1d5ca2c8dcb8c8e49e56aabb3e2e",
+      "sha256": "1d3e7fab3d6ea92260f4996d132f140d7f64948a14dc7e1de9dde69bab86e1c3",
+      "origin": "manifest fixture",
+      "bytes": 69506,
+      "lines": 1991,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/locales/en/module-analysis.json",
+      "blob": "1b3907a2e01f04257895c8068db66614ad3aa848",
+      "sha256": "8c5d4ded7bb44d5616f3de597e40735ddb561fb89c21aa5fa445a71d920919ab",
+      "origin": "manifest fixture",
+      "bytes": 15173,
+      "lines": 264,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/locales/en/module-copy.json",
+      "blob": "eb342b4c5f3178658a311a0e559cd758c6f6ae53",
+      "sha256": "001200e9ab3ea09dd4a418fe96336a0af61a4d90daf7ca5a96c043ae3eb1cb21",
+      "origin": "manifest fixture",
+      "bytes": 9747,
+      "lines": 138,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/human/theme-tokens.css",
+      "blob": "9e07426b7315670b1a9e8e6ad25fcb71867233fb",
+      "sha256": "dbcc504624255e0237432d0fd4d4eba2752a5d7a88b2dfe191b7f1b6fa812663",
+      "origin": "manifest fixture",
+      "bytes": 1040,
+      "lines": 31,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/r18-workspaces/index.html",
+      "blob": "434e389be590252129dd813407136013e910c9d2",
+      "sha256": "7ad13b7835b9dd92826b6efbf45d40bf54e0c5c31a5b63b0ab78fe7eed541632",
+      "origin": "manifest fixture",
+      "bytes": 5763,
+      "lines": 52,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/r18-workspaces/workspace.css",
+      "blob": "01c97143116810caabbda1d08bccaf329c54f84d",
+      "sha256": "6e2f7eb0471ddf0258b88f0a80920a7d67b2e955075bbfb0d8179b4ad05dfa5c",
+      "origin": "manifest fixture",
+      "bytes": 10801,
+      "lines": 46,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/r18-workspaces/trial.css",
+      "blob": "fee97265e0ef1e6286df02c33ef6ed06c58738b6",
+      "sha256": "26d3321bdeb8ae842e8b9fb1c618dd02be9044d73a4c248d8c17c6837d122746",
+      "origin": "manifest fixture",
+      "bytes": 2463,
+      "lines": 23,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/r18-workspaces/integration-model.js",
+      "blob": "2303b23b33d6482309fc7e322eed83ce03f275f4",
+      "sha256": "5743924249bd0418b65c83bab365cbe9d6c693065e416c93eb983c83e0508ad4",
+      "origin": "manifest fixture",
+      "bytes": 3454,
+      "lines": 52,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/r18-workspaces/workspace.js",
+      "blob": "ffa463fc1a2cfd35d25211726094a823498e6b55",
+      "sha256": "f2ac422c5c8086818f50c3fd5af777f1142d2c7f9359d7b4d8e35eef331ae616",
+      "origin": "manifest fixture",
+      "bytes": 17960,
+      "lines": 279,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/r18-workspaces/trial.js",
+      "blob": "91feda42d6dd94d3cf20983fb7b009ad0edb6e5a",
+      "sha256": "eccf19f385fc7955a8d01a65a52214f82fd26296617c3a0a6aca6808b48ab3c1",
+      "origin": "manifest fixture",
+      "bytes": 11109,
+      "lines": 122,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/r18-workspaces/locales/en/catalog.json",
+      "blob": "c96730e790eb1d5ca2c8dcb8c8e49e56aabb3e2e",
+      "sha256": "1d3e7fab3d6ea92260f4996d132f140d7f64948a14dc7e1de9dde69bab86e1c3",
+      "origin": "manifest fixture",
+      "bytes": 69506,
+      "lines": 1991,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/r18-workspaces/locales/en/module-analysis.json",
+      "blob": "1b3907a2e01f04257895c8068db66614ad3aa848",
+      "sha256": "8c5d4ded7bb44d5616f3de597e40735ddb561fb89c21aa5fa445a71d920919ab",
+      "origin": "manifest fixture",
+      "bytes": 15173,
+      "lines": 264,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/r18-workspaces/locales/en/module-copy.json",
+      "blob": "eb342b4c5f3178658a311a0e559cd758c6f6ae53",
+      "sha256": "001200e9ab3ea09dd4a418fe96336a0af61a4d90daf7ca5a96c043ae3eb1cb21",
+      "origin": "manifest fixture",
+      "bytes": 9747,
+      "lines": 138,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/chatgpt/improved/theme-tokens.css",
+      "blob": "9e07426b7315670b1a9e8e6ad25fcb71867233fb",
+      "sha256": "dbcc504624255e0237432d0fd4d4eba2752a5d7a88b2dfe191b7f1b6fa812663",
+      "origin": "manifest fixture",
+      "bytes": 1040,
+      "lines": 31,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/index.html",
+      "blob": "2165b26edb00a8756afceaae9079114493e6b03d",
+      "sha256": "d5ba360aed732df1143b23d2f5161f1783b6d7dc1b9b627e7fa0c4de9cba0e5f",
+      "origin": "manifest fixture",
+      "bytes": 5763,
+      "lines": 52,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/workspace.css",
+      "blob": "01c97143116810caabbda1d08bccaf329c54f84d",
+      "sha256": "6e2f7eb0471ddf0258b88f0a80920a7d67b2e955075bbfb0d8179b4ad05dfa5c",
+      "origin": "manifest fixture",
+      "bytes": 10801,
+      "lines": 46,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/trial.css",
+      "blob": "fee97265e0ef1e6286df02c33ef6ed06c58738b6",
+      "sha256": "26d3321bdeb8ae842e8b9fb1c618dd02be9044d73a4c248d8c17c6837d122746",
+      "origin": "manifest fixture",
+      "bytes": 2463,
+      "lines": 23,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/integration-model.js",
+      "blob": "2303b23b33d6482309fc7e322eed83ce03f275f4",
+      "sha256": "5743924249bd0418b65c83bab365cbe9d6c693065e416c93eb983c83e0508ad4",
+      "origin": "manifest fixture",
+      "bytes": 3454,
+      "lines": 52,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/workspace.js",
+      "blob": "bb4017f60006278ca6fa4d018cfa0c30495326fd",
+      "sha256": "d1d005cdbf11330fd3664f4d1b915a253dcf30c790c49eaa596ced126b780096",
+      "origin": "manifest fixture",
+      "bytes": 18018,
+      "lines": 279,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/trial.js",
+      "blob": "d52801ba483aa0a7cb0c7f61ff71d21d28c25364",
+      "sha256": "b5237435a9cd434c41c4ea2e0c18191143ab26e70a6888829aabcda2c740f666",
+      "origin": "manifest fixture",
+      "bytes": 10629,
+      "lines": 117,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/locales/en/catalog.json",
+      "blob": "c96730e790eb1d5ca2c8dcb8c8e49e56aabb3e2e",
+      "sha256": "1d3e7fab3d6ea92260f4996d132f140d7f64948a14dc7e1de9dde69bab86e1c3",
+      "origin": "manifest fixture",
+      "bytes": 69506,
+      "lines": 1991,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/locales/en/module-analysis.json",
+      "blob": "1b3907a2e01f04257895c8068db66614ad3aa848",
+      "sha256": "8c5d4ded7bb44d5616f3de597e40735ddb561fb89c21aa5fa445a71d920919ab",
+      "origin": "manifest fixture",
+      "bytes": 15173,
+      "lines": 264,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/locales/en/module-copy.json",
+      "blob": "eb342b4c5f3178658a311a0e559cd758c6f6ae53",
+      "sha256": "001200e9ab3ea09dd4a418fe96336a0af61a4d90daf7ca5a96c043ae3eb1cb21",
+      "origin": "manifest fixture",
+      "bytes": 9747,
+      "lines": 138,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/theme-tokens.css",
+      "blob": "9e07426b7315670b1a9e8e6ad25fcb71867233fb",
+      "sha256": "dbcc504624255e0237432d0fd4d4eba2752a5d7a88b2dfe191b7f1b6fa812663",
+      "origin": "manifest fixture",
+      "bytes": 1040,
+      "lines": 31,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/gemini/improved/r18-workspaces/index.html",
+      "blob": "716f5db396b5f4ca8f3606176348a14603b4bf83",
+      "sha256": "3cdb75254b7363ad50263d0dc74f4456b44b6384ce247bc54a032ec42b61f835",
+      "origin": "manifest fixture",
+      "bytes": 5612,
+      "lines": 52,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/gemini/improved/r18-workspaces/workspace.css",
+      "blob": "55a5180d0f7d4de39fc7cb203fbbee1e916eec20",
+      "sha256": "bb58524a790d747bc4acce741c1c3c2147efc75e6a5d0253df80a9415d6e7d90",
+      "origin": "manifest fixture",
+      "bytes": 10917,
+      "lines": 49,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/gemini/improved/r18-workspaces/trial.css",
+      "blob": "fee97265e0ef1e6286df02c33ef6ed06c58738b6",
+      "sha256": "26d3321bdeb8ae842e8b9fb1c618dd02be9044d73a4c248d8c17c6837d122746",
+      "origin": "manifest fixture",
+      "bytes": 2463,
+      "lines": 23,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/gemini/improved/r18-workspaces/integration-model.js",
+      "blob": "2303b23b33d6482309fc7e322eed83ce03f275f4",
+      "sha256": "5743924249bd0418b65c83bab365cbe9d6c693065e416c93eb983c83e0508ad4",
+      "origin": "manifest fixture",
+      "bytes": 3454,
+      "lines": 52,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/gemini/improved/r18-workspaces/workspace.js",
+      "blob": "d0c33c705bd202a5309a6b27a818efd6b04de789",
+      "sha256": "d425f35567e5c60983177406d4c54c73337466f636195dff256ddb53653bc3d7",
+      "origin": "manifest fixture",
+      "bytes": 17943,
+      "lines": 279,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/gemini/improved/r18-workspaces/trial.js",
+      "blob": "d52801ba483aa0a7cb0c7f61ff71d21d28c25364",
+      "sha256": "b5237435a9cd434c41c4ea2e0c18191143ab26e70a6888829aabcda2c740f666",
+      "origin": "manifest fixture",
+      "bytes": 10629,
+      "lines": 117,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/gemini/improved/r18-workspaces/locales/en/catalog.json",
+      "blob": "c96730e790eb1d5ca2c8dcb8c8e49e56aabb3e2e",
+      "sha256": "1d3e7fab3d6ea92260f4996d132f140d7f64948a14dc7e1de9dde69bab86e1c3",
+      "origin": "manifest fixture",
+      "bytes": 69506,
+      "lines": 1991,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/gemini/improved/r18-workspaces/locales/en/module-analysis.json",
+      "blob": "1b3907a2e01f04257895c8068db66614ad3aa848",
+      "sha256": "8c5d4ded7bb44d5616f3de597e40735ddb561fb89c21aa5fa445a71d920919ab",
+      "origin": "manifest fixture",
+      "bytes": 15173,
+      "lines": 264,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/gemini/improved/r18-workspaces/locales/en/module-copy.json",
+      "blob": "eb342b4c5f3178658a311a0e559cd758c6f6ae53",
+      "sha256": "001200e9ab3ea09dd4a418fe96336a0af61a4d90daf7ca5a96c043ae3eb1cb21",
+      "origin": "manifest fixture",
+      "bytes": 9747,
+      "lines": 138,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/gemini/improved/theme-tokens.css",
+      "blob": "9e07426b7315670b1a9e8e6ad25fcb71867233fb",
+      "sha256": "dbcc504624255e0237432d0fd4d4eba2752a5d7a88b2dfe191b7f1b6fa812663",
+      "origin": "manifest fixture",
+      "bytes": 1040,
+      "lines": 31,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/index.html",
+      "blob": "716f5db396b5f4ca8f3606176348a14603b4bf83",
+      "sha256": "3cdb75254b7363ad50263d0dc74f4456b44b6384ce247bc54a032ec42b61f835",
+      "origin": "manifest fixture",
+      "bytes": 5612,
+      "lines": 52,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/workspace.css",
+      "blob": "01c97143116810caabbda1d08bccaf329c54f84d",
+      "sha256": "6e2f7eb0471ddf0258b88f0a80920a7d67b2e955075bbfb0d8179b4ad05dfa5c",
+      "origin": "manifest fixture",
+      "bytes": 10801,
+      "lines": 46,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/trial.css",
+      "blob": "fee97265e0ef1e6286df02c33ef6ed06c58738b6",
+      "sha256": "26d3321bdeb8ae842e8b9fb1c618dd02be9044d73a4c248d8c17c6837d122746",
+      "origin": "manifest fixture",
+      "bytes": 2463,
+      "lines": 23,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/integration-model.js",
+      "blob": "2303b23b33d6482309fc7e322eed83ce03f275f4",
+      "sha256": "5743924249bd0418b65c83bab365cbe9d6c693065e416c93eb983c83e0508ad4",
+      "origin": "manifest fixture",
+      "bytes": 3454,
+      "lines": 52,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/workspace.js",
+      "blob": "922f3178ae6ce41c11994d91ffe30a9e661243dd",
+      "sha256": "4ed82f54f3513a37dcbe9d4b2f3c6bd27c6711b0bd3ceab814c739ffae68ccad",
+      "origin": "manifest fixture",
+      "bytes": 18226,
+      "lines": 280,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/trial.js",
+      "blob": "d52801ba483aa0a7cb0c7f61ff71d21d28c25364",
+      "sha256": "b5237435a9cd434c41c4ea2e0c18191143ab26e70a6888829aabcda2c740f666",
+      "origin": "manifest fixture",
+      "bytes": 10629,
+      "lines": 117,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/locales/en/catalog.json",
+      "blob": "c96730e790eb1d5ca2c8dcb8c8e49e56aabb3e2e",
+      "sha256": "1d3e7fab3d6ea92260f4996d132f140d7f64948a14dc7e1de9dde69bab86e1c3",
+      "origin": "manifest fixture",
+      "bytes": 69506,
+      "lines": 1991,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/locales/en/module-analysis.json",
+      "blob": "1b3907a2e01f04257895c8068db66614ad3aa848",
+      "sha256": "8c5d4ded7bb44d5616f3de597e40735ddb561fb89c21aa5fa445a71d920919ab",
+      "origin": "manifest fixture",
+      "bytes": 15173,
+      "lines": 264,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/locales/en/module-copy.json",
+      "blob": "eb342b4c5f3178658a311a0e559cd758c6f6ae53",
+      "sha256": "001200e9ab3ea09dd4a418fe96336a0af61a4d90daf7ca5a96c043ae3eb1cb21",
+      "origin": "manifest fixture",
+      "bytes": 9747,
+      "lines": 138,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/theme-tokens.css",
+      "blob": "9e07426b7315670b1a9e8e6ad25fcb71867233fb",
+      "sha256": "dbcc504624255e0237432d0fd4d4eba2752a5d7a88b2dfe191b7f1b6fa812663",
+      "origin": "manifest fixture",
+      "bytes": 1040,
+      "lines": 31,
+      "status": "full bytes verified and searched"
+    },
+    {
+      "tier": 3,
+      "commit": "2942f3b61e7e34404bc52242122ab35ede678820",
+      "path": "discussion/NA-00000000001/18/nextlife-module-analysis/refinement-browser-checks.txt",
+      "blob": "6455a77a6d09fd87dff0f704e7b6fbc21da11d7b",
+      "sha256": "1580557b2e02929e494615f28e9bb7a841c12a34fd4278d53949f0f2233ccefb",
+      "bytes": 954,
+      "lines": 24,
+      "status": "full bytes verified and searched"
+    }
+  ]
+}
