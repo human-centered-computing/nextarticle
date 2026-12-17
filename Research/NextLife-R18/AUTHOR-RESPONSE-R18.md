@@ -79,3 +79,7 @@ Candidate: `8db5e5f4fec3fbeef33ab004fe165389f9315ccb`. Adds 30 identical synthet
 ## R18.19 · Distinct evidence and same-evidence comparator
 
 Candidate: `14b67661fdbdc801882f72a94524c720d165f266`. Adds E12, which pins 30 accepted synthetic checks, exact artifact hashes, the three predicate IDs, and the entirely superseded first harness run. Rechecked two source windows against frozen originals and recorded them as follow-up only. Compares the same four traces in two representations using established typed linkage as conceptual grounding, not a controlled tool comparison. Independent human trace validation remains genuinely unperformed and cannot be replaced by another AI review.
+
+## R18.20 · Human oversight, publication as a research process, and in-place learning
+
+Candidate: `92b6cd0fec959ddf5a2b15c26e7840580cfeb4c2`. Explicitly frames the existing work and the process producing this manuscript as distinct research objects and limits the latter claim to a demonstrable artifact and trace. Adds theoretical design propositions for Industry 5.0, human oversight proportional to risk, and NextEducation. A static NextTeach learning path reuses the article text and E12 as its learning environment; four language/viewport keyboard runs passed offline, with no AI service or learner study. Repairs R18.19 Table 3 references and marks compressed comparator, E7–E9 vs E12, and Claude context vs exact-link interpretations. Human validation remains unperformed.

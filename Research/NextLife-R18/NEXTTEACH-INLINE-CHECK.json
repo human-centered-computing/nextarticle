@@ -1,0 +1,41 @@
+{
+  "scope": "Static, offline NextTeach article preview tested with JavaScript disabled; no adaptive teaching or learner outcome study",
+  "results": [
+    {
+      "lang": "en",
+      "width": 390,
+      "sections": 3,
+      "nativeKeyboardDisclosure": true,
+      "evidenceInSameArticle": true,
+      "remoteRequests": 0,
+      "modelServiceCalled": false
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "sections": 3,
+      "nativeKeyboardDisclosure": true,
+      "evidenceInSameArticle": true,
+      "remoteRequests": 0,
+      "modelServiceCalled": false
+    },
+    {
+      "lang": "tr",
+      "width": 390,
+      "sections": 3,
+      "nativeKeyboardDisclosure": true,
+      "evidenceInSameArticle": true,
+      "remoteRequests": 0,
+      "modelServiceCalled": false
+    },
+    {
+      "lang": "tr",
+      "width": 1440,
+      "sections": 3,
+      "nativeKeyboardDisclosure": true,
+      "evidenceInSameArticle": true,
+      "remoteRequests": 0,
+      "modelServiceCalled": false
+    }
+  ]
+}
