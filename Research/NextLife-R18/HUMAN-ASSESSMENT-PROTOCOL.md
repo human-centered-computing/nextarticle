@@ -1,0 +1,9 @@
+# Optional independent human documentary assessment · proposed, not performed
+
+**Purpose.** Challenge the author's treatment of each of four feature changes as an earlier interaction requirement, a broader concern, or a proposal visible only at a later design stage. This exercise is not a usability study, institutional approval or journal peer review. No assessor has been recruited or scored.
+
+**Assessor independence.** The assessor should not have authored the documents or designed the variants. Provide the frozen eligible source inventory, candidate and baseline source snapshots, mock test outputs, and the definitions below. Do not provide the manuscript classifications, adjudication table, reviewer recommendations, or final author-side synthesis before their assessment. Source authorship and variant names in public files cannot be concealed reliably; only the author's interpretations are withheld.
+
+**Output per trace.** Record the observed change without assuming it is desirable. Retrieve potential predecessor passages and note why any rival was excluded. Record (a) substantive semantic support, (b) exact interaction support, (c) when each passage entered the public record, (d) source type, and (e) whether institutional authorization is in scope. Select exact / general only / not located within the inspected boundary, with line and immutable source reference. Search incompleteness is not proof of absence.
+
+**Resolve and publish safely.** Preserve original independent labels and the author's labels separately. Retain disagreements and scope limits rather than averaging four selected rows into a reliability statistic. With the assessor's permission, publish a redacted assessment and any permitted attribution. Do not expose personal data or unreleased communications. A separate participant study would need its own design, ethics and consent as appropriate.
