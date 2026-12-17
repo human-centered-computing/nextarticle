@@ -45,3 +45,8 @@ The exact earlier reports were archived individually. No field, human second-cod
 Codex and Gemini returned major revision for b66f6c4. The main request was to execute the source search and show exactly what inference the evidence does and does not support. The author-associated review now documents full-byte verification and term search of 69 files, one retrieval gap and contrasting source passages. A separate rerun of the repository copy reproduced the inventory and compressed-ready hit data byte-for-byte. The manuscript states example inferences the records do not establish and uses Wohlin and Rainer to distinguish this audit from a natural-setting empirical study. Legacy artifact generation scope is preserved while present applicability is stated.
 
 No additional user study, operational check, formal peer review or accessibility evaluation is implied. The latest article claims still require real human author approval before a release.
+
+
+## R18.12 · Joint deliberation and its deliverable
+
+Candidate: `7ebd8b327ef31642bcf9321e5468741bdef14450`. Murat Delen clarified that NextAgora tested a collaboration process in which the human took part in the discussion, and that this process yielded the NextLife design as a practical benefit. Both languages distinguish a delivered design from unmeasured end-user or comparative effects. The four-record comparison now states what a minimal source–change–check mapping leaves out. The text removes the untested geometric placement claim and adds the verified Amershi et al. CHI source as conceptual precedent, not outcome evidence. Passage-level adjudication and independent human review remain open.
