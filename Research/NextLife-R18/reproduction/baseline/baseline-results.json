@@ -1,0 +1,308 @@
+{
+  "classification": "Retrospective behavioral comparator; separate from the 24 refined-artifact checks",
+  "baselineCommit": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+  "comparisonProtocolScriptSha256": "26598de53545c1ca40b58a1e0db1a7ad7315f7a497f53639e0d700fbd4214cb8",
+  "runAt": "2026-12-17T17:29:13.983Z",
+  "environment": {
+    "node": "v24.16.0",
+    "playwright": "1.58.2",
+    "os": "Darwin",
+    "osRelease": "25.6.0",
+    "arch": "x64",
+    "headless": true,
+    "locale": "en-US",
+    "viewportHeight": 900,
+    "deviceScaleFactor": 1,
+    "browser": "External Chromium-family executable",
+    "browserVersion": "159.0.8154.107"
+  },
+  "counts": {
+    "pass": 0,
+    "fail": 8,
+    "notRun": 0
+  },
+  "results": [
+    {
+      "variantCriterion": "chatgpt",
+      "width": 390,
+      "name": "three separate sample outcomes",
+      "readiness": {
+        "count": 66,
+        "lang": "en",
+        "initiallyOpen": false,
+        "detailedOpens": true
+      },
+      "disposition": "FAIL",
+      "observations": {
+        "pass": false,
+        "samples": [
+          {
+            "flow": "voice",
+            "heading": "Institutional feedback preview · EX-VOICE-01 (Sample data)",
+            "correctId": true,
+            "questions": [],
+            "matchesExpectedQuestion": false
+          },
+          {
+            "flow": "support",
+            "heading": "App support ticket preview · EX-SUPPORT-01 (Sample data)",
+            "correctId": true,
+            "questions": [],
+            "matchesExpectedQuestion": false
+          },
+          {
+            "flow": "project",
+            "heading": "Project proposal preview · EX-PROJECT-01 (Sample data)",
+            "correctId": true,
+            "questions": [],
+            "matchesExpectedQuestion": false
+          }
+        ]
+      },
+      "note": null
+    },
+    {
+      "variantCriterion": "chatgpt",
+      "width": 1440,
+      "name": "three separate sample outcomes",
+      "readiness": {
+        "count": 66,
+        "lang": "en",
+        "initiallyOpen": false,
+        "detailedOpens": true
+      },
+      "disposition": "FAIL",
+      "observations": {
+        "pass": false,
+        "samples": [
+          {
+            "flow": "voice",
+            "heading": "Institutional feedback preview · EX-VOICE-01 (Sample data)",
+            "correctId": true,
+            "questions": [],
+            "matchesExpectedQuestion": false
+          },
+          {
+            "flow": "support",
+            "heading": "App support ticket preview · EX-SUPPORT-01 (Sample data)",
+            "correctId": true,
+            "questions": [],
+            "matchesExpectedQuestion": false
+          },
+          {
+            "flow": "project",
+            "heading": "Project proposal preview · EX-PROJECT-01 (Sample data)",
+            "correctId": true,
+            "questions": [],
+            "matchesExpectedQuestion": false
+          }
+        ]
+      },
+      "note": null
+    },
+    {
+      "variantCriterion": "codex",
+      "width": 390,
+      "name": "summary in both modes",
+      "readiness": {
+        "count": 66,
+        "lang": "en",
+        "initiallyOpen": false,
+        "detailedOpens": true
+      },
+      "disposition": "FAIL",
+      "observations": {
+        "pass": false,
+        "simple": {
+          "hero": null,
+          "footer": "Opens authorized modules in one workspace while work records remain with their respective modules."
+        },
+        "detailed": {
+          "hero": null,
+          "footer": "Opens authorized modules in one workspace while work records remain with their respective modules."
+        }
+      },
+      "note": null
+    },
+    {
+      "variantCriterion": "codex",
+      "width": 1440,
+      "name": "summary in both modes",
+      "readiness": {
+        "count": 66,
+        "lang": "en",
+        "initiallyOpen": false,
+        "detailedOpens": true
+      },
+      "disposition": "FAIL",
+      "observations": {
+        "pass": false,
+        "simple": {
+          "hero": null,
+          "footer": "Opens authorized modules in one workspace while work records remain with their respective modules."
+        },
+        "detailed": {
+          "hero": null,
+          "footer": "Opens authorized modules in one workspace while work records remain with their respective modules."
+        }
+      },
+      "note": null
+    },
+    {
+      "variantCriterion": "gemini",
+      "width": 390,
+      "name": "mounted result and retained focus",
+      "readiness": {
+        "count": 66,
+        "lang": "en",
+        "initiallyOpen": false,
+        "detailedOpens": true
+      },
+      "disposition": "FAIL",
+      "observations": {
+        "pass": false,
+        "ariaLive": "polite",
+        "ariaAtomic": null,
+        "initial": {
+          "text": "",
+          "hidden": true
+        },
+        "after": "Handoff previewed; no real record was sent. EX-0142 / r2 (Sample data)",
+        "sameOutputNode": true,
+        "triggerFocusRetained": true
+      },
+      "note": null
+    },
+    {
+      "variantCriterion": "gemini",
+      "width": 1440,
+      "name": "mounted result and retained focus",
+      "readiness": {
+        "count": 66,
+        "lang": "en",
+        "initiallyOpen": false,
+        "detailedOpens": true
+      },
+      "disposition": "FAIL",
+      "observations": {
+        "pass": false,
+        "ariaLive": "polite",
+        "ariaAtomic": null,
+        "initial": {
+          "text": "",
+          "hidden": true
+        },
+        "after": "Handoff previewed; no real record was sent. EX-0142 / r2 (Sample data)",
+        "sameOutputNode": true,
+        "triggerFocusRetained": true
+      },
+      "note": null
+    },
+    {
+      "variantCriterion": "claude",
+      "width": 390,
+      "name": "search by purpose and reset",
+      "readiness": {
+        "count": 66,
+        "lang": "en",
+        "initiallyOpen": false,
+        "detailedOpens": true
+      },
+      "disposition": "FAIL",
+      "observations": {
+        "pass": false,
+        "phrase": "stops transfers",
+        "containsInSummary": true,
+        "containsInNameOrTitle": false,
+        "filtered": [],
+        "restored": 66,
+        "nameControl": [
+          "NextShield"
+        ]
+      },
+      "note": null
+    },
+    {
+      "variantCriterion": "claude",
+      "width": 1440,
+      "name": "search by purpose and reset",
+      "readiness": {
+        "count": 66,
+        "lang": "en",
+        "initiallyOpen": false,
+        "detailedOpens": true
+      },
+      "disposition": "FAIL",
+      "observations": {
+        "pass": false,
+        "phrase": "stops transfers",
+        "containsInSummary": true,
+        "containsInNameOrTitle": false,
+        "filtered": [],
+        "restored": 66,
+        "nameControl": [
+          "NextShield"
+        ]
+      },
+      "note": null
+    }
+  ],
+  "diagnostics": [
+    {
+      "variantCriterion": "chatgpt",
+      "width": 390,
+      "blocked": [],
+      "errors": [],
+      "httpErrors": []
+    },
+    {
+      "variantCriterion": "chatgpt",
+      "width": 1440,
+      "blocked": [],
+      "errors": [],
+      "httpErrors": []
+    },
+    {
+      "variantCriterion": "codex",
+      "width": 390,
+      "blocked": [],
+      "errors": [],
+      "httpErrors": []
+    },
+    {
+      "variantCriterion": "codex",
+      "width": 1440,
+      "blocked": [],
+      "errors": [],
+      "httpErrors": []
+    },
+    {
+      "variantCriterion": "gemini",
+      "width": 390,
+      "blocked": [],
+      "errors": [],
+      "httpErrors": []
+    },
+    {
+      "variantCriterion": "gemini",
+      "width": 1440,
+      "blocked": [],
+      "errors": [],
+      "httpErrors": []
+    },
+    {
+      "variantCriterion": "claude",
+      "width": 390,
+      "blocked": [],
+      "errors": [],
+      "httpErrors": []
+    },
+    {
+      "variantCriterion": "claude",
+      "width": 1440,
+      "blocked": [],
+      "errors": [],
+      "httpErrors": []
+    }
+  ]
+}
