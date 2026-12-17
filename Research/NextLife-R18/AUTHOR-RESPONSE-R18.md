@@ -71,3 +71,7 @@ Candidate: `18727e2ef871f736aec7ef0d45ac29553e2edc6e`. The design owner’s prin
 ## R18.17 · Human–AI process evidence and article form
 
 Candidate: `0fa0c3d74ad67fdde3fc30ea7705fbc913cc75e7`. Adds a five-stage register with frozen public anchors and a Turkish 27-entry thematic literature map. The matching public module analysis is cited, not private source material. Separates the design deliverable, author-reported benefit and unmeasured end-user effects; separates 18 precursor documents from 51 implementation/test files and one retrieval gap. Introduces two explicit broader questions about human benefit and accountable AI-assisted research. The numbered cycle figure, seven tables, heading order and in-page links were checked in both languages at 390 and 1440 CSS px; A4 prints were generated. No independent human coding, journal-specific format verification, user test or adoption claim is added.
+
+## R18.18 · Symmetric checks, source disposition, and citation crosswalk
+
+Candidate: `8db5e5f4fec3fbeef33ab004fe165389f9315ccb`. Adds 30 identical synthetic UI assertions across baseline and variants plus the initial rejected selector run. Adds file-level accounting of full bytes, literal scan, documented anchor, and unknown full semantic reading for the source inventory. Adds an English literature crosswalk and removes duplicate caption prefixes and FEDS entries. The prospective external human assessment remains unperformed. Reviewer access is retained separately from author-side execution.
