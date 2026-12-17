@@ -1,0 +1,12 @@
+# Same-evidence trace comparison
+
+This is an author-associated worked comparison, not an empirical comparison of tools or readers. Each row uses the same already documented sources, frozen baseline, variant and tests. We apply the general idea of a typed requirement-to-implementation/verification link, not the complete reference models in [Ramesh and Jarke (2001)](https://ieeexplore.ieee.org/abstract/document/895989). Rich traceability systems could encode the additional fields; no claim of unique capability or superiority is made.
+
+| Record | A typed linkage over the same evidence | What the expanded reading keeps visible |
+|---|---|---|
+| TR01, outcome language | R09 concerns about wait versus access and the R18 outcome criterion → explicit outcome prompts → three prompt checks. | Earlier semantic requirement is direct; no earlier instruction supplies those exact three prompts. Seeing the prompts neither proves registration nor shows that all affected people were served. |
+| TR02, connection feedback | R18 focus-restoration criterion → existing empty status output unhidden and atomic → DOM attributes and keyboard focus. | The cited layout focus rule is related, not an exact requirement for connection feedback; the original node and focus already persisted. No audible screen-reader result or adoption authority. |
+| TR03, purpose search | R06 need-first direction and R18 catalog preservation → purpose text and all-token matching → one English phrase plus reset. | The prior sources express motivation, not a catalog matching rule. The single observed query does not isolate token logic or establish findability for people. |
+| TR04, title-area purpose | R09 fixed case contents and R14 consistent safeguards → duplicate existing summary into the title area in both modes → title text remains the same. | A general presentation consistency rule does not specify placement. The footer already contained the same summary. No effect on comprehension or permissions was measured. |
+
+Only TR01 is documented as a direct earlier **semantic** requirement at the audited level; none of the four exact interactions is an earlier specification located in the chosen corpus. This is a provisional author-associated interpretation, not a human-assessor agreement result. See [pinned passage adjudication](R18-next-passage-adjudication.md) and [artifact checks](reproduction/SYMMETRIC-EVIDENCE-MANIFEST.json).
