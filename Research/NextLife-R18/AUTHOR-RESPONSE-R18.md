@@ -55,3 +55,7 @@ Candidate: `7ebd8b327ef31642bcf9321e5468741bdef14450`. Murat Delen clarified tha
 ## R18.13 · Human observation and source selection
 
 Candidate: `2f0d53096c1d1fe95ffb41c4e26122d60ceb8d7f`. The bilingual manuscript separately attributes Murat Delen’s first-person observation: joint work progressed quickly under human decision, checking and contribution, and the dialogue helped him reconsider analysis and design and focus on the problem. This is not a measured time saving, an independently assessed cognitive change, or a representative user outcome. The Method now states how retrieval gaps, competing passages and post-implementation material were treated, with focus and search as worked examples. Added the official ACM SIGSOFT catalogue and removed the duplicate Amershi entry. No fresh replay or human second coding is claimed.
+
+## R18.14 · Expected educational benefit
+
+Candidate: `bc9b2b37c0a285b1afbe8c427c2920bfa356947d`. The paper connects the human observation to human control/correction and complementary human–AI performance research without treating those sources as observations of this case. The prospective NextTeach benefit is efficient deep learning and transfer to the human-centered NextLife method. Added a bilingual transfer exercise for a new case, a proposed assessment, and a verified source on learning techniques. Neither a learner trial nor an effect is claimed.
