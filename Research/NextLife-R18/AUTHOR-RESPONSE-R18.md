@@ -50,3 +50,8 @@ No additional user study, operational check, formal peer review or accessibility
 ## R18.12 · Joint deliberation and its deliverable
 
 Candidate: `7ebd8b327ef31642bcf9321e5468741bdef14450`. Murat Delen clarified that NextAgora tested a collaboration process in which the human took part in the discussion, and that this process yielded the NextLife design as a practical benefit. Both languages distinguish a delivered design from unmeasured end-user or comparative effects. The four-record comparison now states what a minimal source–change–check mapping leaves out. The text removes the untested geometric placement claim and adds the verified Amershi et al. CHI source as conceptual precedent, not outcome evidence. Passage-level adjudication and independent human review remain open.
+
+
+## R18.13 · Human observation and source selection
+
+Candidate: `2f0d53096c1d1fe95ffb41c4e26122d60ceb8d7f`. The bilingual manuscript separately attributes Murat Delen’s first-person observation: joint work progressed quickly under human decision, checking and contribution, and the dialogue helped him reconsider analysis and design and focus on the problem. This is not a measured time saving, an independently assessed cognitive change, or a representative user outcome. The Method now states how retrieval gaps, competing passages and post-implementation material were treated, with focus and search as worked examples. Added the official ACM SIGSOFT catalogue and removed the duplicate Amershi entry. No fresh replay or human second coding is claimed.
