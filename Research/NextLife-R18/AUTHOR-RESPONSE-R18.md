@@ -91,3 +91,7 @@ Candidate: `928ebea4190a60a03555e39712d30fef64ad7c2b`. Adds a dedicated descript
 ### R18.22
 
 The two recorded Git timestamps differ by 5,662 seconds (1 h 34 min 22 s), not 34 min 22 s. Both author and committer fields match at the endpoints; no work-effort, peer-review duration, or causal estimate is inferred. RQ4 now states its purposive inclusion rule and explicitly counts the unresolved fourth episode. The article distinguishes discussion-process evidence, implemented prototype checks, user benefit and eligibility for reuse. Both language editions use aligned section numbering, keywords, and one numbered reference-link style. A formal HTML check is not a test against selected journal requirements or assistive technology.
+
+### R18.23
+
+Assessment of precursor evidence and authorization uses independent fields and an explicit counterexample. Targeted English–Turkish corrections include RQ2, E6/E7, and planned preregistration; no independent bilingual certification is claimed. RQ4 has an explicit discussion answer. RQ5 is a proposed evaluation, not a new empirical result or a claim that GitHub publication validates academic contribution. The learning-to-redesign loop is compared as a design proposition, with error propagation, maintenance demands and confirmation bias recorded as risks.
