@@ -20,3 +20,9 @@ The revised candidate 4cacae8 still received major-revision requests in complete
 - The reproduction bundle contains the archived log, a new executable retrospective replay, 41 hash-verified frozen files, per-instance observations, and the browser/runtime environment. It does not reconstruct a missing historical harness.
 - The source audit records exact line references and leaves pre-patch origins unresolved where they cannot be recovered. The manuscript now demonstrates two consequential differences between a passing test and an approved requirement; it does not rewrite development chronology.
 - The paper expands the prospective evaluation across sites, preserves the fixed title with a scope-limiting subtitle, and does not claim new human data. References are checked against publisher records; the third author of Longo et al. is Steven Umbrello.
+
+## After Codex and Gemini reviewed the baseline comparison
+
+Both returned major revision on fa85268. The revised article now applies a common four-part trace rubric, contrasts what ordinary test-pass rollups would report with what documented provenance supports, and maps historical assertion labels to current procedures. It separates the living NextAgora index from the frozen evidence and treats the reported 15-round label as a navigation discrepancy rather than assuming all discussion versions are identical. A discussion of the prospective article scope and verified references on accountability and human–AI performance were added.
+
+The two reviewers did not independently inspect the external artifacts, the index, or the Turkish article. This author revision does not represent a human second-coder assessment, accessibility-conformance evaluation, operational approval test, completed second application, or verified journal eligibility. No readiness verdict is carried forward to the new manuscript.
