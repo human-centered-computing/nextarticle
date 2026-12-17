@@ -1,0 +1,11 @@
+# Gemini methods assessment · three manuscripts
+
+**Candidate:** [5f070ff2dbcca22b2e7140f79397295aa10f80e9](https://github.com/human-centered-computing/nextarticle/tree/5f070ff2dbcca22b2e7140f79397295aa10f80e9/Research/NextLife-R18/Studies). **Date:** 17 December 2026, Türkiye time. **Record:** editorial summary, not a verbatim transcript. Genuine Gemini review in Google Chrome. All five packet messages were posted and Gemini confirmed reading five of five. The packet was 119,771 bytes, SHA-256 `3f3966dd1193cc77c6f0abf7ae8aa0de2421e6afa32fde3081c1b0176351774d`. Gemini did not independently verify external sources. This assessment is not journal peer review or approval for any of the three papers.
+
+| Manuscript | Recommendation, paraphrased | Main rival explanation or reason to withhold approval | What would permit reconsideration |
+|---|---|---|---|
+| Design evidence | The strongest near-term candidate as a bounded documentary note. No empirical effectiveness verdict. | The six-field record may add documentation without producing better judgments than a conventional typed trace table. | Blind independent coding on fixed sources; use a conventional typed trace with the same evidence as comparator before claiming improvement. |
+| Academic workflow | Hold and rework as a protocol or perspective. | No public evidence of interim steering does not establish that it was absent. Sequence does not identify causation; perceived role clarity was unmeasured. The approach could shift active work to the reviewer rather than remove it. | Compare the same manuscript with ordinary references versus the claim-linked map. Use blinded scoring of unsupported claims caught or missed and measure active review time. |
+| Article as learning | Defer empirical claims. A design or protocol can be considered after an ethics and scoring-rubric check. | Extra cues may increase cognitive burden without improving transfer. Static interactivity is not evidence of adaptive learning efficacy. | Compare text-only, static hints and adaptive hints in three arms. Test unaided transfer both immediately and after a delay of about a week. |
+
+**Across papers:** A shared source corpus is not replication. No paper received a ready-to-publish verdict from Gemini for this candidate.
