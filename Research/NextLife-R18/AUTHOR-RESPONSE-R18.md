@@ -59,3 +59,7 @@ Candidate: `2f0d53096c1d1fe95ffb41c4e26122d60ceb8d7f`. The bilingual manuscript 
 ## R18.14 · Expected educational benefit
 
 Candidate: `1f67c47e902a7acdd8e837bed8b384331e66f800`. The paper connects the human observation to human control/correction and complementary human–AI performance research without treating those sources as observations of this case. The prospective NextTeach benefit is efficient deep learning and transfer to the human-centered NextLife method. Added a bilingual transfer exercise for a new case, a proposed assessment, and a verified source on learning techniques. Neither a learner trial nor an effect is claimed.
+
+## R18.15 · Documentary basis and continuous human development
+
+Candidate: `4ca1bbb326b65a766c0dd6f0cf716b2eddd0a20e`. Added nine verified source passages with rival readings, a component-delta note, separate authorization labels, and a clean author-associated replay manifest. Clarified observed design deliverable versus the owner’s report of human benefit. Added immediate and delayed NextTeach assessment as a proposal, and framed publication as a step between design, learning and sustainable iteration, not a causal or longitudinal finding. Added Wieringa’s verified design-science source. Kept the approved title; independent human coding and prospective usability, accessibility-in-use and field outcomes remain unperformed.

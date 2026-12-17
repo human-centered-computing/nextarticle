@@ -1,0 +1,66 @@
+{
+  "manuscript_under_review": "1f67c47e902a7acdd8e837bed8b384331e66f800",
+  "role": "Author-associated clean-workspace rerun; same host as prior reconstructions, not independent replication, not historical recovery.",
+  "exact_inputs": [
+    {
+      "path": "reproduction/fixture-manifest.json",
+      "sha256": "d277fb6935907bd476d1e95faacdd6835052ded8422abde5e825ce2f559aace2"
+    },
+    {
+      "path": "reproduction/baseline/fixture-manifest.json",
+      "sha256": "c09bae10725d9b60419a5187679f918411b6597465a3fc639fe36b1a3296240a"
+    },
+    {
+      "path": "reproduction/reproduce-r18-initial-state.cjs",
+      "sha256": "08f81bd8783725bd7a581af97914376d3fb9713d40ddb2005ad530892a8da4a8"
+    },
+    {
+      "path": "reproduction/baseline/reproduce-baseline.cjs",
+      "sha256": "78765811163d6095b91ebbe6a1e3caa4d2d0fe2bb9a2fc6d1b4a520a14b7d63b"
+    },
+    {
+      "path": "source-audit/BOUNDED-SOURCE-AUDIT.md",
+      "sha256": "ea5f52f0efeba2b805f166f7da14d2fe34abf18236402eb64f5e016751254035"
+    },
+    {
+      "path": "predicate-inventory.json",
+      "sha256": "eb464163e9e711e308b2a32766331176ede2cfd8d15a92bd1179726ad90beb6b"
+    },
+    {
+      "path": "TECHNICAL-APPENDIX.md",
+      "sha256": "e3b47a54334011e8f26a2bbde43789007e2969136aae2b25ec01f9fa2bbe78a8"
+    }
+  ],
+  "reports_sha256": {
+    "refinements.json": "f8556377ee9732ddd9cc967f1759753f7220695599da34105262496f7513d7ad",
+    "baseline.json": "08491308b8da825135a31f42ff6db74e98ea8b3a8d30d40f2b82c15e738c6f8e"
+  },
+  "install": "Fresh directory; git archive of frozen manuscript revision; npm cache offline Playwright 1.58.2 installed without scripts; host Chrome; fixtures only on loopback.",
+  "refinement_at": "2026-12-17T18:05:59.760Z",
+  "baseline_at": "2026-12-17T18:06:05.001Z",
+  "environment": {
+    "node": "v24.16.0",
+    "playwright": "1.58.2",
+    "os": "Darwin",
+    "osRelease": "25.6.0",
+    "arch": "x64",
+    "headless": true,
+    "locale": "en-US",
+    "viewportHeight": 900,
+    "browser": "External Chromium-family executable",
+    "browserVersion": "159.0.8154.107"
+  },
+  "observations": {
+    "refinement_checks": [
+      24,
+      0,
+      0
+    ],
+    "refinement_split": {
+      "shared": 16,
+      "patch_recognition": 8
+    },
+    "baseline_patch_nonmatches": 8
+  },
+  "interpretation": "No user, performance, assistive technology, deployment or institutional authorization observations."
+}
