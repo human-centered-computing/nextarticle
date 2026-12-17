@@ -22,6 +22,7 @@ Reviewed versions are exact, immutable Git commits. These are genuine model resp
 | R18.12 (`7ebd8b3`) | Codex | MAJOR REVISION REQUIRED | [Provider response](7ebd8b3/Codex.md) |
 | R18.11 (`e06a318`) | ChatGPT | MINOR REVISION REQUIRED | [Provider response](e06a318/ChatGPT.md) |
 | R18.13 (`2f0d530`) | Codex | MAJOR REVISION REQUIRED | [Provider response](2f0d530/Codex.md) |
+| R18.14 (`1f67c47`) | Codex | MAJOR REVISION REQUIRED | [Provider response](1f67c47/Codex.md) |
 
 | R18.4 (`b6d3862`) | ChatGPT | MAJOR REVISION REQUIRED | [Verified decision capture](b6d3862/ChatGPT.md) |
 | R18.6 (`af500b7`) | ChatGPT | Verdict withheld | [Provider response](af500b7/ChatGPT.md) |
@@ -68,3 +69,5 @@ ChatGPT completed R18.9 and reported retrieving the living index, frozen R09/R17
 R18.10 receipt: `b66f6c4a276b4e358a6e9829d6cc33f7069d55fb`, packet SHA-256 `611d404a0c4bbefd8a2ed4f8ea19dce3dd642581f6d13242b521cf20838daa68`. Codex confirmed reading the complete article and supplied evidence but not accessing external links or executing the underlying code.
 
 Gemini confirmed complete R18.10 input and did not independently access the living index or other external evidence. It noted earlier candidate identifiers in inherited appendices; retain original generation provenance and add current applicability.
+
+R18.14: Codex reviewed the complete embedded English packet for `1f67c47e902a7acdd8e837bed8b384331e66f800` (SHA-256 `e56adf6e617e227ba48323a12282e7411f02eb95cb98b68bd00fb8d0f7588576`). It did not independently open external evidence, verify digests, execute the replay, or check the Turkish text.
