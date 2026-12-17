@@ -40,6 +40,8 @@ Reviewed versions are exact, immutable Git commits. These are genuine model resp
 | R18.19 (`14b6766`) | ChatGPT | Verdict withheld | [Provider report](14b6766/ChatGPT.md) |
 | R18.19 (`14b6766`) | Gemini | MAJOR REVISION REQUIRED | [Provider report](14b6766/Gemini.md) |
 | R18.20 (`92b6cd0`) | Codex | MAJOR REVISION REQUIRED | [Provider report](92b6cd0/Codex.md) |
+| R18.20 (`92b6cd0`) | Gemini | MAJOR REVISION REQUIRED | [Provider report](92b6cd0/Gemini.md) |
+| R18.20 (`92b6cd0`) | ChatGPT | MAJOR REVISION REQUIRED | [Provider report](92b6cd0/ChatGPT.md) |
 
 | R18.4 (`b6d3862`) | ChatGPT | MAJOR REVISION REQUIRED | [Verified decision capture](b6d3862/ChatGPT.md) |
 | R18.6 (`af500b7`) | ChatGPT | Verdict withheld | [Provider response](af500b7/ChatGPT.md) |
