@@ -1,0 +1,23 @@
+# AI-assisted pre-submission reviews / Yapay zekâ yayın öncesi değerlendirmeleri
+
+Reviewed versions are exact, immutable Git commits. These are genuine model responses or clearly marked editorial summaries, not actual journal peer review. A missing response is never an approval. Private provider-session addresses and operational details are omitted.
+
+| Sürüm | Hakem | Karar | Kayıt |
+|---|---|---|---|
+| R18.2 (`d4ee97a`) | ChatGPT | MAJOR REVISION REQUIRED | [Editorial summary, not complete transcript](d4ee97a/ChatGPT.md) |
+| R18.2 (`d4ee97a`) | Gemini | MAJOR REVISION REQUIRED | [Editorial summary, not complete transcript](d4ee97a/Gemini.md) |
+| R18.2 (`d4ee97a`) | Claude | MAJOR REVISION REQUIRED | [Provider response, with session locators removed where present](d4ee97a/Claude.md) |
+| R18.2 (`d4ee97a`) | Codex | MAJOR REVISION REQUIRED | [Provider response, with session locators removed where present](d4ee97a/Codex.md) |
+| R18.3 (`4cacae8`) | Gemini | MINOR REVISION REQUIRED | [Editorial summary, not complete transcript](4cacae8/Gemini.md) |
+| R18.3 (`4cacae8`) | Claude | MAJOR REVISION REQUIRED | [Provider response, with session locators removed where present](4cacae8/Claude.md) |
+| R18.3 (`4cacae8`) | Codex | MAJOR REVISION REQUIRED | [Provider response, with session locators removed where present](4cacae8/Codex.md) |
+| R18.4 (`b6d3862`) | Gemini | MAJOR REVISION REQUIRED | [Editorial summary, not complete transcript](b6d3862/Gemini.md) |
+| R18.4 (`b6d3862`) | Codex | MAJOR REVISION REQUIRED | [Provider response, with session locators removed where present](b6d3862/Codex.md) |
+| R18.5 (`4b905e0`) | Gemini | MINOR REVISION REQUIRED | [Editorial summary, not complete transcript](4b905e0/Gemini.md) |
+| R18.5 (`4b905e0`) | Codex | MINOR REVISION REQUIRED | [Provider response, with session locators removed where present](4b905e0/Codex.md) |
+| R18.6 (`af500b7`) | Gemini | MAJOR REVISION REQUIRED | [Editorial summary, not complete transcript](af500b7/Gemini.md) |
+| R18.6 (`af500b7`) | Codex | MINOR REVISION REQUIRED | [Provider response, with session locators removed where present](af500b7/Codex.md) |
+
+## Incoming reviewer packet
+
+The next review packet is for `fa85268c0c5b2ea81e33f359366ff3dd8e0373d6`. It contains the English article text, author response, original-design comparator, candidate replay results, trace register, second source reconstruction, analytical provenance, and a link to the [living NextAgora discussion index](https://github.com/human-centered-computing/nextagora/tree/main/NA-00000000001) alongside frozen citations. Packet SHA-256: `7d13c34714dfe1faad74b6aa344af4a14b39f6f431805792052c9f04c71032f4`. At this entry the packet had not been sent to reviewers; settlement of the GitHub main check was pending.

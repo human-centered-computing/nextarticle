@@ -15,3 +15,5 @@ Her bağlantı değişmez bir Git commit’ine gider. Türkçe ve İngilizce sü
 [Etkileşimli NextTeach dersi (TR)](nextteach.tr.html) · [Interactive NextTeach lesson (EN)](nextteach.en.html) · [Yazarın düzeltme notları](AUTHOR-RESPONSE-R18.md).
 
 Yayın eşiği: Dört gerçek değerlendirme de aynı son metni hazır bulmalı; eski sürüm kararları yeniden kullanılmaz.
+
+[Hakem yanıtları ve gönderim kaydı](ReviewHistory/README.md).
