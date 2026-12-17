@@ -38,6 +38,8 @@ Reviewed versions are exact, immutable Git commits. These are genuine model resp
 
 | R18.9 (`dba22bc`) | ChatGPT | MINOR REVISION REQUIRED | [Provider response](dba22bc/ChatGPT.md) |
 
+| R18.10 (`b66f6c4`) | Codex | MAJOR REVISION REQUIRED | [Provider response](b66f6c4/Codex.md) |
+
 ## Incoming reviewer packet
 
 The next review packet is for `fa85268c0c5b2ea81e33f359366ff3dd8e0373d6`. It contains the English article text, author response, original-design comparator, candidate replay results, trace register, second source reconstruction, analytical provenance, and a link to the [living NextAgora discussion index](https://github.com/human-centered-computing/nextagora/tree/main/NA-00000000001) alongside frozen citations. Packet SHA-256: `7d13c34714dfe1faad74b6aa344af4a14b39f6f431805792052c9f04c71032f4`. The candidate and archive were merged to main as part of PR #15 before the sixth review was assigned. Individual transport and reply confirmation are recorded as they become available. The living index is supplemental; trace citations remain pinned.
@@ -55,3 +57,5 @@ R18.9 packet: `dba22bc1a93786ab106d6b0b3d3d00966fc9acb6`, SHA-256 `5c0245214106f
 Gemini completed all six segments of R18.9. It did not open the living index, pinned external links, demos, Turkish material, or citation metadata.
 
 ChatGPT completed R18.9 and reported retrieving the living index, frozen R09/R17, E6, E7, E8 and selected publisher pages. It did not independently run Playwright or review Turkish. Its verdict is specific to dba22bc.
+
+R18.10 receipt: `b66f6c4a276b4e358a6e9829d6cc33f7069d55fb`, packet SHA-256 `611d404a0c4bbefd8a2ed4f8ea19dce3dd642581f6d13242b521cf20838daa68`. Codex confirmed reading the complete article and supplied evidence but not accessing external links or executing the underlying code.
