@@ -4,6 +4,7 @@ Reviewed versions are exact, immutable Git commits. These are genuine model resp
 
 | Version | Reviewer | Verdict | Record |
 |---|---|---|---|
+| R18.28 (`845d98e`) | Gemini | MAJOR REVISION REQUIRED; form MINOR | [Editorial summary of provider response](845d98e/Gemini.md) |
 | R18.27 (`9964ca2`) | Gemini | MAJOR REVISION REQUIRED; form MINOR | [Editorial summary of provider response](9964ca2/Gemini.md) |
 | R18.27 (`9964ca2`) | Gemini (editorial pre-screen) | MAJOR BEFORE SUBMISSION (documentary); empirical NOT READY | [AI editorial screen, not journal decision](9964ca2/Gemini-Editorial.md) |
 | R18.27 (`9964ca2`) | Codex | MAJOR REVISION REQUIRED | [Provider response with bilingual form assessment](9964ca2/Codex.md) |
