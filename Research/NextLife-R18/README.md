@@ -9,3 +9,5 @@
 Continue revisions here rather than replacing the four original NextAgora contributions. Localhost rollouts, design previews and planned human studies are separate evidence categories.
 
 [Makale sürümleri ve hakem durumları / manuscript versions and review status](VERSIONS.md).
+
+[Three separate bilingual research manuscripts and academic assessments](Studies/README.md).
