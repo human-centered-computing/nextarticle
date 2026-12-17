@@ -1,8 +1,8 @@
 # Same-evidence trace comparison
 
-This is an author-associated worked comparison, not an empirical comparison of tools or readers. Each row uses the same already documented sources, frozen baseline, variant and tests. We apply the general idea of a typed requirement-to-implementation/verification link, not the complete reference models in [Ramesh and Jarke (2001)](https://ieeexplore.ieee.org/abstract/document/895989). Rich traceability systems could encode the additional fields; no claim of unique capability or superiority is made.
+This is an author-associated worked comparison, not an empirical comparison of tools or readers. Each row uses the same already documented sources, frozen baseline, variant and tests. We apply the general idea of a typed requirement-to-implementation/verification link, not the complete reference models in [Ramesh and Jarke (2001)](https://ieeexplore.ieee.org/abstract/document/895989). Conventional typed traceability can also mark links as contextual or unresolved and encode the additional fields; no claim of unique capability or superiority is made.
 
-| Record | A typed linkage over the same evidence | What the expanded reading keeps visible |
+| Record | Deliberately compressed illustrative linkage over the same evidence | What the expanded reading keeps visible |
 |---|---|---|
 | TR01, outcome language | R09 concerns about wait versus access and the R18 outcome criterion → explicit outcome prompts → three prompt checks. | Earlier semantic requirement is direct; no earlier instruction supplies those exact three prompts. Seeing the prompts neither proves registration nor shows that all affected people were served. |
 | TR02, connection feedback | R18 focus-restoration criterion → existing empty status output unhidden and atomic → DOM attributes and keyboard focus. | The cited layout focus rule is related, not an exact requirement for connection feedback; the original node and focus already persisted. No audible screen-reader result or adoption authority. |
