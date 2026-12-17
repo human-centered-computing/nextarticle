@@ -67,3 +67,7 @@ Candidate: `4ca1bbb326b65a766c0dd6f0cf716b2eddd0a20e`. Added nine verified sourc
 ## R18.16 · Human benefit as the purpose of each output
 
 Candidate: `18727e2ef871f736aec7ef0d45ac29553e2edc6e`. The design owner’s principle that no work should be done merely to produce an output now appears explicitly in both languages. Capability, organizational knowledge creation, and double-loop learning are distinct conceptual anchors, not validation of this case. The proposed record makes who benefits, what changes, disconfirming evidence, and the subsequent decision or stopping point inspectable. No human-outcome measurement was added.
+
+## R18.17 · Human–AI process evidence and article form
+
+Candidate: `0fa0c3d74ad67fdde3fc30ea7705fbc913cc75e7`. Adds a five-stage register with frozen public anchors and a Turkish 27-entry thematic literature map. The matching public module analysis is cited, not private source material. Separates the design deliverable, author-reported benefit and unmeasured end-user effects; separates 18 precursor documents from 51 implementation/test files and one retrieval gap. Introduces two explicit broader questions about human benefit and accountable AI-assisted research. The numbered cycle figure, seven tables, heading order and in-page links were checked in both languages at 390 and 1440 CSS px; A4 prints were generated. No independent human coding, journal-specific format verification, user test or adoption claim is added.
