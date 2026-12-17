@@ -21,6 +21,7 @@ Reviewed versions are exact, immutable Git commits. These are genuine model resp
 | R18.10 (`b66f6c4`) | ChatGPT | MINOR REVISION REQUIRED | [Provider response](b66f6c4/ChatGPT.md) |
 | R18.12 (`7ebd8b3`) | Codex | MAJOR REVISION REQUIRED | [Provider response](7ebd8b3/Codex.md) |
 | R18.11 (`e06a318`) | ChatGPT | MINOR REVISION REQUIRED | [Provider response](e06a318/ChatGPT.md) |
+| R18.13 (`2f0d530`) | Codex | MAJOR REVISION REQUIRED | [Provider response](2f0d530/Codex.md) |
 
 | R18.4 (`b6d3862`) | ChatGPT | MAJOR REVISION REQUIRED | [Verified decision capture](b6d3862/ChatGPT.md) |
 | R18.6 (`af500b7`) | ChatGPT | Verdict withheld | [Provider response](af500b7/ChatGPT.md) |
