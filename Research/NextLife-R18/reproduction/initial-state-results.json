@@ -1,0 +1,394 @@
+{
+  "classification": "Retrospective replay of published assertion labels, with newly written test procedures",
+  "fixtureCommit": "2942f3b61e7e34404bc52242122ab35ede678820",
+  "checkedAtUTC": "2026-12-17T17:41:48.510Z",
+  "environment": {
+    "node": "v24.16.0",
+    "playwright": "1.58.2",
+    "os": "Darwin",
+    "osRelease": "25.6.0",
+    "arch": "x64",
+    "headless": true,
+    "locale": "en-US",
+    "viewportHeight": 900,
+    "browser": "External Chromium-family executable",
+    "browserVersion": "159.0.8154.107"
+  },
+  "verifiedFixtureFiles": 41,
+  "pass": 24,
+  "fail": 0,
+  "notRun": 0,
+  "coversSameLabels": true,
+  "results": [
+    {
+      "model": "chatgpt",
+      "width": 390,
+      "name": "66 entries",
+      "status": "PASS",
+      "observations": {
+        "count": 66,
+        "lang": "en"
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "chatgpt",
+      "width": 390,
+      "name": "detailed opens analysis",
+      "status": "PASS",
+      "observations": {
+        "wasOpen": false,
+        "isOpen": true,
+        "bodyVisible": true
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "chatgpt",
+      "width": 390,
+      "name": "three separate sample outcomes",
+      "status": "PASS",
+      "observations": [
+        {
+          "id": "EX-VOICE-01",
+          "question": "Before calling this resolved: Who still could not register after the queue got shorter? A shorter queue does not show that access improved."
+        },
+        {
+          "id": "EX-SUPPORT-01",
+          "question": "Before calling this resolved: After a fix, repeat the same steps: does the badge now match the unread list after refresh?"
+        },
+        {
+          "id": "EX-PROJECT-01",
+          "question": "Before calling this resolved: Agree on a baseline before the pilot, then check both response time and whether people can see the status of their requests."
+        }
+      ],
+      "diagnostic": null
+    },
+    {
+      "model": "chatgpt",
+      "width": 1440,
+      "name": "66 entries",
+      "status": "PASS",
+      "observations": {
+        "count": 66,
+        "lang": "en"
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "chatgpt",
+      "width": 1440,
+      "name": "detailed opens analysis",
+      "status": "PASS",
+      "observations": {
+        "wasOpen": false,
+        "isOpen": true,
+        "bodyVisible": true
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "chatgpt",
+      "width": 1440,
+      "name": "three separate sample outcomes",
+      "status": "PASS",
+      "observations": [
+        {
+          "id": "EX-VOICE-01",
+          "question": "Before calling this resolved: Who still could not register after the queue got shorter? A shorter queue does not show that access improved."
+        },
+        {
+          "id": "EX-SUPPORT-01",
+          "question": "Before calling this resolved: After a fix, repeat the same steps: does the badge now match the unread list after refresh?"
+        },
+        {
+          "id": "EX-PROJECT-01",
+          "question": "Before calling this resolved: Agree on a baseline before the pilot, then check both response time and whether people can see the status of their requests."
+        }
+      ],
+      "diagnostic": null
+    },
+    {
+      "model": "codex",
+      "width": 390,
+      "name": "66 entries",
+      "status": "PASS",
+      "observations": {
+        "count": 66,
+        "lang": "en"
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "codex",
+      "width": 390,
+      "name": "detailed opens analysis",
+      "status": "PASS",
+      "observations": {
+        "wasOpen": false,
+        "isOpen": true,
+        "bodyVisible": true
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "codex",
+      "width": 390,
+      "name": "summary in both modes",
+      "status": "PASS",
+      "observations": {
+        "simple": "Opens authorized modules in one workspace while work records remain with their respective modules.",
+        "detailed": "Opens authorized modules in one workspace while work records remain with their respective modules."
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "codex",
+      "width": 1440,
+      "name": "66 entries",
+      "status": "PASS",
+      "observations": {
+        "count": 66,
+        "lang": "en"
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "codex",
+      "width": 1440,
+      "name": "detailed opens analysis",
+      "status": "PASS",
+      "observations": {
+        "wasOpen": false,
+        "isOpen": true,
+        "bodyVisible": true
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "codex",
+      "width": 1440,
+      "name": "summary in both modes",
+      "status": "PASS",
+      "observations": {
+        "simple": "Opens authorized modules in one workspace while work records remain with their respective modules.",
+        "detailed": "Opens authorized modules in one workspace while work records remain with their respective modules."
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "gemini",
+      "width": 390,
+      "name": "66 entries",
+      "status": "PASS",
+      "observations": {
+        "count": 66,
+        "lang": "en"
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "gemini",
+      "width": 390,
+      "name": "detailed opens analysis",
+      "status": "PASS",
+      "observations": {
+        "wasOpen": false,
+        "isOpen": true,
+        "bodyVisible": true
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "gemini",
+      "width": 390,
+      "name": "mounted result and retained focus",
+      "status": "PASS",
+      "observations": {
+        "initial": {
+          "text": "",
+          "hidden": false
+        },
+        "sameOutputNode": true,
+        "ariaLive": "polite",
+        "ariaAtomic": "true",
+        "result": "Handoff previewed; no real record was sent. EX-0142 / r2 (Sample data)",
+        "triggerFocusRetained": true
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "gemini",
+      "width": 1440,
+      "name": "66 entries",
+      "status": "PASS",
+      "observations": {
+        "count": 66,
+        "lang": "en"
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "gemini",
+      "width": 1440,
+      "name": "detailed opens analysis",
+      "status": "PASS",
+      "observations": {
+        "wasOpen": false,
+        "isOpen": true,
+        "bodyVisible": true
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "gemini",
+      "width": 1440,
+      "name": "mounted result and retained focus",
+      "status": "PASS",
+      "observations": {
+        "initial": {
+          "text": "",
+          "hidden": false
+        },
+        "sameOutputNode": true,
+        "ariaLive": "polite",
+        "ariaAtomic": "true",
+        "result": "Handoff previewed; no real record was sent. EX-0142 / r2 (Sample data)",
+        "triggerFocusRetained": true
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "claude",
+      "width": 390,
+      "name": "66 entries",
+      "status": "PASS",
+      "observations": {
+        "count": 66,
+        "lang": "en"
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "claude",
+      "width": 390,
+      "name": "detailed opens analysis",
+      "status": "PASS",
+      "observations": {
+        "wasOpen": false,
+        "isOpen": true,
+        "bodyVisible": true
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "claude",
+      "width": 390,
+      "name": "search by purpose and reset",
+      "status": "PASS",
+      "observations": {
+        "query": "stops transfers",
+        "filtered": [
+          "NextShield"
+        ],
+        "restored": 66
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "claude",
+      "width": 1440,
+      "name": "66 entries",
+      "status": "PASS",
+      "observations": {
+        "count": 66,
+        "lang": "en"
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "claude",
+      "width": 1440,
+      "name": "detailed opens analysis",
+      "status": "PASS",
+      "observations": {
+        "wasOpen": false,
+        "isOpen": true,
+        "bodyVisible": true
+      },
+      "diagnostic": null
+    },
+    {
+      "model": "claude",
+      "width": 1440,
+      "name": "search by purpose and reset",
+      "status": "PASS",
+      "observations": {
+        "query": "stops transfers",
+        "filtered": [
+          "NextShield"
+        ],
+        "restored": 66
+      },
+      "diagnostic": null
+    }
+  ],
+  "diagnostics": [
+    {
+      "model": "chatgpt",
+      "width": 390,
+      "blocked": [],
+      "pageErrors": [],
+      "httpErrors": []
+    },
+    {
+      "model": "chatgpt",
+      "width": 1440,
+      "blocked": [],
+      "pageErrors": [],
+      "httpErrors": []
+    },
+    {
+      "model": "codex",
+      "width": 390,
+      "blocked": [],
+      "pageErrors": [],
+      "httpErrors": []
+    },
+    {
+      "model": "codex",
+      "width": 1440,
+      "blocked": [],
+      "pageErrors": [],
+      "httpErrors": []
+    },
+    {
+      "model": "gemini",
+      "width": 390,
+      "blocked": [],
+      "pageErrors": [],
+      "httpErrors": []
+    },
+    {
+      "model": "gemini",
+      "width": 1440,
+      "blocked": [],
+      "pageErrors": [],
+      "httpErrors": []
+    },
+    {
+      "model": "claude",
+      "width": 390,
+      "blocked": [],
+      "pageErrors": [],
+      "httpErrors": []
+    },
+    {
+      "model": "claude",
+      "width": 1440,
+      "blocked": [],
+      "pageErrors": [],
+      "httpErrors": []
+    }
+  ]
+}
