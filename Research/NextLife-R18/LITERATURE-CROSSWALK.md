@@ -25,7 +25,7 @@ The 27 annotated rows below summarize the thematic reading map; they are not the
 | 19 | [Sein ve ark. (2011)](https://aisel.aisnet.org/misq/vol35/iss1/5/) | Potential future organizational intervention | Background only |
 | 20 | [Wieringa (2014)](https://doi.org/10.1007/978-3-662-43839-8) | Design versus contextual validation | [ref-wieringa](index.en.html#ref-wieringa) |
 | 21 | [Tracy (2010)](https://doi.org/10.1177/1077800410383121) | Reflexivity and qualitative evidence | Background only |
-| 22 | [National Academies (2019)](https://www.nationalacademies.org/read/25303) | Repeat execution versus independent replication | Both manuscript editions: §6.2, [49] |
+| 22 | [National Academies (2019)](https://www.nationalacademies.org/read/25303) | Repeat execution versus independent replication | Both manuscript editions: §6.2, (National Academies of Sciences, Engineering, and Medicine, 2019) |
 | 23 | [Nonaka (1994)](https://doi.org/10.1287/orsc.5.1.14) | Reusable organizational knowledge | [ref-nonaka](index.en.html#ref-nonaka) |
 | 24 | [Argyris (1977)](https://hbr.org/1977/09/double-loop-learning-in-organizations) | Revising goals after negative results | [ref-argyris](index.en.html#ref-argyris) |
 | 25 | [Dunlosky ve ark. (2013)](https://doi.org/10.1177/1529100612453266) | Retrieval and spaced practice | [ref-dunlosky](index.en.html#ref-dunlosky) |
