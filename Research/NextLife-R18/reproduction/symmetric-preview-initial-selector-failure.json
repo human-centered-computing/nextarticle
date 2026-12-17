@@ -1,0 +1,331 @@
+{
+  "at": "2026-12-17T18:25:35.594Z",
+  "pins": {
+    "baseline": "75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb",
+    "variants": "2942f3b61e7e34404bc52242122ab35ede678820"
+  },
+  "settings": {
+    "widths": [
+      390,
+      1440
+    ],
+    "models": [
+      "baseline",
+      "chatgpt",
+      "claude",
+      "codex",
+      "gemini"
+    ],
+    "target": "NextLife"
+  },
+  "files": 51,
+  "runtime": {
+    "node": "v24.16.0",
+    "browser": "159.0.8154.107",
+    "platform": "darwin",
+    "arch": "x64"
+  },
+  "scope": "Same author-associated local UI regression probes across five pinned artifacts; synthetic text and visible state only; no production access control, service call, user or assistive technology tested.",
+  "results": [
+    {
+      "name": "baseline",
+      "width": 390,
+      "label": "simple-to-detailed preserves synthetic case, revision and displayed role/appeal",
+      "status": "FAIL",
+      "diagnostic": "The expression evaluated to a falsy value:\n\n  assert(a.field.some(t=>t.startsWith(label)))\n"
+    },
+    {
+      "name": "baseline",
+      "width": 390,
+      "label": "selected synthetic case and displayed fields persist after reload",
+      "status": "PASS",
+      "observed": {
+        "scenario": "erisim",
+        "stamp": "EX-0148 · r3 (Sample data)",
+        "field": [
+          "Open workSpring Workshop room layout (Sample data)",
+          "InstitutionDemo University (Sample data)",
+          "Resume atDraft review (Sample data)",
+          "Record ownerPerson who requested access (Sample data)"
+        ]
+      }
+    },
+    {
+      "name": "baseline",
+      "width": 390,
+      "label": "denied demo condition shows no-transfer preview text",
+      "status": "PASS",
+      "observed": "Access denied; no data was transferred. (Sample data)"
+    },
+    {
+      "name": "baseline",
+      "width": 1440,
+      "label": "simple-to-detailed preserves synthetic case, revision and displayed role/appeal",
+      "status": "FAIL",
+      "diagnostic": "The expression evaluated to a falsy value:\n\n  assert(a.field.some(t=>t.startsWith(label)))\n"
+    },
+    {
+      "name": "baseline",
+      "width": 1440,
+      "label": "selected synthetic case and displayed fields persist after reload",
+      "status": "PASS",
+      "observed": {
+        "scenario": "erisim",
+        "stamp": "EX-0148 · r3 (Sample data)",
+        "field": [
+          "Open workSpring Workshop room layout (Sample data)",
+          "InstitutionDemo University (Sample data)",
+          "Resume atDraft review (Sample data)",
+          "Record ownerPerson who requested access (Sample data)"
+        ]
+      }
+    },
+    {
+      "name": "baseline",
+      "width": 1440,
+      "label": "denied demo condition shows no-transfer preview text",
+      "status": "PASS",
+      "observed": "Access denied; no data was transferred. (Sample data)"
+    },
+    {
+      "name": "chatgpt",
+      "width": 390,
+      "label": "simple-to-detailed preserves synthetic case, revision and displayed role/appeal",
+      "status": "FAIL",
+      "diagnostic": "The expression evaluated to a falsy value:\n\n  assert(a.field.some(t=>t.startsWith(label)))\n"
+    },
+    {
+      "name": "chatgpt",
+      "width": 390,
+      "label": "selected synthetic case and displayed fields persist after reload",
+      "status": "PASS",
+      "observed": {
+        "scenario": "erisim",
+        "stamp": "EX-0148 · r3 (Sample data)",
+        "field": [
+          "Open workSpring Workshop room layout (Sample data)",
+          "InstitutionDemo University (Sample data)",
+          "Resume atDraft review (Sample data)",
+          "Record ownerPerson who requested access (Sample data)"
+        ]
+      }
+    },
+    {
+      "name": "chatgpt",
+      "width": 390,
+      "label": "denied demo condition shows no-transfer preview text",
+      "status": "PASS",
+      "observed": "Access denied; no data was transferred. (Sample data)"
+    },
+    {
+      "name": "chatgpt",
+      "width": 1440,
+      "label": "simple-to-detailed preserves synthetic case, revision and displayed role/appeal",
+      "status": "FAIL",
+      "diagnostic": "The expression evaluated to a falsy value:\n\n  assert(a.field.some(t=>t.startsWith(label)))\n"
+    },
+    {
+      "name": "chatgpt",
+      "width": 1440,
+      "label": "selected synthetic case and displayed fields persist after reload",
+      "status": "PASS",
+      "observed": {
+        "scenario": "erisim",
+        "stamp": "EX-0148 · r3 (Sample data)",
+        "field": [
+          "Open workSpring Workshop room layout (Sample data)",
+          "InstitutionDemo University (Sample data)",
+          "Resume atDraft review (Sample data)",
+          "Record ownerPerson who requested access (Sample data)"
+        ]
+      }
+    },
+    {
+      "name": "chatgpt",
+      "width": 1440,
+      "label": "denied demo condition shows no-transfer preview text",
+      "status": "PASS",
+      "observed": "Access denied; no data was transferred. (Sample data)"
+    },
+    {
+      "name": "claude",
+      "width": 390,
+      "label": "simple-to-detailed preserves synthetic case, revision and displayed role/appeal",
+      "status": "FAIL",
+      "diagnostic": "The expression evaluated to a falsy value:\n\n  assert(a.field.some(t=>t.startsWith(label)))\n"
+    },
+    {
+      "name": "claude",
+      "width": 390,
+      "label": "selected synthetic case and displayed fields persist after reload",
+      "status": "PASS",
+      "observed": {
+        "scenario": "erisim",
+        "stamp": "EX-0148 · r3 (Sample data)",
+        "field": [
+          "Open workSpring Workshop room layout (Sample data)",
+          "InstitutionDemo University (Sample data)",
+          "Resume atDraft review (Sample data)",
+          "Record ownerPerson who requested access (Sample data)"
+        ]
+      }
+    },
+    {
+      "name": "claude",
+      "width": 390,
+      "label": "denied demo condition shows no-transfer preview text",
+      "status": "PASS",
+      "observed": "Access denied; no data was transferred. (Sample data)"
+    },
+    {
+      "name": "claude",
+      "width": 1440,
+      "label": "simple-to-detailed preserves synthetic case, revision and displayed role/appeal",
+      "status": "FAIL",
+      "diagnostic": "The expression evaluated to a falsy value:\n\n  assert(a.field.some(t=>t.startsWith(label)))\n"
+    },
+    {
+      "name": "claude",
+      "width": 1440,
+      "label": "selected synthetic case and displayed fields persist after reload",
+      "status": "PASS",
+      "observed": {
+        "scenario": "erisim",
+        "stamp": "EX-0148 · r3 (Sample data)",
+        "field": [
+          "Open workSpring Workshop room layout (Sample data)",
+          "InstitutionDemo University (Sample data)",
+          "Resume atDraft review (Sample data)",
+          "Record ownerPerson who requested access (Sample data)"
+        ]
+      }
+    },
+    {
+      "name": "claude",
+      "width": 1440,
+      "label": "denied demo condition shows no-transfer preview text",
+      "status": "PASS",
+      "observed": "Access denied; no data was transferred. (Sample data)"
+    },
+    {
+      "name": "codex",
+      "width": 390,
+      "label": "simple-to-detailed preserves synthetic case, revision and displayed role/appeal",
+      "status": "FAIL",
+      "diagnostic": "The expression evaluated to a falsy value:\n\n  assert(a.field.some(t=>t.startsWith(label)))\n"
+    },
+    {
+      "name": "codex",
+      "width": 390,
+      "label": "selected synthetic case and displayed fields persist after reload",
+      "status": "PASS",
+      "observed": {
+        "scenario": "erisim",
+        "stamp": "EX-0148 · r3 (Sample data)",
+        "field": [
+          "Open workSpring Workshop room layout (Sample data)",
+          "InstitutionDemo University (Sample data)",
+          "Resume atDraft review (Sample data)",
+          "Record ownerPerson who requested access (Sample data)"
+        ]
+      }
+    },
+    {
+      "name": "codex",
+      "width": 390,
+      "label": "denied demo condition shows no-transfer preview text",
+      "status": "PASS",
+      "observed": "Access denied; no data was transferred. (Sample data)"
+    },
+    {
+      "name": "codex",
+      "width": 1440,
+      "label": "simple-to-detailed preserves synthetic case, revision and displayed role/appeal",
+      "status": "FAIL",
+      "diagnostic": "The expression evaluated to a falsy value:\n\n  assert(a.field.some(t=>t.startsWith(label)))\n"
+    },
+    {
+      "name": "codex",
+      "width": 1440,
+      "label": "selected synthetic case and displayed fields persist after reload",
+      "status": "PASS",
+      "observed": {
+        "scenario": "erisim",
+        "stamp": "EX-0148 · r3 (Sample data)",
+        "field": [
+          "Open workSpring Workshop room layout (Sample data)",
+          "InstitutionDemo University (Sample data)",
+          "Resume atDraft review (Sample data)",
+          "Record ownerPerson who requested access (Sample data)"
+        ]
+      }
+    },
+    {
+      "name": "codex",
+      "width": 1440,
+      "label": "denied demo condition shows no-transfer preview text",
+      "status": "PASS",
+      "observed": "Access denied; no data was transferred. (Sample data)"
+    },
+    {
+      "name": "gemini",
+      "width": 390,
+      "label": "simple-to-detailed preserves synthetic case, revision and displayed role/appeal",
+      "status": "FAIL",
+      "diagnostic": "The expression evaluated to a falsy value:\n\n  assert(a.field.some(t=>t.startsWith(label)))\n"
+    },
+    {
+      "name": "gemini",
+      "width": 390,
+      "label": "selected synthetic case and displayed fields persist after reload",
+      "status": "PASS",
+      "observed": {
+        "scenario": "erisim",
+        "stamp": "EX-0148 · r3 (Sample data)",
+        "field": [
+          "Open workSpring Workshop room layout (Sample data)",
+          "InstitutionDemo University (Sample data)",
+          "Resume atDraft review (Sample data)",
+          "Record ownerPerson who requested access (Sample data)"
+        ]
+      }
+    },
+    {
+      "name": "gemini",
+      "width": 390,
+      "label": "denied demo condition shows no-transfer preview text",
+      "status": "PASS",
+      "observed": "Access denied; no data was transferred. (Sample data)"
+    },
+    {
+      "name": "gemini",
+      "width": 1440,
+      "label": "simple-to-detailed preserves synthetic case, revision and displayed role/appeal",
+      "status": "FAIL",
+      "diagnostic": "The expression evaluated to a falsy value:\n\n  assert(a.field.some(t=>t.startsWith(label)))\n"
+    },
+    {
+      "name": "gemini",
+      "width": 1440,
+      "label": "selected synthetic case and displayed fields persist after reload",
+      "status": "PASS",
+      "observed": {
+        "scenario": "erisim",
+        "stamp": "EX-0148 · r3 (Sample data)",
+        "field": [
+          "Open workSpring Workshop room layout (Sample data)",
+          "InstitutionDemo University (Sample data)",
+          "Resume atDraft review (Sample data)",
+          "Record ownerPerson who requested access (Sample data)"
+        ]
+      }
+    },
+    {
+      "name": "gemini",
+      "width": 1440,
+      "label": "denied demo condition shows no-transfer preview text",
+      "status": "PASS",
+      "observed": "Access denied; no data was transferred. (Sample data)"
+    }
+  ]
+}
