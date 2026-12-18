@@ -10,6 +10,7 @@ NextArticle is the NextLife workspace for human-led academic writing, evidence l
 
 ![Potential individual, group, project and other evidence sources for a manuscript](assets/evidence-sources.svg)
 
+- [Templates and the NextArticle default manuscript template](Templates/README.md)
 - [Detailed workflow and evidence sources](WORKFLOW.md)
 - [NextCouncil human working group and NextArticle peer review](PEER-REVIEW.md)
 - [NextArticle evidence and contribution filter](EVIDENCE-FILTER.md)
