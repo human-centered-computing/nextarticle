@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "NA-00000000001",
+  "no": "00000000001",
+  "defaultLanguage": "en",
+  "title": {
+    "en": "Human-Centered Design in the Age of AI: From Four AI Proposals to Interface and Analysis Decisions in NextLife",
+    "tr": "Yapay Zekâ Çağında İnsan Merkezli Tasarım: NextLife’ta Dört Yapay Zekâ Önerisinin Arayüz ve Analiz Kararlarına Dönüşümü"
+  },
+  "articleStatus": "draft",
+  "journalStatus": "not_submitted",
+  "webPublicationStatus": "not_published",
+  "sourceRevision": "19f4ed77a2af3adf332ed92328ce48734d6118b9",
+  "manuscripts": {
+    "en": "Research/NextLife-R18/Studies/design-evidence.en.html",
+    "tr": "Research/NextLife-R18/Studies/design-evidence.tr.html"
+  },
+  "discussion": {
+    "repository": "human-centered-computing/nextagora",
+    "id": "NA-00000000001",
+    "origin": "NextAgora",
+    "path": "NA-00000000001"
+  },
+  "relatedTopicIds": []
+}
