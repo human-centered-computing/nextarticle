@@ -19,11 +19,13 @@
     "repository": "human-centered-computing/nextagora",
     "id": "NA-00000000001",
     "origin": "NextAgora",
-    "path": "NA-00000000001"
+    "path": "NA-00000000001",
+    "followUpPath": "NA-00000000001/follow-ups/design-restart/rands/rand-0001"
   },
   "relatedTopicIds": [],
   "sourceManuscripts": {
     "en": "Research/NextLife-R18/Studies/design-evidence.en.html",
     "tr": "Research/NextLife-R18/Studies/design-evidence.tr.html"
-  }
+  },
+  "authoringPath": "Research/NA-00000000001/NA-00000000001.en.html"
 }
