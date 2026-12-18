@@ -1,0 +1,77 @@
+{
+  "case": "NA-W01-R18-DOCUMENTARY-REPLAY",
+  "sources": {
+    "H18": {
+      "repo": "human-centered-computing/nextagora",
+      "commit": "2e8ffdf16e793b3ca78011f75465ef6461c96188",
+      "path": "NA-00000000001/protocols/r16-r20/r18/evidence/HUMAN-PROPOSAL.md",
+      "blob": "d7c5e96661ebc2436255c49d029f9a090f657605"
+    },
+    "M2_PRE": {
+      "repo": "human-centered-computing/nextarticle",
+      "commit": "8db5e5f4fec3fbeef33ab004fe165389f9315ccb",
+      "path": "Research/NextLife-R18/index.en.html",
+      "blob": "d3a0d48d1a173c04ab3bbc27c9abb339823b5c77"
+    },
+    "M2_CODEX": {
+      "repo": "human-centered-computing/nextarticle",
+      "commit": "5f070ff2dbcca22b2e7140f79397295aa10f80e9",
+      "path": "Research/NextLife-R18/PeerReview/8db5e5f/Codex.md",
+      "blob": "87f4aaf33a682f9ba8f58ffcdb1a5cf363710478"
+    },
+    "M2_POST": {
+      "repo": "human-centered-computing/nextarticle",
+      "commit": "14b67661fdbdc801882f72a94524c720d165f266",
+      "path": "Research/NextLife-R18/reproduction/SYMMETRIC-EVIDENCE-MANIFEST.json",
+      "blob": "fb6c26586a7c1bff91cc3bb871faf2da7f2d3eb1"
+    },
+    "M4_GEMINI": {
+      "repo": "human-centered-computing/nextarticle",
+      "commit": "b0ce35d28ccedd08c2c7cdf33a65fa4fc284121d",
+      "path": "Research/NextLife-R18/PeerReview/14b6766/Gemini.md",
+      "blob": "d7108b6b97b2ca962ab8e16bf80ceb89e636703f"
+    },
+    "M4_CODEX": {
+      "repo": "human-centered-computing/nextarticle",
+      "commit": "e3ff2a0cb15989f60af3a6fa477a993b0c6b736b",
+      "path": "Research/NextLife-R18/PeerReview/14b6766/Codex.md",
+      "blob": "b64dcd3ac5825c75764c94c251ff4dc4330dcfde"
+    },
+    "W01": {
+      "repo": "human-centered-computing/nextethics",
+      "commit": "148c635d86ce42e79d96ad1b270e4191e5bc88e1",
+      "path": "NextArticle/REPEATABLE-REVIEW.md",
+      "blob": "c3142b227352457bdc74c9a58be504bfbf11300f"
+    },
+    "PR81_BEFORE": {
+      "repo": "human-centered-computing/nextarticle",
+      "commit": "5fd5b5ce6331ba9ae321e752d2e37a43aa27726e",
+      "path": "Research/NextLife-R18/Studies/academic-workflow.en.html",
+      "blob": "592b83d36b4a29b7a148f223ab9fa7bd45e9315a"
+    },
+    "PR81_AFTER": {
+      "repo": "human-centered-computing/nextarticle",
+      "commit": "60fda5e3973d76ad465df68af6a9fc1eff073b91",
+      "path": "Research/NextLife-R18/Studies/academic-workflow.en.html",
+      "blob": "0510db36159b214462c0559e783168a4f5520091"
+    },
+    "PR81_RECORD": {
+      "repo": "human-centered-computing/nextarticle",
+      "commit": "60fda5e3973d76ad465df68af6a9fc1eff073b91",
+      "path": "Research/NextLife-R18/Studies/PeerReview/4928257/NextEthics-Revision-Intake.en.md",
+      "blob": "2ec105770c1de9c3cde3f384fce0a4cae25e4240"
+    },
+    "M2_ACCEPTED": {
+      "repo": "human-centered-computing/nextarticle",
+      "commit": "14b67661fdbdc801882f72a94524c720d165f266",
+      "path": "Research/NextLife-R18/reproduction/symmetric-preview-results.json",
+      "blob": "7d259d71aee488a1184cc0041b0a789dee4d2aa9"
+    },
+    "M2_REJECTED": {
+      "repo": "human-centered-computing/nextarticle",
+      "commit": "14b67661fdbdc801882f72a94524c720d165f266",
+      "path": "Research/NextLife-R18/reproduction/symmetric-preview-initial-selector-failure.json",
+      "blob": "644a6f07268039760bacc4f2bbe697e9929ed81c"
+    }
+  }
+}
