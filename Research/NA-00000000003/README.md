@@ -6,8 +6,8 @@
 
 **Status / Durum:** Versioned research draft / Sürümlü araştırma taslağı. Not submitted to a journal or published as a web article.
 
-- [Current English draft](../NextLife-R18/Studies/academic-workflow.en.html) · [Güncel Türkçe taslak](../NextLife-R18/Studies/academic-workflow.tr.html)
+- [English · NA-00000000003.en.html](NA-00000000003.en.html) · [Türkçe · NA-00000000003.tr.html](NA-00000000003.tr.html)
 - [Frozen source revision / Sabit kaynak sürümü](https://github.com/human-centered-computing/nextarticle/blob/19f4ed77a2af3adf332ed92328ce48734d6118b9/Research/NextLife-R18/Studies/academic-workflow.en.html)
 - [NextAgora topic / NextAgora tartışması](https://github.com/human-centered-computing/nextagora/tree/main/NA-00000000003) · [Round 1 / İlk tur](https://github.com/human-centered-computing/nextagora/tree/main/NA-00000000003/rands/rand-0001)
 
-This numbered folder is the article's identification and navigation record. The editable manuscript and its evidence links remain under `Research/NextLife-R18/Studies/`; no existing source or snapshot is renamed, removed or copied over. Future localized editions should record their exact source and review status without replacing the English default.
+The same topic identifier prefixes manuscript filenames in every language. These editions reproduce the pinned source text and preserve internal anchors; links to companion sources are pinned. The original editable source remains under `Research/NextLife-R18/Studies/` and is not renamed or removed.
