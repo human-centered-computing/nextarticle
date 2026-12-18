@@ -10,6 +10,7 @@ NextArticle, insan araştırmacıların kanıta dayalı makaleleri taslak, kayna
 
 ![Makaleyi besleyebilecek bireysel, toplu, proje ve diğer kanıt kaynakları](assets/evidence-sources.tr.svg)
 
+- [Şablonlar ve NextArticle varsayılan makale şablonu](Templates/README.md)
 - [Ayrıntılı süreç ve kaynak analizi](WORKFLOW.tr.md)
 - [NextCouncil insan çalışma grubu ve NextArticle hakemliği](PEER-REVIEW.tr.md)
 - [NextArticle kanıt ve katkı filtresi](EVIDENCE-FILTER.tr.md)
