@@ -1,6 +1,6 @@
 # NA-00000000003 · Human-Centered Academia in the Age of AI: An Integrated Manuscript Workflow with Open Source and Contribution Records
 
-[Research series / Araştırma dizisi](../NextLife-R18/Studies/README.md) · [Article metadata / Makale künyesi](article.json) · [Review / Değerlendirme](Review/README.md)
+[Research series / Araştırma dizisi](../NextLife-R18/Studies/README.md) · [Article metadata / Makale künyesi](article.json) · [Review / Değerlendirme](Review/README.md) · [Authors / Yazarlar](Authors/README.md)
 
 **Türkçe başlık:** Yapay Zekâ Çağında İnsan Merkezli Akademi: Açık Kaynak ve Emek Kaydıyla Bütünleşik Makale Süreci
 

@@ -28,5 +28,10 @@
   "sourceManuscripts": {
     "en": "Research/NextLife-R18/Studies/article-as-learning.en.html",
     "tr": "Research/NextLife-R18/Studies/article-as-learning.tr.html"
+  },
+  "records": {
+    "overview": "README.md",
+    "review": "Review/README.md",
+    "authors": "Authors/README.md"
   }
 }

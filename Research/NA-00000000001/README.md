@@ -1,6 +1,6 @@
 # NA-00000000001 · Human-Centered Design in the Age of AI: From Four AI Proposals to Interface and Analysis Decisions in NextLife
 
-[Research series / Araştırma dizisi](../NextLife-R18/Studies/README.md) · [Article metadata / Makale künyesi](article.json) · [Review / Değerlendirme](Review/README.md)
+[Research series / Araştırma dizisi](../NextLife-R18/Studies/README.md) · [Article metadata / Makale künyesi](article.json) · [Review / Değerlendirme](Review/README.md) · [Authors / Yazarlar](Authors/README.md)
 
 **Türkçe başlık:** Yapay Zekâ Çağında İnsan Merkezli Tasarım: NextLife’ta Dört Yapay Zekâ Önerisinin Arayüz ve Analiz Kararlarına Dönüşümü
 

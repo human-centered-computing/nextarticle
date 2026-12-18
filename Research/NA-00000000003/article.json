@@ -28,5 +28,10 @@
   "sourceManuscripts": {
     "en": "Research/NextLife-R18/Studies/academic-workflow.en.html",
     "tr": "Research/NextLife-R18/Studies/academic-workflow.tr.html"
+  },
+  "records": {
+    "overview": "README.md",
+    "review": "Review/README.md",
+    "authors": "Authors/README.md"
   }
 }

@@ -1,6 +1,6 @@
 # NA-00000000002 · Human-Centered Education in the Age of AI: A NextTeach Design for Transfer into Practice
 
-[Research series / Araştırma dizisi](../NextLife-R18/Studies/README.md) · [Article metadata / Makale künyesi](article.json) · [Review / Değerlendirme](Review/README.md)
+[Research series / Araştırma dizisi](../NextLife-R18/Studies/README.md) · [Article metadata / Makale künyesi](article.json) · [Review / Değerlendirme](Review/README.md) · [Authors / Yazarlar](Authors/README.md)
 
 **Türkçe başlık:** Yapay Zekâ Çağında İnsan Merkezli Eğitim: Öğrenileni Uygulamaya Aktarmak İçin NextTeach Tasarımı
 

@@ -27,5 +27,10 @@
     "en": "Research/NextLife-R18/Studies/design-evidence.en.html",
     "tr": "Research/NextLife-R18/Studies/design-evidence.tr.html"
   },
-  "authoringPath": "Research/NA-00000000001/NA-00000000001.en.html"
+  "authoringPath": "Research/NA-00000000001/NA-00000000001.en.html",
+  "records": {
+    "overview": "README.md",
+    "review": "Review/README.md",
+    "authors": "Authors/README.md"
+  }
 }
