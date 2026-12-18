@@ -11,3 +11,5 @@
 - [NextAgora topic / NextAgora tartışması](https://github.com/human-centered-computing/nextagora/tree/main/NA-00000000002) · [Round 1 / İlk tur](https://github.com/human-centered-computing/nextagora/tree/main/NA-00000000002/rands/rand-0001)
 
 English is the default manuscript at the research root. Other languages each have their own folder beneath `Translations/`; the same topic identifier prefixes every manuscript filename. These editions reproduce the pinned source text and preserve internal anchors; links to companion sources are pinned. The original editable source remains under `Research/NextLife-R18/Studies/` and is not renamed or removed.
+
+[All language editions / Tüm dil sürümleri](Translations/README.md)
