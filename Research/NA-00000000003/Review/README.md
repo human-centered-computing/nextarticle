@@ -1,6 +1,6 @@
 # NA-00000000003 · Review / Değerlendirme
 
-[Article home / Makale ana dizini](../README.md) · [Article metadata / Makale künyesi](../article.json) · [Research series / Araştırma dizisi](../../NextLife-R18/Studies/README.md)
+[Article home / Makale ana dizini](../README.md) · [Article metadata / Makale künyesi](../article.json) · [Authors / Yazarlar](../Authors/README.md) · [Research series / Araştırma dizisi](../../NextLife-R18/Studies/README.md)
 
 | Record / Kayıt | Type / Tür | Scope / Kapsam |
 | --- | --- | --- |
