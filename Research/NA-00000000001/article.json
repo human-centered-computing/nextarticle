@@ -12,8 +12,8 @@
   "webPublicationStatus": "not_published",
   "sourceRevision": "19f4ed77a2af3adf332ed92328ce48734d6118b9",
   "manuscripts": {
-    "en": "Research/NextLife-R18/Studies/design-evidence.en.html",
-    "tr": "Research/NextLife-R18/Studies/design-evidence.tr.html"
+    "en": "Research/NA-00000000001/NA-00000000001.en.html",
+    "tr": "Research/NA-00000000001/NA-00000000001.tr.html"
   },
   "discussion": {
     "repository": "human-centered-computing/nextagora",
@@ -21,5 +21,9 @@
     "origin": "NextAgora",
     "path": "NA-00000000001"
   },
-  "relatedTopicIds": []
+  "relatedTopicIds": [],
+  "sourceManuscripts": {
+    "en": "Research/NextLife-R18/Studies/design-evidence.en.html",
+    "tr": "Research/NextLife-R18/Studies/design-evidence.tr.html"
+  }
 }
