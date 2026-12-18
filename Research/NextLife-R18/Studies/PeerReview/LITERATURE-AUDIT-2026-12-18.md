@@ -1,0 +1,15 @@
+# Three-paper literature review / Üç makale için literatür denetimi — 2026-12-18
+
+**Scope:** Two-pass, author-side AI-assisted source review. Three separate ChatGPT reviewer passes specialized in design, education and academic workflow. They did not conduct independent human or journal peer review. No empirical outcomes, participant contact, application work or publication occurred in this review. Sources assessed using publisher records, institutional/standards pages and original studies where available. Selection was targeted and narrative; no comprehensive database run or systematic review is claimed.
+
+- [Baseline manuscripts](https://github.com/human-centered-computing/nextarticle/tree/995dc8cc96201fef6c4f22d91ba32587e489e3bd/Research/NextLife-R18/Studies)
+- [First revised source set](https://github.com/human-centered-computing/nextarticle/tree/8ed55a0b232eadda280543694d44b8265945b134/Research/NextLife-R18/Studies)
+- [Second-pass correction](https://github.com/human-centered-computing/nextarticle/commit/c48daeff32c427115cf97c179c0fcc95c2a6498e)
+
+| Paper | First-pass finding and response | Second-pass outcome and boundary |
+| --- | --- | --- |
+| [Design / Tasarım](../design-evidence.tr.html#related-work-title) | Added six sources. Bødker/Zander separates participation and institutional decision-making; Moynihan distinguishes administrative burdens; Bettinger supplies a randomized higher-education aid analogy; Li separates ownership and microservice topology; ISO/IEC 25019 and W3C WCAG-EM clarify evaluation. Checked publisher pagination and dated W3C version. | Source and link checks passed for both languages. Neither a prototype check nor an external case proves NextLife registry completion, deployment, accessibility conformance, or participant benefit. |
+| [Education / Eğitim](../article-as-learning.tr.html) | Added five sources on work output vs learning, help-seeking, overreliance, human control and pilot readiness; cited the already-listed Faber null result. Corrected legacy wording that made unaided performance sound like the main outcome. | All new citations were traceable; a second pass found one residual Turkish preview sentence, now corrected. HumanAI remains available throughout the primary case. No independent mastery, readiness outcome, or completed legal transfer was established. |
+| [Academia / Akademi](../academic-workflow.tr.html#literature) | Added six sources on open science, preprint vs. publication, review transparency options, contributor roles and venue-specific AI policy. Fixed two transposed heading numbers. | Claims remained within source scope. The entire fixed §4.3 expectation record was unchanged in both languages. An internal AI critique is not independent human peer review or evidence of publication. |
+
+**Citations linked to the manuscript:** 17 new distinct source records across the three papers (six, five, six); plus an existing education source now cited in context. An assessment can pass the present literature quality controls without making the manuscript, its field evidence, or journal submission ready.
