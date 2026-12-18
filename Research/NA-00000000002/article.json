@@ -12,8 +12,8 @@
   "webPublicationStatus": "not_published",
   "sourceRevision": "19f4ed77a2af3adf332ed92328ce48734d6118b9",
   "manuscripts": {
-    "en": "Research/NextLife-R18/Studies/article-as-learning.en.html",
-    "tr": "Research/NextLife-R18/Studies/article-as-learning.tr.html"
+    "en": "Research/NA-00000000002/NA-00000000002.en.html",
+    "tr": "Research/NA-00000000002/NA-00000000002.tr.html"
   },
   "discussion": {
     "repository": "human-centered-computing/nextagora",
@@ -24,5 +24,9 @@
   },
   "relatedTopicIds": [
     "NA-00000000001"
-  ]
+  ],
+  "sourceManuscripts": {
+    "en": "Research/NextLife-R18/Studies/article-as-learning.en.html",
+    "tr": "Research/NextLife-R18/Studies/article-as-learning.tr.html"
+  }
 }
