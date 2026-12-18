@@ -51,6 +51,14 @@
 ## 7. Future Work
 [Concrete unanswered questions, prerequisites and next validation; may be folded into Discussion or Conclusion.]
 
+## Human Contribution and Labor / İnsan Katkısı ve Emeği
+
+This section makes human contribution and labor visible when AI provides substantial production support. It describes how people defined the research question and goals, what they selected or corrected, their reasons for decisions, the work of verification and evaluation, and the responsibilities they assumed. Documented contributions are linked to relevant decisions, evidence and revisions where possible; planned work is not reported as completed labor.
+
+Bu bölüm, yapay zekâ yoğun üretim desteği sağladığında insan katkısının ve emeğinin görünmez kalmaması için vardır. İnsanın araştırma sorusunu ve amacı belirlemesini, yaptığı seçim ve düzeltmeleri, kararlarının gerekçesini, doğrulama ve değerlendirme emeğini ve üstlendiği sorumluluğu açıklar. Kaydı bulunan katkılar mümkün olduğunda ilgili karar, kanıt ve sürüme bağlanır; yapılmamış iş, tamamlanmış katkı olarak yazılmaz.
+
+<!-- Follow the paragraph for the article's language with verified, study-specific human work. Keep any venue-required AI-use disclosure separate. -->
+
 ## 8. References
 [One verified reference per cited source. Keep stable citation keys and DOI or source identifiers where available; render the venue's style on export.]
 
