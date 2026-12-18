@@ -1,0 +1,84 @@
+{
+  "review_candidate": "d3b29e23bf63878d6dd68987f1f60fa166f38f4f",
+  "manuscripts": [
+    "Research/NextLife-R18/Studies/design-evidence.en.html",
+    "Research/NextLife-R18/Studies/design-evidence.tr.html",
+    "Research/NextLife-R18/Studies/article-as-learning.en.html",
+    "Research/NextLife-R18/Studies/article-as-learning.tr.html",
+    "Research/NextLife-R18/Studies/academic-workflow.en.html",
+    "Research/NextLife-R18/Studies/academic-workflow.tr.html"
+  ],
+  "git_blobs": {
+    "Research/NextLife-R18/ANALYTICAL-PROVENANCE.md": "3c55f4732094ee5c09cebcaac874c03178838723",
+    "Research/NextLife-R18/EDITORIAL-DECISIONS.md": "7807b69135e65077878028ec4ad5c4666af999b5",
+    "Research/NextLife-R18/HUMAN-ASSESSMENT-PROTOCOL.md": "1ff956a3915386d95884832664a1ae2bbc3d7ca7",
+    "Research/NextLife-R18/independent-trace-reconstruction.md": "ed25bf9b989f2a11fa5a88e54b58161e3d3420ba",
+    "Research/NextLife-R18/index.en.html": "d4d416e537e939025fcedf689aa54bae468e5656",
+    "Research/NextLife-R18/index.tr.html": "faad8b2db80f0b192e8cc9dd722e2fe9645526f2",
+    "Research/NextLife-R18/MANUSCRIPT-EPISODES.md": "99783e2b1313cc8f5a685dd41e1fa8f6b6efc63d",
+    "Research/NextLife-R18/R18-next-passage-adjudication.md": "b11fc1f794cbec5aafa92a68163d7872bb12d949",
+    "Research/NextLife-R18/R18-next-technical-deltas.md": "f838d22c2bfbfb6d798db6efe1a301698d916ed8",
+    "Research/NextLife-R18/reproduction/clean-run/manifest.json": "4e82c66b780a4edcdf64e7262ce8059aab9f57f1",
+    "Research/NextLife-R18/reproduction/symmetric-preview-initial-selector-failure.json": "644a6f07268039760bacc4f2bbe697e9929ed81c",
+    "Research/NextLife-R18/source-audit/BOUNDED-SOURCE-AUDIT.md": "4cbb7380bf9dc80f1887d1f762787d932c99ebc9",
+    "Research/NextLife-R18/Studies/ACADEMIC-EPISODE-ASSESSMENT.md": "1dae886092ed6c1e2869cbc02aca1ad2bf11a5ee",
+    "Research/NextLife-R18/Studies/academic-workflow.en.html": "e618f83ac19bc7e498727e128fe105f5639e1acc",
+    "Research/NextLife-R18/Studies/academic-workflow.tr.html": "835cff92aa653b5947fb2668ad5c5086555a8ec0",
+    "Research/NextLife-R18/Studies/AcademicReplay/README.md": "46ee71a0c973e68c4e6226e1d05dcd6436bd4e7c",
+    "Research/NextLife-R18/Studies/AcademicReplay/ROUND-RECORD.md": "cc218ce3dc0cab733d49c4f04a5776852ab0c506",
+    "Research/NextLife-R18/Studies/article-as-learning.en.html": "08fed0f9adad487460cbc1c2f6de1821d3e8ddb5",
+    "Research/NextLife-R18/Studies/article-as-learning.tr.html": "554055d080daf658ca1888b07696024c85dfa7da",
+    "Research/NextLife-R18/Studies/design-evidence.en.html": "232154ffc5830c64b8459f915406f3ac48f9749d",
+    "Research/NextLife-R18/Studies/design-evidence.tr.html": "4825578d3d9a0a3bc820292ec4077e628e93654f",
+    "Research/NextLife-R18/Studies/index.en.html": "2fbb567cde14bdcec108ca82637e64f6142f99a7",
+    "Research/NextLife-R18/Studies/index.tr.html": "0d9fca2cd8b8ec626e44056f60363392b4a5cf97",
+    "Research/NextLife-R18/Studies/PeerReview/4928257/NextLife-Home-Implementation-Record.en.md": "92085d8c1ff8b2b4ddc913b14c20763be7f8eef4",
+    "Research/NextLife-R18/TRACE-COMPARISON.md": "e8dae8bd2e8ebab788c64a7955840f3f4bbe0ecc",
+    "Research/NextLife-R18/trace-locators.md": "e81d53fb3acc44f7a8069befec45d08deeef3cd7",
+    "Research/NextLife-R18/trace-register.csv": "a1fded9dde9144c3e71f613a2c379df749f07815"
+  },
+  "expected": [
+    {
+      "file": "design-evidence.en.html",
+      "blob": "232154ffc5830c64b8459f915406f3ac48f9749d",
+      "anchors": 35,
+      "relative": 19,
+      "external": 66
+    },
+    {
+      "file": "design-evidence.tr.html",
+      "blob": "4825578d3d9a0a3bc820292ec4077e628e93654f",
+      "anchors": 35,
+      "relative": 19,
+      "external": 66
+    },
+    {
+      "file": "article-as-learning.en.html",
+      "blob": "08fed0f9adad487460cbc1c2f6de1821d3e8ddb5",
+      "anchors": 22,
+      "relative": 2,
+      "external": 18
+    },
+    {
+      "file": "article-as-learning.tr.html",
+      "blob": "554055d080daf658ca1888b07696024c85dfa7da",
+      "anchors": 22,
+      "relative": 2,
+      "external": 18
+    },
+    {
+      "file": "academic-workflow.en.html",
+      "blob": "e618f83ac19bc7e498727e128fe105f5639e1acc",
+      "anchors": 29,
+      "relative": 9,
+      "external": 50
+    },
+    {
+      "file": "academic-workflow.tr.html",
+      "blob": "835cff92aa653b5947fb2668ad5c5086555a8ec0",
+      "anchors": 29,
+      "relative": 9,
+      "external": 50
+    }
+  ]
+}
