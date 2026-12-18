@@ -11,6 +11,8 @@
 | ChatGPT delivery attempt | User approved the upload. Browser extension blocked local file access before delivery. No packet receipt or verdict; no setting was changed. | Delivery status only |
 | Author-side source check | Checked four manuscript episodes and the NextAgora purpose/task examples against frozen sources. No manuscript or packet change. | [PR 78](https://github.com/human-centered-computing/nextarticle/pull/78) |
 | New referee pass requested | Seek rigorous AI assessments of the unchanged manuscripts; record actual service and material read, separate actual provider results from internal AI simulations, and distinguish inability to deliver from receipt and verdict. | Pending; do not infer receipt |
+| Internal journal-style AI critique | Read all three pinned English manuscripts; method changes proposed for all three. Not independent human or provider review. | [Summary](Internal-Journal-Style-Methods.en.md) |
+| Gemini, source-linked intake attempt (18 Dec, Türkiye time) | Actual temporary Gemini chat received the prompt and three pinned links; Gemini explicitly reported that it could not read any of the manuscripts. No upload, manuscript or supplement read, assessment, verdict, or setting change. | Delivery status only |
 
 ## Rules for subsequent entries
 
