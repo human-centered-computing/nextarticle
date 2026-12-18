@@ -13,7 +13,15 @@
   "sourceRevision": "19f4ed77a2af3adf332ed92328ce48734d6118b9",
   "manuscripts": {
     "en": "Research/NA-00000000001/NA-00000000001.en.html",
-    "tr": "Research/NA-00000000001/Translations/tr/NA-00000000001.tr.html"
+    "tr": "Research/NA-00000000001/Translations/tr/NA-00000000001.tr.html",
+    "de": "Research/NA-00000000001/Translations/de/NA-00000000001.de.html",
+    "ar": "Research/NA-00000000001/Translations/ar/NA-00000000001.ar.html",
+    "ku": "Research/NA-00000000001/Translations/ku/NA-00000000001.ku.html",
+    "es": "Research/NA-00000000001/Translations/es/NA-00000000001.es.html",
+    "ja": "Research/NA-00000000001/Translations/ja/NA-00000000001.ja.html",
+    "zh-CN": "Research/NA-00000000001/Translations/zh-CN/NA-00000000001.zh-CN.html",
+    "fr": "Research/NA-00000000001/Translations/fr/NA-00000000001.fr.html",
+    "ru": "Research/NA-00000000001/Translations/ru/NA-00000000001.ru.html"
   },
   "discussion": {
     "repository": "human-centered-computing/nextagora",
@@ -31,7 +39,58 @@
   "records": {
     "overview": "README.md",
     "review": "Review/README.md",
-    "authors": "Authors/README.md"
+    "authors": "Authors/README.md",
+    "translations": "Translations/README.md"
   },
-  "translationDirectory": "Research/NA-00000000001/Translations/"
+  "translationDirectory": "Research/NA-00000000001/Translations/",
+  "localizedReview": {
+    "de": {
+      "status": "machine_assisted_draft_pending_human_review",
+      "sourceRepository": "human-centered-computing/nextagora",
+      "sourceRevision": "e1a1c59a0653db3a24e936c56409c0e7dae12ffb",
+      "gitBlob": "0abea2a0a8d30fb2c42d8f28a7eddf0431dbc669"
+    },
+    "ar": {
+      "status": "machine_assisted_draft_pending_human_review",
+      "sourceRepository": "human-centered-computing/nextagora",
+      "sourceRevision": "e1a1c59a0653db3a24e936c56409c0e7dae12ffb",
+      "gitBlob": "285328311e3c7caea222d776bca2913ab7ed0b66"
+    },
+    "ku": {
+      "status": "machine_assisted_draft_pending_human_review",
+      "sourceRepository": "human-centered-computing/nextagora",
+      "sourceRevision": "e1a1c59a0653db3a24e936c56409c0e7dae12ffb",
+      "gitBlob": "96c5743d3908522d8249c4051e2ca8262dbe1718"
+    },
+    "es": {
+      "status": "machine_assisted_draft_pending_human_review",
+      "sourceRepository": "human-centered-computing/nextagora",
+      "sourceRevision": "e1a1c59a0653db3a24e936c56409c0e7dae12ffb",
+      "gitBlob": "aec04c9fcc13dfe67d7a6a1638178adf2d2005b0"
+    },
+    "ja": {
+      "status": "machine_assisted_draft_pending_human_review",
+      "sourceRepository": "human-centered-computing/nextagora",
+      "sourceRevision": "e1a1c59a0653db3a24e936c56409c0e7dae12ffb",
+      "gitBlob": "b56c73f6aa74298ab34ed75d7e6dafddf3a852f4"
+    },
+    "zh-CN": {
+      "status": "machine_assisted_draft_pending_human_review",
+      "sourceRepository": "human-centered-computing/nextagora",
+      "sourceRevision": "e1a1c59a0653db3a24e936c56409c0e7dae12ffb",
+      "gitBlob": "02b8153555dc3c87c6be40a1bd84b0bc4decec7e"
+    },
+    "fr": {
+      "status": "machine_assisted_draft_pending_human_review",
+      "sourceRepository": "human-centered-computing/nextagora",
+      "sourceRevision": "e1a1c59a0653db3a24e936c56409c0e7dae12ffb",
+      "gitBlob": "c00e80d4fe04e606164529b647999782597589f6"
+    },
+    "ru": {
+      "status": "machine_assisted_draft_pending_human_review",
+      "sourceRepository": "human-centered-computing/nextagora",
+      "sourceRevision": "e1a1c59a0653db3a24e936c56409c0e7dae12ffb",
+      "gitBlob": "3b6584561d09614914f8a049abcd857660a11f7e"
+    }
+  }
 }
