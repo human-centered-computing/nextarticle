@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "NA-00000000002",
+  "no": "00000000002",
+  "defaultLanguage": "en",
+  "title": {
+    "en": "Human-Centered Education in the Age of AI: A NextTeach Design for Transfer into Practice",
+    "tr": "Yapay Zekâ Çağında İnsan Merkezli Eğitim: Öğrenileni Uygulamaya Aktarmak İçin NextTeach Tasarımı"
+  },
+  "articleStatus": "draft",
+  "journalStatus": "not_submitted",
+  "webPublicationStatus": "not_published",
+  "sourceRevision": "19f4ed77a2af3adf332ed92328ce48734d6118b9",
+  "manuscripts": {
+    "en": "Research/NextLife-R18/Studies/article-as-learning.en.html",
+    "tr": "Research/NextLife-R18/Studies/article-as-learning.tr.html"
+  },
+  "discussion": {
+    "repository": "human-centered-computing/nextagora",
+    "id": "NA-00000000002",
+    "origin": "NextArticle",
+    "path": "NA-00000000002",
+    "round": "rands/rand-0001"
+  },
+  "relatedTopicIds": [
+    "NA-00000000001"
+  ]
+}
