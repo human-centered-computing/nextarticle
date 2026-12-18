@@ -1,0 +1,15 @@
+{
+  "case": "NA-W01-R18-DOCUMENTARY-REPLAY",
+  "verified_git_blobs": 12,
+  "verified_e12_sha256_files": 2,
+  "accepted_synthetic_instances": 30,
+  "obsolete_run_labels": {
+    "PASS": 20,
+    "FAIL": 10,
+    "included_in_accepted_count": 0
+  },
+  "m2_disposition": "already reported in R18.18; separately accounted as E12 in R18.19",
+  "m4_disposition": "different provisional thresholds; independent human check not performed",
+  "pr81_disposition": "procedure added; no new assessment or publication claimed",
+  "scope": "author-associated documentary check, not independent coding or new browser run"
+}
