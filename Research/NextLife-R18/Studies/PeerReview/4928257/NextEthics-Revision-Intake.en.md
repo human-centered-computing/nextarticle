@@ -1,0 +1,7 @@
+# Author direction and literature check: NextEthics workflow
+
+18 December 2026 (Türkiye time). Murat Delen directed that *Human-Centered Academic Work in the AI Era* show NextEthics as a repeatable process. The bilingual §4.2 records the versioned NA-W01 workflow, a pinned example ledger, the conditions under which another team could reconstruct a round, and the absence of an executed independent check. It does not retroactively assign NA-W01 to earlier episodes or claim independent review, endorsement, or release.
+
+Focused literature search: “computational research reproducibility version control intermediate results Sandve”; “open research transparency reporting and reproducibility TOP Nosek”. Verified [Sandve et al. (2013)](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1003285) against the original PLOS article, Rule 1 and Rules 4–6. These support provenance for results, version control, and retaining intermediates, not evidence of the effectiveness of NextEthics. Added this citation in both languages. Checked the [original TOP guidelines paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC4550299/) for general openness; not added here because the new passage's specific claim is about procedure and recording rather than journal policy.
+
+This revises one study only. Previous reviews are retained under their exact candidates and do not constitute approval of this revision. A refreshed packet must be prepared and any circulation must satisfy applicable NextEthics gates. No journal submission or article release.
