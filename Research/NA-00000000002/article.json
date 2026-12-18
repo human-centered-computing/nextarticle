@@ -13,7 +13,7 @@
   "sourceRevision": "19f4ed77a2af3adf332ed92328ce48734d6118b9",
   "manuscripts": {
     "en": "Research/NA-00000000002/NA-00000000002.en.html",
-    "tr": "Research/NA-00000000002/NA-00000000002.tr.html"
+    "tr": "Research/NA-00000000002/Translations/tr/NA-00000000002.tr.html"
   },
   "discussion": {
     "repository": "human-centered-computing/nextagora",
@@ -33,5 +33,6 @@
     "overview": "README.md",
     "review": "Review/README.md",
     "authors": "Authors/README.md"
-  }
+  },
+  "translationDirectory": "Research/NA-00000000002/Translations/"
 }

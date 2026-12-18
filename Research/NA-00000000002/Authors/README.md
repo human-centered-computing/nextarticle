@@ -7,4 +7,4 @@ This folder is for public, evidenced author decisions, human contributions, and 
 Bu klasör kanıtlanabilir ve yayımlanabilir yazar kararları, insan katkısı ve değerlendirmeye verilen yanıtlar içindir. Özel yazışmalar veya kişisel bilgiler burada tutulmaz.
 
 - [Human Contribution and Labor · English](../NA-00000000002.en.html#human-contribution-and-labor)
-- [İnsan Katkısı ve Emeği · Türkçe](../NA-00000000002.tr.html#human-contribution-and-labor)
+- [İnsan Katkısı ve Emeği · Türkçe](../Translations/tr/NA-00000000002.tr.html#human-contribution-and-labor)
