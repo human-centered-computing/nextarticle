@@ -1,0 +1,53 @@
+{
+  "candidate": "d3b29e23bf63878d6dd68987f1f60fa166f38f4f",
+  "verified_git_blobs": 27,
+  "relative_targets": 27,
+  "relative_instances": 60,
+  "cross_file_fragments": 4,
+  "manuscripts": [
+    {
+      "file": "design-evidence.en.html",
+      "blob": "232154ffc5830c64b8459f915406f3ac48f9749d",
+      "anchors": 35,
+      "relative": 19,
+      "external": 66
+    },
+    {
+      "file": "design-evidence.tr.html",
+      "blob": "4825578d3d9a0a3bc820292ec4077e628e93654f",
+      "anchors": 35,
+      "relative": 19,
+      "external": 66
+    },
+    {
+      "file": "article-as-learning.en.html",
+      "blob": "08fed0f9adad487460cbc1c2f6de1821d3e8ddb5",
+      "anchors": 22,
+      "relative": 2,
+      "external": 18
+    },
+    {
+      "file": "article-as-learning.tr.html",
+      "blob": "554055d080daf658ca1888b07696024c85dfa7da",
+      "anchors": 22,
+      "relative": 2,
+      "external": 18
+    },
+    {
+      "file": "academic-workflow.en.html",
+      "blob": "e618f83ac19bc7e498727e128fe105f5639e1acc",
+      "anchors": 29,
+      "relative": 9,
+      "external": 50
+    },
+    {
+      "file": "academic-workflow.tr.html",
+      "blob": "835cff92aa653b5947fb2668ad5c5086555a8ec0",
+      "anchors": 29,
+      "relative": 9,
+      "external": 50
+    }
+  ],
+  "external_links_not_fetched": 268,
+  "examines": "archived content and repository-relative links only; not readiness or publication"
+}
